@@ -35,4 +35,4 @@ Jona Müller:
 
 ## Inhalt
 
-[Software Konzept] (Software Konzept)
+[Software Link](Software Konzept)
