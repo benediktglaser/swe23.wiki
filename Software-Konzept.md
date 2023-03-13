@@ -31,6 +31,14 @@ Zu Beginn des Projektes ist es ausreichend, ein entsprechendes Komponentendiagra
 
 > Dieser Abschnitt soll die Kernfunktionalitäten des Webapps ahand eines GUI Prototyps darstellen. Erstellen Sie dazu einfache GUI Mockups und beschreiben Sie diesen. Analog gezeichnete Sketches sind ausdrücklich erlaubt, achten Sie auf Lesbarkeit und eine angemessene Qualität der eingebundenen Scans.
 
+![Screenshot_2023-03-10_113035](uploads/93a250b16462494f760f0541267e22a5/Screenshot_2023-03-10_113035.png)
+![Screenshot_2023-03-10_113103](uploads/3a8a3bea547e6cd6a152fc842842efa1/Screenshot_2023-03-10_113103.png)
+![Screenshot_2023-03-10_113118](uploads/88b50bc6059b160361bdebd5b48f8600/Screenshot_2023-03-10_113118.png)
+![Screenshot_2023-03-10_113216](uploads/0c70fe7b47db2b31dd03a1efd0b63b69/Screenshot_2023-03-10_113216.png)
+![Screenshot_2023-03-10_113250](uploads/44bb98a6f810b82b2b836568a3b01a6a/Screenshot_2023-03-10_113250.png)
+![Screenshot_2023-03-10_114445](uploads/6655a326ff337aa3e2dbe127fb21d34d/Screenshot_2023-03-10_114445.png)
+
+
 # 6. Projektplan
 
 > Dieser Abschnitt soll die Aufteilung der Verantwortlichkeiten im Projektteam beschreiben und einen groben Zeitplan mit Meilensteinen beinhalten. Dieser Zeitplan soll folgende Fragestellungen beantworten:
