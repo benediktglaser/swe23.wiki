@@ -35,4 +35,4 @@ Jona Müller:
 
 ## Inhalt
 
- [Software Konzept](Software Konzept) `Status: WIP`![ddd](uploads/7f095419aa7c7623851ac8e0dfff3981/ddd.png)
+ [Software Konzept](Software Konzept) `Status: WIP`
