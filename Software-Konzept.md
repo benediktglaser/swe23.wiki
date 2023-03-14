@@ -24,7 +24,12 @@ Zu Beginn des Projektes ist es ausreichend, ein entsprechendes Komponentendiagra
 ![KomponentenDiagramm](uploads/4aeef8db6f965b47c9fc7bfc37ce7ca7/KomponentenDiagramm.png)
 
 [¹]: https://arc42.org (Zugriff: 17.02.2023)
+**Ablauf Datenübertragung zwischen den Systemen:**
+![ScreenShot_14.03.2023_12_00_05](uploads/52d8b3281197f24a2943b9a6bf4ab8ed/ScreenShot_14.03.2023_12_00_05.png)
 
+
+**Ablauf Einrichtung der Systeme:**
+![ScreenShot_14.03.2023_11_59_33](uploads/886d6f5f42f962f9b4440728d30a7a42/ScreenShot_14.03.2023_11_59_33.png)
 # 5. GUI Prototyp
 
 > Dieser Abschnitt soll die Kernfunktionalitäten des Webapps ahand eines GUI Prototyps darstellen. Erstellen Sie dazu einfache GUI Mockups und beschreiben Sie diesen. Analog gezeichnete Sketches sind ausdrücklich erlaubt, achten Sie auf Lesbarkeit und eine angemessene Qualität der eingebundenen Scans.
