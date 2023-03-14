@@ -15,7 +15,9 @@ Des Weiteren ist an jedem Gewächshaus ein QR-Code angebracht, über den man auf
 
 Ein Image im Inline-Style eingebunden:
 
-![UML Klassendiagramm]
+![ScreenShot_14.03.2023_11_52_32](uploads/6dd505e0867c409f533601852a8aaf17/ScreenShot_14.03.2023_11_52_32.png)
+
+Userx ist die Basisklasse für alle vier möglichen Nutzer, diese werden über ein Set identifiziert, in dem das Enum “Roles” steht. Einer SensorStation ist genau einem AccessPoint zugeordnet, jeder AccessPoint kann soviele Sensorstationen betreuen, wie es seine Verbindung zulässt. Die Klasse SensorData enthält den Typen der Daten (Wassergehalt, Luftqualität, usw.), den Messwert selbst, einen Wert, ob der Grenzwert überschritten wurde und die Farbe, in der die LED blinken soll, als String.
 
 Ein Image im Reference-Style eingebunden:
 
@@ -35,16 +37,12 @@ Zu Beginn des Projektes ist es ausreichend, ein entsprechendes Komponentendiagra
 
 > Dieser Abschnitt soll die Kernfunktionalitäten des Webapps ahand eines GUI Prototyps darstellen. Erstellen Sie dazu einfache GUI Mockups und beschreiben Sie diesen. Analog gezeichnete Sketches sind ausdrücklich erlaubt, achten Sie auf Lesbarkeit und eine angemessene Qualität der eingebundenen Scans.
 
-![Screenshot_2023-03-13_120830](uploads/f42f887c7297c05034248753278d5916/Screenshot_2023-03-13_120830.png)
 ![Screenshot_2023-03-10_113035](uploads/93a250b16462494f760f0541267e22a5/Screenshot_2023-03-10_113035.png)
 ![Screenshot_2023-03-10_113103](uploads/3a8a3bea547e6cd6a152fc842842efa1/Screenshot_2023-03-10_113103.png)
 ![Screenshot_2023-03-10_113118](uploads/88b50bc6059b160361bdebd5b48f8600/Screenshot_2023-03-10_113118.png)
 ![Screenshot_2023-03-10_113216](uploads/0c70fe7b47db2b31dd03a1efd0b63b69/Screenshot_2023-03-10_113216.png)
 ![Screenshot_2023-03-10_113250](uploads/44bb98a6f810b82b2b836568a3b01a6a/Screenshot_2023-03-10_113250.png)
 ![Screenshot_2023-03-10_114445](uploads/6655a326ff337aa3e2dbe127fb21d34d/Screenshot_2023-03-10_114445.png)
-![galerie_for_visitors](uploads/9bdd232fbcb6373f6852f0112e471146/galerie_for_visitors.png)
-![dashboard](uploads/6d2b0e1ae27f3c8e870c240293b0af5e/dashboard.png)
-![dashboard_user](uploads/fb6066b7ce71bd2637a9d9e6d28aec71/dashboard_user.png)
 
 
 # 6. Projektplan
