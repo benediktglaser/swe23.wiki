@@ -37,12 +37,16 @@ Zu Beginn des Projektes ist es ausreichend, ein entsprechendes Komponentendiagra
 
 > Dieser Abschnitt soll die Kernfunktionalitäten des Webapps ahand eines GUI Prototyps darstellen. Erstellen Sie dazu einfache GUI Mockups und beschreiben Sie diesen. Analog gezeichnete Sketches sind ausdrücklich erlaubt, achten Sie auf Lesbarkeit und eine angemessene Qualität der eingebundenen Scans.
 
+![Screenshot_2023-03-13_120830](uploads/d1ca494a2010823f6489596b7ac8436f/Screenshot_2023-03-13_120830.png)
 ![Screenshot_2023-03-10_113035](uploads/93a250b16462494f760f0541267e22a5/Screenshot_2023-03-10_113035.png)
 ![Screenshot_2023-03-10_113103](uploads/3a8a3bea547e6cd6a152fc842842efa1/Screenshot_2023-03-10_113103.png)
 ![Screenshot_2023-03-10_113118](uploads/88b50bc6059b160361bdebd5b48f8600/Screenshot_2023-03-10_113118.png)
 ![Screenshot_2023-03-10_113216](uploads/0c70fe7b47db2b31dd03a1efd0b63b69/Screenshot_2023-03-10_113216.png)
 ![Screenshot_2023-03-10_113250](uploads/44bb98a6f810b82b2b836568a3b01a6a/Screenshot_2023-03-10_113250.png)
 ![Screenshot_2023-03-10_114445](uploads/6655a326ff337aa3e2dbe127fb21d34d/Screenshot_2023-03-10_114445.png)
+![dashboard](uploads/f6882acb8ac0610f3b929d183095d70f/dashboard.png)
+![dashboard_user](uploads/792bcc2c4b9a686e3bf5b472a84829fc/dashboard_user.png)
+![galerie_for_visitors](uploads/953610f975ae4f3791b1c777f8bc00dc/galerie_for_visitors.png)
 
 
 # 7. Projektplan
