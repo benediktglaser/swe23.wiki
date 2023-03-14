@@ -7,8 +7,6 @@ Des Weiteren ist an jedem Gewächshaus ein QR-Code angebracht, über den man auf
 
 # 2. Use Cases
 
-> Dieser Abschnitt gibt einen Überblick über die Akteuer und deren Anforderungen an das System. Hierzu soll ein Use Case Diagramm erstellt werden und mit entsprechenden textuellen Beschreibungen der Use Cases (Vorbedingung, Basisablauf, Alternativen, involvierte Klassen, vgl. **TODO** Vorlesungsunterlagen) ergänzt werden. Orientieren Sie sich für diesen Abschnitt an den **TODO: check** Vorlesungsfolien und dem in der Vorlesung besprochnenen Beispiel (Terminverwaltung) **TODO: check end**
-
 # 3. Klassendiagramm
 
 >
@@ -18,62 +16,123 @@ Userx ist die Basisklasse für alle vier möglichen Nutzer, diese werden über e
 
 # 4. SW-Architektur
 
-> Dieser Abschnitt soll die Bausteinsicht (Komponenten des Systems), Laufzeitsicht (Abläufe und Beziehungen zwischen den Komponenten) und Verteilungssicht (vlg. Beschreibung der technischen Infrastruktur des Systems und deren Beziehung zu den Komponenten) basierend auf dem arc42[¹] Template dokumentieren. 
-Zu Beginn des Projektes ist es ausreichend, ein entsprechendes Komponentendiagramm des Systems anzufertigen. Ergänzen Sie in der Endversion am Ende des Projektes Diagramme für die Laufzeitsicht und Verteilungssicht des Systems.
-
 ![KomponentenDiagramm](uploads/4aeef8db6f965b47c9fc7bfc37ce7ca7/KomponentenDiagramm.png)
 
 [¹]: https://arc42.org (Zugriff: 17.02.2023)
 **Ablauf Datenübertragung zwischen den Systemen:**
+
 ![ScreenShot_14.03.2023_12_00_05](uploads/a7f97f46f981c7492bb16b106d111e02/ScreenShot_14.03.2023_12_00_05.png)
 
 
 **Ablauf Einrichtung der Systeme:**
+
 ![ScreenShot_14.03.2023_11_59_33](uploads/3e461552776dd307c292c872d4630d3e/ScreenShot_14.03.2023_11_59_33.png)
 
 # 5. Ausfallsicherheit
 
+**T1: Eingeschränkte Kommunikation zwischen Arduino Sensorstationen und Minirechner**
+- Daten, die von dem Arduino kommen, werden nicht in die Datenbank aufgenommen, da sie u.U. verfälscht sind
+- Warten, bis Verbindung besser wird
+
+**T2: Unerwarteter Neustart eines Minirechners (Raspberry)**
+- muss gewährleistet sein, dass alle Sensorstationen, die vor dem Neustart verbunden waren, wieder eine Verbindung aufgebaut wird
+- Skripte zur automatischen Wiederherstellung der Verbindung
+- Daten, die in dieser Zeit zum Raspberry gesendet wurden, sind verloren
+
+**T3: Temporärer Ausfall der Kommunikationswege zwischen Minirechnern und zentralem Backend**
+- Daten (bis zu einem Gewissen Punkt) buffern bis Verbindung wiederhergestellt wurde
+- automatische Wiederherstellung der Verbindung
+
+**T4: Kurzfristiger Ausfall des zentralen Backends.**
+- Benachrichtigung alle Benutzer über den den Ausfall
+
+**T5: Ausfall der Sensorstation**
+- Verbindung zum AccessPoint ist eingeschränkt, aber Stromversorgung ist vorhanden:
+optisches und akustisches Signal (blinken)
+- kompletter Ausfall des Strom:
+AccessPoint sendet Nachricht an den Webserver, ein Admin sieht diese Fehlermeldung und muss dann die Sensorstation warten und gegebenenfalls neu einrichten.
+
+
 # 6. GUI Prototyp
 
-> Dieser Abschnitt soll die Kernfunktionalitäten des Webapps ahand eines GUI Prototyps darstellen. Erstellen Sie dazu einfache GUI Mockups und beschreiben Sie diesen. Analog gezeichnete Sketches sind ausdrücklich erlaubt, achten Sie auf Lesbarkeit und eine angemessene Qualität der eingebundenen Scans.
-
-Login-Page für alle Rollen:
+**Login-Page für alle Rollen:**
 
 ![Screenshot_2023-03-13_120830](uploads/d1ca494a2010823f6489596b7ac8436f/Screenshot_2023-03-13_120830.png)
 
-Sicht des Admins auf die Sensorstationen bzw. Sicht des Gärtners auf die ihm zugeteilten Stationen:
+**Sicht des Admins auf die Sensorstationen bzw. Sicht des Gärtners auf die ihm zugeteilten Stationen:**
 
 ![Screenshot_2023-03-10_113035](uploads/93a250b16462494f760f0541267e22a5/Screenshot_2023-03-10_113035.png)
 
-Sicht des Admins auf die User-Daten und mögliche Verwaltung:
+**Sicht des Admins auf die User-Daten und mögliche Verwaltung:**
 
 ![Screenshot_2023-03-10_113103](uploads/3a8a3bea547e6cd6a152fc842842efa1/Screenshot_2023-03-10_113103.png)
 
-Sicht des  Admins auf die Access Points und deren Verwaltung:
+**Sicht des  Admins auf die Access Points und deren Verwaltung:**
 
-![Screenshot_2023-03-10_113118](uploads/88b50bc6059b160361bdebd5b48f8600/Screenshot_2023-03-10_113118.png)
+![Screenshot_2023-03-10_113250](uploads/c63a79a54f6aae3defe66ffa0fcf1b97/Screenshot_2023-03-10_113250.png)
 
-Sicht des Gärtners auf die Messwerte und der Daten der Pflanzen:
+**Sicht des Gärtners auf die Messwerte und der Daten der Pflanzen:**
 
 ![Screenshot_2023-03-10_114445](uploads/6655a326ff337aa3e2dbe127fb21d34d/Screenshot_2023-03-10_114445.png)
 
-Sicht des Gärtners auf die Bildergalerien seiner Pflanzen:
+**Sicht des Gärtners auf die Bildergalerien seiner Pflanzen:**
 
 ![dashboard](uploads/f6882acb8ac0610f3b929d183095d70f/dashboard.png)
 
-Sicht des Nutzers auf sein Dashboard:
+**Sicht des Nutzers auf sein Dashboard:**
 
 ![dashboard_user](uploads/792bcc2c4b9a686e3bf5b472a84829fc/dashboard_user.png)
 
-Sicht des Besuchers (über den QR-Code):
+**Sicht des Besuchers (über den QR-Code):**
 
 ![galerie_for_visitors](uploads/953610f975ae4f3791b1c777f8bc00dc/galerie_for_visitors.png)
 
 
 # 7. Projektplan
 
-> Dieser Abschnitt soll die Aufteilung der Verantwortlichkeiten im Projektteam beschreiben und einen groben Zeitplan mit Meilensteinen beinhalten. Dieser Zeitplan soll folgende Fragestellungen beantworten:
-> - In welchen Inkrementen wird das System implementiert (wann sind diese Inkremente fertig und welche Funktionalität ist in ihnen umgesetzt?) Bitte beachten Sie, dass ein Inkrement ein qualitätsgesichertes, lauffähiges Stück Software darstellt.
-> - Welche anderen Aufgaben werden bis wann erledigt?
+## 7.1	Verantwortlichkeiten
+
+**Marco Cotrotzo: **
+- REST API mit Spring Framework, 
+- Testdrehbücher und Abnahmetests, 
+- Java Webapp
+
+**Benedikt Glaser:**
+- Arduino
+- Python, REST und Co @ Raspberry Pi
+- Kontaktperson
+
+**Medin Jasharoski:**
+- REST API mit Spring Framework, 
+- Testdrehbücher und Abnahmetests, 
+- Java Webapp
+
+**Andreas Kirchmair:**
+- Github
+- Arduino
+- Bluetooth
+
+**Jona Müller:**
+- Python, REST und Co @ Raspberry Pi
+- Bluetooth
+- Java Webapp
+
+## 7.2	Milestones
+
+- 16. 3 Einrichtung Git
+- 16.3 Konzept fertig
+- 23.3 Implementierung fachliche Komponenten (Models) zwischen Raspberry & Webserver
+- 23.3 Steckplan fertig
+- 30.3 REST-Schnittstellen
+- 6.4 Bluetooth Verbindung zw. Arduino & Raspberry
+- 20.4 Hardwareaufbau fertig
+- 10.5 Lauffähiges Projekt
+- 18.5 Bugfixes & Implementation
+- 19.5 Lauffähiges Projekt + Präsentation
+- 24. 5 Bugfixes & Implementation
+- 25.5 Abnahmetests
+- 20.6 Bugfixes & Dokumentierung (ARC 42)
+- 22.6 finale Abgabe + Präsentation
+
 ```
 
