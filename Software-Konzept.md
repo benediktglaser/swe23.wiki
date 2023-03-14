@@ -7,6 +7,10 @@ Des Weiteren ist an jedem Gewächshaus ein QR-Code angebracht, über den man auf
 
 # 2. Use Cases
 
+## 2.1 Use Cases Diagramm
+
+![UseCases_1_](uploads/ef737b2c008ba3d3c6e23e8eed8ca399/UseCases_1_.png)
+
 # 3. Klassendiagramm
 
 >
