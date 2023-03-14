@@ -92,7 +92,7 @@ AccessPoint sendet Nachricht an den Webserver, ein Admin sieht diese Fehlermeldu
 
 ## 7.1	Verantwortlichkeiten
 
-**Marco Cotrotzo: **
+**Marco Cotrotzo:**
 - REST API mit Spring Framework, 
 - Testdrehbücher und Abnahmetests, 
 - Java Webapp
