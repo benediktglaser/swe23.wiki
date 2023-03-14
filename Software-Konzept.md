@@ -30,7 +30,10 @@ Zu Beginn des Projektes ist es ausreichend, ein entsprechendes Komponentendiagra
 
 **Ablauf Einrichtung der Systeme:**
 ![ScreenShot_14.03.2023_11_59_33](uploads/3e461552776dd307c292c872d4630d3e/ScreenShot_14.03.2023_11_59_33.png)
-# 5. GUI Prototyp
+
+# 5. Ausfallsicherheit
+
+# 6. GUI Prototyp
 
 > Dieser Abschnitt soll die Kernfunktionalitäten des Webapps ahand eines GUI Prototyps darstellen. Erstellen Sie dazu einfache GUI Mockups und beschreiben Sie diesen. Analog gezeichnete Sketches sind ausdrücklich erlaubt, achten Sie auf Lesbarkeit und eine angemessene Qualität der eingebundenen Scans.
 
@@ -42,7 +45,7 @@ Zu Beginn des Projektes ist es ausreichend, ein entsprechendes Komponentendiagra
 ![Screenshot_2023-03-10_114445](uploads/6655a326ff337aa3e2dbe127fb21d34d/Screenshot_2023-03-10_114445.png)
 
 
-# 6. Projektplan
+# 7. Projektplan
 
 > Dieser Abschnitt soll die Aufteilung der Verantwortlichkeiten im Projektteam beschreiben und einen groben Zeitplan mit Meilensteinen beinhalten. Dieser Zeitplan soll folgende Fragestellungen beantworten:
 > - In welchen Inkrementen wird das System implementiert (wann sind diese Inkremente fertig und welche Funktionalität ist in ihnen umgesetzt?) Bitte beachten Sie, dass ein Inkrement ein qualitätsgesichertes, lauffähiges Stück Software darstellt.
