@@ -219,9 +219,12 @@ Userx ist die Basisklasse für alle vier möglichen Nutzer, diese werden über e
 
 # 4. SW-Architektur
 
-![KomponentenDiagramm](uploads/4aeef8db6f965b47c9fc7bfc37ce7ca7/KomponentenDiagramm.png)
+## 4.1 Komponentendiagramm
+![KomponentenDiagramm](uploads/5f7c76d027f6c0df21e0ed6eeaa4c410/KomponentenDiagramm.png)
 
 [¹]: https://arc42.org (Zugriff: 17.02.2023)
+
+## 4.2 Laufzeitdiagramm
 **Ablauf Datenübertragung zwischen den Systemen:**
 
 ![ScreenShot_14.03.2023_12_00_05](uploads/a7f97f46f981c7492bb16b106d111e02/ScreenShot_14.03.2023_12_00_05.png)
