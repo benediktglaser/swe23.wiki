@@ -361,7 +361,7 @@ Apache Maven ist für das Build-Management zuständig. Mit dieser Technologie we
 
 **Jona Müller:**
 - Python, REST und Co @ Raspberry Pi
-- Bluetooth
+- Testdrehbücher und Abnahmetests
 - Java Webapp
 
 ## 8.2	Milestones
