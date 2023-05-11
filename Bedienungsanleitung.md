@@ -21,6 +21,8 @@ Um einen Nutzer zu bearbeiten, wählen Sie beim entsprechenden Eintrag bearbeite
 Um einen neuen Nutzer anzulegen, wählen Sie das entsprechende Icon. Von dort aus können Daten eingegeben werden. Die gewünschten Rollen können durch das Anklicken der entsprechenden Boxen gewählt werden. Achtung, der “Enabled”-Haken ist standardmäßig abgewählt.
 
 # 2 AccessPoint
+# 2.1 AccessPoint Konfigurieren
+Der AccessPoint startet bei jedem Start automatisch das notwendige Programm. Um verschiedene Parameter wie z.B. Name oder Addresse des Webservers zu ändern. Öffnen Sie hierzu das `conf.yaml`-file im python-Ordner des Pi's. Hier finden Sie die Parameter `address`, `interval` und `name`. `address` ist die Addresse des Webserver, `interval` das Standardübertragungsinterval und `name` der Name des AccessPoint. Nach dem verändern der Werte muss der Pi neu gestartet werden um die Änderungen zu übernehmen.
 
 # 3 SensorStation
 # 3.1 Overview
@@ -32,3 +34,4 @@ Um die SensorStation mit dem AccessPoint zu verbinden, stellen Sie zuerst sicher
 Klicken Sie nun auf den Button SensorStations und anschließend auf den  Button Activate Couple-Mode. Der AccessPoint befindet sich nun im CoupleMode. Dies wird auf dem CLI des Raspberry Pi's durch die Meldung CoupleMode: True ausgegeben.
 Als nächstes muss die SensorStation in den Couple-Mode versetzt werden. Drücken Sie dazu den "äußeren" Knopf wie auf dem Diagram in 3.1 zu sehen.
 Die SensorStation sollte nun im Webinterface als verfügbar aufscheinen. Klicken Sie den Verbinden-Button um eine Verbindung zur SensorStation herzustellen. Die SensorStation hört nun auf zu blinken und bestätigt die Verbindung akustisch.
+![image](uploads/93af8695d7f5ae83ce6ae70f280a1d5d/image.png)
