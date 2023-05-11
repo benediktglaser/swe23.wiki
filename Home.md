@@ -50,6 +50,5 @@ Bilder löschen
 Limits ändern
 Graphen
 Fehlermeldung stornieren
-Gärtner zuweisen
 Intervall ändern
 `
