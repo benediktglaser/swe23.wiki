@@ -44,4 +44,4 @@ Jona Müller:
 
 [Software Konzept](Software%20Konzept) `Status: WIP`
 
-[Test Script](test_sscript)
+[Testscript](Testscript)
