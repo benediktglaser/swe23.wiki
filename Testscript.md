@@ -1,3 +1,5 @@
+
+
 # Login User
 
 ## 1 Testvorbereitung
@@ -7,7 +9,7 @@ Zu Testbeginn sind folgende Nutzer eingerichtet:
 
 | **Nutzer** | **Passwort** | **Rolle** | **Anmerkung** |
 |------------|--------------|-----------|---------------|
-| user1 | passwd | User |  |
+| user2 | passwd | User |  |
 | admin | passwd | Admin |  |
 
 ## 2 Testprotokoll
@@ -88,7 +90,7 @@ Zu Testbeginn sind folgende Nutzer eingerichtet:
 
 | **Nutzer** | **Passwort** | **Rolle** | **Anmerkung** |
 |------------|--------------|-----------|---------------|
-| user1 | passwd | User |  |
+| user2 | passwd | User |  |
 
 ## 2 Testprotokoll
 Testdatum:
@@ -171,7 +173,43 @@ Testumgebung:
 |  **Verbinden SensorStation**  ||
 |--|--|
 | **Ausgangszustand** | Der Nutzer admin ist angemeldet und befindet sich am Dashboard. |
-| **Aktion:** | 1. Der Nutzer wählt beim entsprechenden Access-Point den Button Sensorstations. <br> 2. Der Nutzer klickt den Button Activate Couplemode. <br> 3. Der Coupling-Button an der SensorStation wird gedrückt. <br> 4. Die SensorStation scheint in der Liste verfügbarer Geräte auf. <br> 5. <br> 6. <br> 7. <br> 8. <br> 9. |
+| **Aktion:** | 1. Der Nutzer wählt beim entsprechenden Access-Point den Button Sensorstations. <br> 2. Der Nutzer klickt den Button Activate Couplemode. <br> 3. Der (äußere) Coupling-Button an der SensorStation wird gedrückt. <br> 4. Die SensorStation scheint in der Liste verfügbarer Geräte auf. <br> 5.  Der Nutzer klickt auf den Verbinden-Button |
 | **Erwarteter Ergebniszustand:** | Die SensorStation ist verbunden. |
+|**Beobachtete Abweichungen:**||
+|| O OK <br> O kosmetische Abweichungen<br> O mittlere Abweichungen<br> O große Abweichungen<br> O System unbenutzbar|
+
+# Zuweisung SensorStations
+
+## 1 Testvorbereitung
+Der Webserver, AccessPoint und SensorStationsind gestartet und miteinander verbunden
+### 1.1 Testdaten
+Zu Testbeginn sind folgende Nutzer eingerichtet:
+
+| **Nutzer** | **Passwort** | **Rolle** | **Anmerkung** |
+|------------|--------------|-----------|---------------|
+| user1 | passwd | Gardener |  |
+| admin | passwd | Admin |  |
+
+## 2 Testprotokoll
+Testdatum:
+Tester:
+Getestete Version:
+Testeingangskriterien erfüllt:
+Testumgebung:
+
+## 3 Testfälle
+|  **Zuweisung SensorStations**  ||
+|--|--|
+| **Ausgangszustand** | Der Nutzer admin ist angemeldet und befindet sich auf dem Dashboard. |
+| **Aktion:** | 1. Der Nutzer klickt bei einem beliebigen AccessPoint auf den Button SensorStations. <br> 2. Der Nutzer klickt bei einer beliebigen SensorStation auf den Button Assign. <br> 3. Der Nutzer beginnt user1 in das Textfeld einzutippen. <br> 4. user1 wird unter dem Textfeld angezeigt. <br> 5a. Der Nutzer gibt den Namen fertig ein. <br> 5b. Der Nutzer klickt den vorgeschlagenen Namen an <br> 6. Der Nutzer klickt den Button Submit <br> 8. Der Nutzer schließt das Dialogfenster durch das X oben rechts. <br> 9. Der Nutzer wählt das Raster Logout <br> 10. Der Nutzer meldet sich mit user1 an |
+| **Erwarteter Ergebniszustand:** | Die zugewiesene SensorStation scheint auf dem Dashboard von user1 auf. |
+|**Beobachtete Abweichungen:**||
+|| O OK <br> O kosmetische Abweichungen<br> O mittlere Abweichungen<br> O große Abweichungen<br> O System unbenutzbar|
+
+|  **Zuweisung falscher Nutzer SensorStations**  ||
+|--|--|
+| **Ausgangszustand** | Der Nutzer admin ist angemeldet und befindet sich auf dem Dashboard. |
+| **Aktion:** | 1. Der Nutzer klickt bei einem beliebigen AccessPoint auf den Button SensorStations. <br> 2. Der Nutzer klickt bei einer beliebigen SensorStation auf den Button Assign. <br> 3. Der Nutzer beginnt einen nicht existierenden Nutzer oder einen Nutzer ohne Gardener-Berechtigung in das Textfeld einzutippen. <br> 4. Der Nutzer klickt den Button Submit <br> 5. Die Fehlermeldung Username does not exist erscheint |
+| **Erwarteter Ergebniszustand:** | Die SensorStation wurde nicht zugewiesen. |
 |**Beobachtete Abweichungen:**||
 || O OK <br> O kosmetische Abweichungen<br> O mittlere Abweichungen<br> O große Abweichungen<br> O System unbenutzbar|
