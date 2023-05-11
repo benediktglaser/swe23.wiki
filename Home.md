@@ -45,12 +45,7 @@ Jona Müller:
 [Software Konzept](Software%20Konzept) `Status: WIP`
 
 [Testscript](Testscript)
-`TODO:
-Bilder löschen
-Limits ändern
-Graphen
-Fehlermeldung stornieren
-Intervall ändern
-`
+`TODO: Bilder löschen, Limits ändern, Graphen, Fehlermeldung stornieren, Intervall ändern`
 
 [Bedienungsanleitung](Bedienungsanleitung)
+`TODO: Quick-Start-Guide`
