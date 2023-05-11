@@ -52,3 +52,5 @@ Graphen
 Fehlermeldung stornieren
 Intervall ändern
 `
+
+[Bedienungsanleitung](Bedienungsanleitung)
