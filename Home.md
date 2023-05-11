@@ -49,3 +49,5 @@ Jona Müller:
 
 [Bedienungsanleitung](Bedienungsanleitung)
 `TODO: Quick-Start-Guide`
+
+[Zeitaufzeichnung](Zeitaufzeichnung)
