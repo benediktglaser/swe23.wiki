@@ -1,0 +1,32 @@
+# 1 Nutzer
+## 1.1 Vorhandene Nutzer
+| **username** | **password** | **role(s)**
+| ------ | ------ | ------ |
+| amdin | passwd | ADMIN |
+| dave | passwd | USER, ADMIN |
+| elvis | passwd | GARDENER, ADMIN |
+| magret | passwd | USER |
+| michael | passwd | USER |
+| petersen | passwd | GARDENER, USER |
+| user1 | passwd | GARDENER |
+| user2 | passwd | USER |
+
+## 1.2 Nutzer Verwalten (Anlegen, Löschen, Bearbeiten)
+Nutzer können von Administratoren verwaltet werden. Melden Sie sich dazu mit einem Administrator an und wählen Sie den Raster “Manage Users”. Von dort aus können Sie
+1. Bestehende Nutzer bearbeiten
+2. Bestehende Nutzer löschen
+3. Bestehende Nutzer deaktivieren
+4. Neue Nutzer anlegen
+Um einen Nutzer zu bearbeiten, wählen Sie beim entsprechenden Eintrag bearbeiten. Von dort aus können diverse Daten angepasst werden. **Username und Passwort können nicht geändert werden**. Wird den “Enabled”-Haken abgewählt, kann sich der Nutzer nicht mehr anmelden, seine Daten bleiben aber vorhanden und können zu einem späteren Zeitpunkt wieder aktiviert werden. Nach den gewünschten Änderungen das Speichern nicht vergessen!
+Um einen neuen Nutzer anzulegen, wählen Sie das entsprechende Icon. Von dort aus können Daten eingegeben werden. Die gewünschten Rollen können durch das Anklicken der entsprechenden Boxen gewählt werden. Achtung, der “Enabled”-Haken ist standardmäßig abgewählt.
+
+# 2 AccessPoint
+
+# 3 SensorStation
+# 3.1 Overview
+![image2](uploads/779eb54b4fe1fd579ee70de71e8e45dd/image2.png)
+
+# 3.2 SensorStation mit AccessPoint verbinden
+Um die SensorStation mit dem AccessPoint zu verbinden, stellen Sie zuerst sicher, dass der AccessPoint mit dem Webserver verbunden ist. Melden Sie sich dazu mit einem Nutzer mit ADMIN-Berechtigungen an und wählen Sie den Raster AccessPoints. Der AccessPoint muss sich in der Liste befinden und die Connected- und Enabled-Haken müssen gewählt sein.
+![image4](uploads/6fa03e6464d22b96560a0badfd698f91/image4.png)
+Klicken Sie nun auf den Button SensorStations und anschließend auf den  Button. Der AccessPoint befindet sich nun im CoupleMode. 
