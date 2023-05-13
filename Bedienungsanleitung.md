@@ -46,4 +46,5 @@ Wenn einer oder mehrere der gemessenen Werte den jeweiligen eingestellten Grenzw
 | Luftfeuchtigkeit | gelb |
 | Erdfeuchtigkeit | türkis |
 | Lichtintensität | violett |
+
 Um den Alarm zu stornieren drücken Sie auf den "innen" Button des Steckbrettes. Achtung, wenn die Werteabweichung nicht aufgehoben ist tritt der Alarm erneut auf!
