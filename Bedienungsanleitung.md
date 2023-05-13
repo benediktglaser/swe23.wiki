@@ -22,7 +22,7 @@ Um einen neuen Nutzer anzulegen, wählen Sie das entsprechende Icon. Von dort au
 
 # 2 AccessPoint
 # 2.1 AccessPoint Konfigurieren
-Der AccessPoint startet bei jedem Start automatisch das notwendige Programm. Um verschiedene Parameter wie z.B. Name oder Addresse des Webservers zu ändern. Öffnen Sie hierzu das `conf.yaml`-file im python-Ordner des Pi's. Hier finden Sie die Parameter `address`, `interval` und `name`. `address` ist die Addresse des Webserver, `interval` das Standardübertragungsinterval und `name` der Name des AccessPoint. Nach dem verändern der Werte muss der Pi neu gestartet werden um die Änderungen zu übernehmen.
+Der AccessPoint führt bei jedem Start automatisch das notwendige Programm aus. Um verschiedene Parameter wie z.B. Name oder Addresse des Webservers zu ändern öffnen Sie das `conf.yaml`-file im python-Ordner des Pi's. Hier finden Sie die Parameter `address`, `interval` und `name`. `address` ist die Addresse des Webserver, `interval` das Standardübertragungsinterval und `name` der Name des AccessPoint. Nach dem verändern der Werte muss der Pi neu gestartet werden um die Änderungen zu übernehmen.
 
 # 3 SensorStation
 ## 3.1 Overview
