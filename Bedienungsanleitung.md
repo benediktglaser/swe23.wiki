@@ -34,7 +34,7 @@ Um die SensorStation mit dem AccessPoint zu verbinden, stellen Sie zuerst sicher
 Bevor Sie den Arduino der SensorStation starten, stellen Sie die gewünschte ID über den DIP-Schalter ein. Klicken Sie nun auf den Button SensorStations und anschließend auf den  Button Activate Couple-Mode. Der AccessPoint befindet sich nun im CoupleMode. Dies wird auf dem CLI des Raspberry Pi's durch die Meldung CoupleMode: True ausgegeben.
 Als nächstes muss die SensorStation in den Couple-Mode versetzt werden. Drücken Sie dazu den "äußeren" Knopf wie auf dem Diagram in 3.1 zu sehen.
 Die SensorStation sollte nun im Webinterface als verfügbar aufscheinen. Klicken Sie den Verbinden-Button um eine Verbindung zur SensorStation herzustellen. Die SensorStation hört nun auf zu blinken und bestätigt die Verbindung akustisch.
-![image](uploads/93af8695d7f5ae83ce6ae70f280a1d5d/image.png)
+![image](uploads/9f3306229b8e73f8a5dc6f64604298e0/image.png)
 
 ## 3.3 Alarm stornieren
 Wenn einer oder mehrere der gemessenen Werte den jeweiligen eingestellten Grenzwert Über- bzw. Unterschreitet wird nach einer konfigurierbaren Zeit ein visueller Alarm an der Sensorstation ausgegeben. Die erfolgt in Form der RBG-LED. Die Farbcodes bedeuten die Über-/Unterschreitung von folgendem Wert:
