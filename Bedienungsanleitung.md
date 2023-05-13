@@ -25,13 +25,25 @@ Um einen neuen Nutzer anzulegen, wählen Sie das entsprechende Icon. Von dort au
 Der AccessPoint startet bei jedem Start automatisch das notwendige Programm. Um verschiedene Parameter wie z.B. Name oder Addresse des Webservers zu ändern. Öffnen Sie hierzu das `conf.yaml`-file im python-Ordner des Pi's. Hier finden Sie die Parameter `address`, `interval` und `name`. `address` ist die Addresse des Webserver, `interval` das Standardübertragungsinterval und `name` der Name des AccessPoint. Nach dem verändern der Werte muss der Pi neu gestartet werden um die Änderungen zu übernehmen.
 
 # 3 SensorStation
-# 3.1 Overview
+## 3.1 Overview
 ![image2](uploads/779eb54b4fe1fd579ee70de71e8e45dd/image2.png)
 
-# 3.2 SensorStation mit AccessPoint verbinden
+## 3.2 SensorStation mit AccessPoint verbinden
 Um die SensorStation mit dem AccessPoint zu verbinden, stellen Sie zuerst sicher, dass der AccessPoint mit dem Webserver verbunden ist. Melden Sie sich dazu mit einem Nutzer mit ADMIN-Berechtigungen an und wählen Sie den Raster AccessPoints. Der AccessPoint muss sich in der Liste befinden und die Connected- und Enabled-Haken müssen gewählt sein.
 ![image4](uploads/6fa03e6464d22b96560a0badfd698f91/image4.png)
 Bevor Sie den Arduino der SensorStation starten, stellen Sie die gewünschte ID über den DIP-Schalter ein. Klicken Sie nun auf den Button SensorStations und anschließend auf den  Button Activate Couple-Mode. Der AccessPoint befindet sich nun im CoupleMode. Dies wird auf dem CLI des Raspberry Pi's durch die Meldung CoupleMode: True ausgegeben.
 Als nächstes muss die SensorStation in den Couple-Mode versetzt werden. Drücken Sie dazu den "äußeren" Knopf wie auf dem Diagram in 3.1 zu sehen.
 Die SensorStation sollte nun im Webinterface als verfügbar aufscheinen. Klicken Sie den Verbinden-Button um eine Verbindung zur SensorStation herzustellen. Die SensorStation hört nun auf zu blinken und bestätigt die Verbindung akustisch.
 ![image](uploads/93af8695d7f5ae83ce6ae70f280a1d5d/image.png)
+
+## 3.3 Alarm stornieren
+Wenn einer oder mehrere der gemessenen Werte den jeweiligen eingestellten Grenzwert Über- bzw. Unterschreitet wird nach einer konfigurierbaren Zeit ein visueller Alarm an der Sensorstation ausgegeben. Die erfolgt in Form der RBG-LED. Die Farbcodes bedeuten die Über-/Unterschreitung von folgendem Wert:
+| Wert | Farbe |
+| ------ | ------ |
+| Temperatur | rot |
+| Luftdruck | grün |
+| Luftqualität | blau |
+| Luftfeuchtigkeit | gelb |
+| Erdfeuchtigkeit | türkis |
+| Lichtintensität | violett |
+Um den Alarm zu stornieren drücken Sie auf den "innen" Button des Steckbrettes. Achtung, wenn die Werteabweichung nicht aufgehoben ist tritt der Alarm erneut auf!
