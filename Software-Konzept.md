@@ -219,8 +219,7 @@ Eine SensorStation beinhaltet eine Pflanze und mehrere Sensoren. Die Daten diese
 
 # 3. Klassendiagramm
 
->
-![ScreenShot_14.03.2023_11_52_32](uploads/6dd505e0867c409f533601852a8aaf17/ScreenShot_14.03.2023_11_52_32.png)
+![Fachliches_Klassendiagramm_v2.drawio](uploads/07413c2717cd8bab0d78265a73d785ca/Fachliches_Klassendiagramm_v2.drawio.png)
 
 Userx ist die Basisklasse für alle vier möglichen Nutzer, diese werden über ein Set identifiziert, in dem das Enum “Roles” steht. Einer SensorStation ist genau einem AccessPoint zugeordnet, jeder AccessPoint kann soviele Sensorstationen betreuen, wie es seine Verbindung zulässt. Die Klasse SensorData enthält den Typen der Daten (Wassergehalt, Luftqualität, usw.), den Messwert selbst, einen Wert, ob der Grenzwert überschritten wurde und die Farbe, in der die LED blinken soll, als String.
 
