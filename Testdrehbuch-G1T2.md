@@ -258,3 +258,40 @@ Testumgebung:
 | **Erwarteter Ergebniszustand:** | Der AccessPoint ist gelöscht. |
 |**Beobachtete Abweichungen:**||
 || O OK <br> O kosmetische Abweichungen<br> O mittlere Abweichungen<br> O große Abweichungen<br> O System unbenutzbar|
+
+# Logging
+
+## 1 Testvorbereitung
+Der Webserver ist gestartet.
+### 1.1 Testdaten
+Zu Testbeginn sind folgende Nutzer eingerichtet:
+
+| **Nutzer** | **Passwort** | **Rolle** | **Anmerkung** |
+|------------|--------------|-----------|---------------|
+| admin | passwd | Admin |  |
+
+## 2 Testprotokoll
+Testdatum:
+Tester:
+Getestete Version:
+Testeingangskriterien erfüllt:
+Testumgebung:
+
+## 3 Testfälle
+|  **Einsehen Logs via Webinterface**  ||
+|--|--|
+| **Ausgangszustand** | Der Webserver ist gestartet. |
+| **Aktion:** | 1. Führt beliebige Änderungen am System durch <br> 2. Der Nutzer meldet sich mit `admin` an. <br> 3. Der Nutzer wählt den Raster Audit Log. |
+| **Erwarteter Ergebniszustand:** | Die Ereignisse sind im Log gelistet. |
+|**Beobachtete Abweichungen:**||
+|| O OK <br> O kosmetische Abweichungen<br> O mittlere Abweichungen<br> O große Abweichungen<br> O System unbenutzbar|
+
+|  **Einsehen Logs via Dateien**  ||
+|--|--|
+| **Ausgangszustand** | Der Webserver ist gestartet. |
+| **Aktion:** | 1. Führt beliebige Änderungen am System durch <br> 2. Der navigiert im File-System in den Ordner `/src/main/resources`. <br> 3. Der Nutzer begutachtet die Dateien `info.log` und `warn_error.log`. |
+| **Erwarteter Ergebniszustand:** | Die Ereignisse sind in den Dateien gelistet. |
+|**Beobachtete Abweichungen:**||
+|| O OK <br> O kosmetische Abweichungen<br> O mittlere Abweichungen<br> O große Abweichungen<br> O System unbenutzbar|
+
+
