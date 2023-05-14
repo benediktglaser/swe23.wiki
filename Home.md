@@ -44,7 +44,7 @@ Jona Müller:
 
 [Software Konzept](Software%20Konzept) `Status: WIP`
 
-[Testscript](Testscript)
+[Testdrehbuch G1T2](Testdrehbuch G1T2)
 `TODO: Bilder löschen, Limits ändern, Graphen, Fehlermeldung stornieren, Intervall ändern`
 
 [Bedienungsanleitung](Bedienungsanleitung)
