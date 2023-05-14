@@ -112,7 +112,7 @@ Testumgebung:
 |  **Hochladen von Datei mit falschem Format**  ||
 |--|--|
 | **Ausgangszustand** | Der Gärtner user1 ist angemeldet und befindet sich auf der SensorStation-Ansicht. |
-| **Aktion:** | 1. Der Gärtner wählt bei radish das Gallery-Icon. <br> 2. Der Nutzer wählt den Browse-Button. <br> 3. Der Nutzer wählt einen beliebigen Dateityp, der kein .jpg oder .png ist, von seinem System. |
+| **Aktion:** | 1. Der Gärtner wählt bei radish das Gallery-Icon. <br> 2. Der Nutzer wählt den Browse-Button. <br> 3. Der Nutzer wählt einen beliebigen Dateityp, der kein .jpg oder .png ist, von seinem System. <br> 4. Der Nutzer klickt den Button Upload. |
 | **Erwarteter Ergebniszustand:** | Ein Pop-Up mit einer Warnung erscheint. |
 |**Beobachtete Abweichungen:**||
 || O OK <br> O kosmetische Abweichungen<br> O mittlere Abweichungen<br> O große Abweichungen<br> O System unbenutzbar|
