@@ -215,7 +215,7 @@ Testumgebung:
 |**Beobachtete Abweichungen:**||
 || O OK <br> O kosmetische Abweichungen<br> O mittlere Abweichungen<br> O große Abweichungen<br> O System unbenutzbar|
 
-# AccessPoints
+# AccessPoint
 
 ## 1 Testvorbereitung
 Der Webserver ist gestartet.
@@ -237,7 +237,24 @@ Testumgebung:
 |  **neuen AccessPoint registrieren**  ||
 |--|--|
 | **Ausgangszustand** | Der Webserver ist gestartet. |
-| **Aktion:** | 1. Der Nutzter löscht Benutzername und Passwort aus der `identification.yaml`-file und speichert die Änderungen. <br> 2. Der Nutzer startet den Raspberry Pi neu. <br> 3. Der Raspberry Pi gibt auf dem CLI `Register as new accesspoint` zusammen mit dem generierten Username und Passwort aus. <br> 4. Der Nutzer meldet sich mit `admin` im Webinterface an. <br> 5. Im Dashboard erscheint der neue AccessPoint. Der Enabled-Haken ist nicht gesetzt. <br> 6. Der Nutzer wählt den Enabled-Haken an. <br> 8. Am CLI des Raspberry Pi wird `successfully authenticated` ausgegeben. |
+| **Aktion:** | 1. Der Nutzter löscht Benutzername und Passwort aus der `identification.yaml`-file und speichert die Änderungen. <br> 2. Der Nutzer startet den Raspberry Pi neu. <br> 3. Der Raspberry Pi gibt auf dem CLI `Register as new accesspoint` zusammen mit dem generierten Username und Passwort aus. <br> 4. Der Nutzer meldet sich mit `admin` im Webinterface an. <br> 5. Im Dashboard erscheint der neue AccessPoint. Der Enabled-Haken ist nicht gesetzt. <br> 6. Der Nutzer wählt den Enabled-Haken an. <br> 7. Am CLI des Raspberry Pi wird `successfully authenticated` ausgegeben. |
 | **Erwarteter Ergebniszustand:** | Der AccessPoint ist registriert. |
+|**Beobachtete Abweichungen:**||
+|| O OK <br> O kosmetische Abweichungen<br> O mittlere Abweichungen<br> O große Abweichungen<br> O System unbenutzbar|
+
+|  **AccessPoint editieren**  ||
+|--|--|
+| **Ausgangszustand** | Der Webserver ist gestartet und der AccessPoint ist verbunden. |
+| **Aktion:** | 1. Der Nutzer meldet sich mit `admin` an. <br> 2. Der Nutzer wählt den Raster AccessPoints. <br> 3. Der Nutzer klickt beim entsprechenden (verbundenen) AccessPoint das Bearbeiten-Icon. <br> 4. Der Nutzer wählt einen anderen Wert für das Intervall / den Namen. <br> 5. Der Nutzer klickt den Button Save. <br> 6. Am CLI des Raspberry Pi wird ein neues Intervall ausgegeben, es handelt sich hier jedoch nicht um das vom Nutzer gewählte Intervall. |
+| **Erwarteter Ergebniszustand:** | Der Name / das Intervall des AccessPoint wurde geändert. |
+|**Beobachtete Abweichungen:**||
+|| O OK <br> O kosmetische Abweichungen<br> O mittlere Abweichungen<br> O große Abweichungen<br> O System unbenutzbar|
+
+
+|  **AccessPoint löschen**  ||
+|--|--|
+| **Ausgangszustand** | Der Nutzer `admin` ist angemeldet und befindet sich im Reiter AccessPoints. |
+| **Aktion:** | 1. Der Nutzer klickt bei einem beliebigen AccessPoint das Löschen-Icon <br> 2. Der Nutzer bestätigt das PopUp mit Yes. <br> 3. Der AccessPoint befindet isch nicht mehr in der Liste. <br> 4. Im Falle, dass der AccessPoint zuvor verbunden war wird auf dessen CLI nun `<Response [401]>` ausgegeben. |
+| **Erwarteter Ergebniszustand:** | Der AccessPoint ist gelöscht. |
 |**Beobachtete Abweichungen:**||
 || O OK <br> O kosmetische Abweichungen<br> O mittlere Abweichungen<br> O große Abweichungen<br> O System unbenutzbar|
