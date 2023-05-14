@@ -1,5 +1,8 @@
 # 0 Quick-Start-Guide
 
+## 1 Webserver starten
+Erstellen Sie eine MySql Datenbank namens "software_engineering_project". In folgedessen erstellen Sie einen user mit username:"se" und password:"password". Achtung: die Datenbank wird nach jedem Neustart des Webservers erneuert gebildet, das heißt alle Tabellen werden gelöscht und neue Tabellen werden mit entsprechenden Testdaten, die sich in die import.sql file befinden, geladen. Diese Datenbank ist nur für Testzwecke so konfiguriert und die Umstellung auf eine wirklich persistente Datenbank is schnell änderbar. Webserver kann mit dem Befehl:mvn spring-boot:run gestartet werden.
+
 ## 2 Raspberry Pi
 Die Python-Dateien benötigen drei externe packages (bleak, pyyaml,  requests ).  Diese können einzeln installiert werden oder alternativ gesammelt mit dem Befehl "pip3 install -r requirements.txt" heruntergeladen werden.
 Wichtig ist, dass die identification.yaml-Datei vorhanden ist. 
