@@ -1,5 +1,6 @@
 
 
+
 # Login User
 
 ## 1 Testvorbereitung
@@ -181,7 +182,7 @@ Testumgebung:
 # Zuweisung SensorStations
 
 ## 1 Testvorbereitung
-Der Webserver, AccessPoint und SensorStationsind gestartet und miteinander verbunden
+Der Webserver, AccessPoint und SensorStation sind gestartet und miteinander verbunden
 ### 1.1 Testdaten
 Zu Testbeginn sind folgende Nutzer eingerichtet:
 
@@ -211,5 +212,32 @@ Testumgebung:
 | **Ausgangszustand** | Der Nutzer admin ist angemeldet und befindet sich auf der AccessPoint-Ansicht. |
 | **Aktion:** | 1. Der Nutzer klickt bei einem beliebigen AccessPoint auf den Button SensorStations. <br> 2. Der Nutzer klickt bei einer beliebigen SensorStation auf den Button Assign. <br> 3. Der Nutzer beginnt einen nicht existierenden Nutzer oder einen Nutzer ohne Gardener-Berechtigung in das Textfeld einzutippen. <br> 4. Der Nutzer klickt den Button Submit <br> 5. Der Dialog wird nicht geschlossen und es wird nichts gespeichert.  |
 | **Erwarteter Ergebniszustand:** | Die Gärtner wurde der Sensorstation nicht zugewiesen. |
+|**Beobachtete Abweichungen:**||
+|| O OK <br> O kosmetische Abweichungen<br> O mittlere Abweichungen<br> O große Abweichungen<br> O System unbenutzbar|
+
+# AccessPoints
+
+## 1 Testvorbereitung
+Der Webserver ist gestartet.
+### 1.1 Testdaten
+Zu Testbeginn sind folgende Nutzer eingerichtet:
+
+| **Nutzer** | **Passwort** | **Rolle** | **Anmerkung** |
+|------------|--------------|-----------|---------------|
+| admin | passwd | Admin |  |
+
+## 2 Testprotokoll
+Testdatum:
+Tester:
+Getestete Version:
+Testeingangskriterien erfüllt:
+Testumgebung:
+
+## 3 Testfälle
+|  **neuen AccessPoint registrieren**  ||
+|--|--|
+| **Ausgangszustand** | Der Webserver ist gestartet. |
+| **Aktion:** | 1. Der Nutzter löscht Benutzername und Passwort aus der `identification.yaml`-file und speichert die Änderungen. <br> 2. Der Nutzer startet den Raspberry Pi neu. <br> 3. Der Raspberry Pi gibt auf dem CLI `Register as new accesspoint` zusammen mit dem generierten Username und Passwort aus. <br> 4. Der Nutzer meldet sich mit `admin` im Webinterface an. <br> 5. Im Dashboard erscheint der neue AccessPoint. Der Enabled-Haken ist nicht gesetzt. <br> 6. Der Nutzer wählt den Enabled-Haken an. <br> 8. Am CLI des Raspberry Pi wird `successfully authenticated` ausgegeben. |
+| **Erwarteter Ergebniszustand:** | Der AccessPoint ist registriert. |
 |**Beobachtete Abweichungen:**||
 || O OK <br> O kosmetische Abweichungen<br> O mittlere Abweichungen<br> O große Abweichungen<br> O System unbenutzbar|
