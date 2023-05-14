@@ -1,5 +1,14 @@
 # 0 Quick-Start-Guide
 
+## 2 Raspberry Pi
+Die Python-Dateien benötigen drei externe packages (bleak, pyyaml,  requests ).  Diese können einzeln installiert werden oder alternativ gesammelt mit dem Befehl "pip3 install -r requirements.txt" heruntergeladen werden.
+Wichtig ist, dass die identification.yaml-Datei vorhanden ist. 
+In der confg.yaml wird die Adresse des Webserver, das initiale Sendungsintervall und der Name des Accesspoints
+angegeben. 
+
+Das Python-Programm kann mit ./configure gestartet werden.
+
+
 # 1 Nutzer
 ## 1.1 Vorhandene Nutzer
 | **username** | **password** | **role(s)**
