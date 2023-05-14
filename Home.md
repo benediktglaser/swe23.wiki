@@ -43,6 +43,7 @@ Jona Müller:
 ## Inhalt
 
 [Software Konzept](Software%20Konzept) `Status: WIP`
+`TODO: Use-Case Diagramm, Beschreibung Klassendiagramm`
 
 [Testdrehbuch G1T2](Testdrehbuch G1T2)
 `TODO: Bilder löschen, Limits ändern, Graphen, Fehlermeldung stornieren, Intervall ändern`
