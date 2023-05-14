@@ -104,7 +104,7 @@ Testumgebung:
 |  **Hochladen Bild**  ||
 |--|--|
 | **Ausgangszustand** | Der Gärtner user1 ist angemeldet und befindet sich auf der SensorStation-Ansicht. |
-| **Aktion:** | 1. Der Nutzer wählt bei radish das Gallery-Icon. <br> 2. Der Nutzer wählt den Browse-Button. <br> 3. Der Nutzer wählt eine .png oder .jpg Datei von seinem System. |
+| **Aktion:** | 1. Der Nutzer wählt bei radish das Gallery-Icon. <br> 2. Der Nutzer wählt den Browse-Button. <br> 3. Der Nutzer wählt eine .png oder .jpg Datei von seinem System. <br> 4. Der Nutzer klickt den Button Upload. |
 | **Erwarteter Ergebniszustand:** | Das Bild erscheint in der Galerie |
 |**Beobachtete Abweichungen:**||
 || O OK <br> O kosmetische Abweichungen<br> O mittlere Abweichungen<br> O große Abweichungen<br> O System unbenutzbar|
