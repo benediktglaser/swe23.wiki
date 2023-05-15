@@ -9,17 +9,16 @@ Projekt für das PS Software-Engineering im Sommersemester 2023. Grundsätzlich 
 
 ## Teammitglieder und Verantwortlichkeiten
 
+Benedikt Glaser:
+
+- Kontaktperson für Rückfragen [Kontakt](mailto:benedikt.glaser@student.uibk.ac.at)
+- Python, REST und Co @ Raspberry Pi
+
 Marco Cotrotzo:
 
 - REST API mit Spring Framework,
 - Testdrehbücher und Abnahmetests,
 - Java Webapp
-
-Benedikt Glaser:
-
-- Kontaktperson für Rückfragen mit der PS-Leitung
-- Arduino
-- Python, REST und Co @ Raspberry Pi
 
 Medin Jasharoski:
 
