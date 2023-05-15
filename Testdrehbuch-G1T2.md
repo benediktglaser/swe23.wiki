@@ -281,7 +281,7 @@ Testumgebung:
 |  **Einsehen Logs via Webinterface**  ||
 |--|--|
 | **Ausgangszustand** | Der Webserver ist gestartet. |
-| **Aktion:** | 1. Führt beliebige Änderungen am System durch <br> 2. Der Nutzer meldet sich mit `admin` an. <br> 3. Der Nutzer wählt den Raster Audit Log. |
+| **Aktion:** | 1. Der Nutzer führt beliebige Änderungen am System durch <br> 2. Der Nutzer meldet sich mit `admin` an. <br> 3. Der Nutzer wählt den Raster Audit Log. |
 | **Erwarteter Ergebniszustand:** | Die Ereignisse sind im Log gelistet. |
 |**Beobachtete Abweichungen:**||
 || O OK <br> O kosmetische Abweichungen<br> O mittlere Abweichungen<br> O große Abweichungen<br> O System unbenutzbar|
@@ -289,9 +289,59 @@ Testumgebung:
 |  **Einsehen Logs via Dateien**  ||
 |--|--|
 | **Ausgangszustand** | Der Webserver ist gestartet. |
-| **Aktion:** | 1. Führt beliebige Änderungen am System durch <br> 2. Der navigiert im File-System in den Ordner `/src/main/resources`. <br> 3. Der Nutzer begutachtet die Dateien `info.log` und `warn_error.log`. |
+| **Aktion:** | 1. Der Nutzer führt beliebige Änderungen am System durch <br> 2. Der navigiert im File-System in den Ordner `/src/main/resources`. <br> 3. Der Nutzer begutachtet die Dateien `info.log` und `warn_error.log`. |
 | **Erwarteter Ergebniszustand:** | Die Ereignisse sind in den Dateien gelistet. |
 |**Beobachtete Abweichungen:**||
 || O OK <br> O kosmetische Abweichungen<br> O mittlere Abweichungen<br> O große Abweichungen<br> O System unbenutzbar|
 
+# User-Funktionen
 
+## 1 Testvorbereitung
+Der Webserver ist gestartet.
+### 1.1 Testdaten
+Zu Testbeginn sind folgende Nutzer eingerichtet:
+
+| **Nutzer** | **Passwort** | **Rolle** | **Anmerkung** |
+|------------|--------------|-----------|---------------|
+| user1 | passwd | Gardener |  |
+| user2 | passwd | User |  |
+
+## 2 Testprotokoll
+Testdatum:
+Tester:
+Getestete Version:
+Testeingangskriterien erfüllt:
+Testumgebung:
+
+## 3 Testfälle
+|  **User-Favourite hinzufügen**  ||
+|--|--|
+| **Ausgangszustand** | Der Webserver ist gestartet. |
+| **Aktion:** | 1. Der Nutzer meldet sich mit `user2` an. <br> 2. Der Nutzer wählt den Raster All Plants. <br> 3. Der Nutzer klickt bei einer Pflanze, die sich noch nicht unter den Favoriten des Nutzers befindet, den Favoriten-Button. <br> 4. Der Nutzer wählt den Raster Dahboard. |
+| **Erwarteter Ergebniszustand:** | Die gewählt Pflanze ist gelistet. |
+|**Beobachtete Abweichungen:**||
+|| O OK <br> O kosmetische Abweichungen<br> O mittlere Abweichungen<br> O große Abweichungen<br> O System unbenutzbar|
+
+|  **User-Favourite entfernen**  ||
+|--|--|
+| **Ausgangszustand** | Der Webserver ist gestartet. |
+| **Aktion:** | 1. Der Nutzer meldet sich mit `user2` an. <br> 2. Der Nutzer wählt den Raster Dashboard. <br> 3. Der Nutzer klickt bei einer beliebigen Pflanze auf das Löschen-Icon. |
+| **Erwarteter Ergebniszustand:** | Die gewählt Pflanze ist nicht mehr gelistet. |
+|**Beobachtete Abweichungen:**||
+|| O OK <br> O kosmetische Abweichungen<br> O mittlere Abweichungen<br> O große Abweichungen<br> O System unbenutzbar|
+
+|  **User-Favourite entfernen**  ||
+|--|--|
+| **Ausgangszustand** | Der Webserver ist gestartet. |
+| **Aktion:** | 1. Der Nutzer meldet sich mit `user2` an. <br> 2. Der Nutzer wählt den Raster Dashboard. <br> 3. Der Nutzer klickt bei einer beliebigen Pflanze auf das Löschen-Icon. |
+| **Erwarteter Ergebniszustand:** | Die gewählt Pflanze ist nicht mehr gelistet. |
+|**Beobachtete Abweichungen:**||
+|| O OK <br> O kosmetische Abweichungen<br> O mittlere Abweichungen<br> O große Abweichungen<br> O System unbenutzbar|
+
+|  **Plant-Data ansehen**  ||
+|--|--|
+| **Ausgangszustand** | Der Webserver ist gestartet. |
+| **Aktion:** | 1. Der Nutzer meldet sich mit `user1` an. <br> 2. Der Nutzer wählt bei der Pflanze rose den Button Sensordata. <br> 3. Der Nutzer wählt links oben das Menü Select a dataType for chart. <br> 4. Der Nutzer wählt die Option Temperature und anschließend das sich ausklappende Menü |
+| **Erwarteter Ergebniszustand:** | Die Beispieldaten werden grafisch angezeigt. |
+|**Beobachtete Abweichungen:**||
+|| O OK <br> O kosmetische Abweichungen<br> O mittlere Abweichungen<br> O große Abweichungen<br> O System unbenutzbar|
