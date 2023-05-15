@@ -36,10 +36,6 @@ Jona Müller:
 - Bluetooth
 - Java Webapp
 
-## Zeitaufzeichnung
-
-[Zeitaufzeichnung_PS_SWE\_-\_Tabellenblatt1.pdf](uploads/1869ec74870d262107842415e3797774/Zeitaufzeichnung_PS_SWE\_-\_Tabellenblatt1.pdf)
-
 ## Inhalt
 
 [Software Konzept](Software%20Konzept) `Status: WIP`
