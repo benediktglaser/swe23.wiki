@@ -345,3 +345,64 @@ Testumgebung:
 | **Erwarteter Ergebniszustand:** | Die Beispieldaten werden grafisch angezeigt. |
 |**Beobachtete Abweichungen:**||
 || O OK <br> O kosmetische Abweichungen<br> O mittlere Abweichungen<br> O große Abweichungen<br> O System unbenutzbar|
+
+# SensorStation
+
+## 1 Testvorbereitung
+Der Webserver ist gestartet.
+### 1.1 Testdaten
+Zu Testbeginn sind folgende Nutzer eingerichtet:
+
+| **Nutzer** | **Passwort** | **Rolle** | **Anmerkung** |
+|------------|--------------|-----------|---------------|
+| admin | passwd | Admin | |
+| user1 | passwd | Gardener | |
+
+## 2 Testprotokoll
+Testdatum:
+Tester:
+Getestete Version:
+Testeingangskriterien erfüllt:
+Testumgebung:
+
+## 3 Testfälle
+|  **Min/Max-Werte editieren**  ||
+|--|--|
+| **Ausgangszustand** | Der Webserver ist gestartet. |
+| **Aktion:** | 1. Der Nutzer meldet sich mit `user2` an. <br> 2. Der Nutzer wählt bei einer beliebigen Pflanze den Button Min/Max edit. <br> 3. Der Nutzer gibt für Temperature neue, numerische Min- und Max-Werte ein. <br> 4. Der Nutzer klickt den Button Save. |
+| **Erwarteter Ergebniszustand:** | Ein Banner, welches die Änderungen bestätigt, erscheint. |
+|**Beobachtete Abweichungen:**||
+|| O OK <br> O kosmetische Abweichungen<br> O mittlere Abweichungen<br> O große Abweichungen<br> O System unbenutzbar|
+
+|  **Intervall editieren**  ||
+|--|--|
+| **Ausgangszustand** | Der Webserver ist gestartet. |
+| **Aktion:** | 1. Der Nutzer meldet sich mit `user2` an. <br> 2. Der Nutzer wählt bei einer beliebigen Pflanze das Bearbeiten-Icon. <br> 3. Der Nutzer gibt für das Interval einen neuen Wert ein. <br> 4. Der Nutzer klickt den Button Save. |
+| **Erwarteter Ergebniszustand:** | Ein erneutes klicken des Bearbeiten-Buttons zeigt den neuen Intervall-Wert. Alle Pflanzen, die mit demselben AccessPoint verbunden sind, haben das selbe Intervall. |
+|**Beobachtete Abweichungen:**||
+|| O OK <br> O kosmetische Abweichungen<br> O mittlere Abweichungen<br> O große Abweichungen<br> O System unbenutzbar|
+
+|  **SensorStation editieren**  ||
+|--|--|
+| **Ausgangszustand** | Der Webserver ist gestartet. |
+| **Aktion:** | 1. Der Nutzer meldet sich mit `user2` an. <br> 2. Der Nutzer wählt bei einer beliebigen Pflanze das Bearbeiten-Icon. <br> 3. Der Nutzer gibt für das Intervall und den Namen neue Werte ein. <br> 4. Der Nutzer klickt den Button Save. |
+| **Erwarteter Ergebniszustand:** | Die Pflanze trägt im Dashboard den neuen Namen. |
+|**Beobachtete Abweichungen:**||
+|| O OK <br> O kosmetische Abweichungen<br> O mittlere Abweichungen<br> O große Abweichungen<br> O System unbenutzbar|
+
+
+|  **Alarm ausgeben**  ||
+|--|--|
+| **Ausgangszustand** | Der Webserver ist gestartet und ist mit dem AccessPoint verbunden. Der AccessPoint ist mit der SensorStation verbunden. Die SensorStation wurde `user2` zugewiesen |
+| **Aktion:** | 1. Der Nutzer meldet sich mit `user2` an. <br> 2. Der Nutzer wählt bei der SensorStaion den Button Min/Max edit. <br> 3. Der Nutzer gibt für einen beliebigen Parameter die Werte so ein, dass der aktuelle Wert Über- oder Unterschritten wird. <br> 4. Der Nutzer klickt den Button Save. |
+| **Erwarteter Ergebniszustand:** | Die LED am Steckbrett beginnt in der entsprechenden Farbe zu blinken. |
+|**Beobachtete Abweichungen:**||
+|| O OK <br> O kosmetische Abweichungen<br> O mittlere Abweichungen<br> O große Abweichungen<br> O System unbenutzbar|
+
+|  **Alarm stornieren**  ||
+|--|--|
+| **Ausgangszustand** | Der Webserver ist gestartet und ist mit dem AccessPoint verbunden. Der AccessPoint ist mit der SensorStation verbunden. Der Alarm ist ausgelöst. |
+| **Aktion:** | 1. Der Nutzer meldet sich mit `user2` an. <br> 2. Der Nutzer wählt bei der SensorStaion den Button Min/Max edit. <br> 3. Der Nutzer gibt für den Über- bzw. Unterschrittenen  Parameter die Werte so ein, dass der aktuelle Wert nicht mehr Über- oder Unterschritten wird. <br> 4. Der Nutzer klickt den Button Save. <br> 5. Der Nutzer klickt den (äußeren) Stornieren-Button am Steckbrett. |
+| **Erwarteter Ergebniszustand:** | Die LED am Steckbrett hört auf zu blinken. |
+|**Beobachtete Abweichungen:**||
+|| O OK <br> O kosmetische Abweichungen<br> O mittlere Abweichungen<br> O große Abweichungen<br> O System unbenutzbar|
