@@ -36,7 +36,7 @@ Eine SensorStation beinhaltet eine Pflanze und mehrere Sensoren. Die Daten diese
 
 ## 2.2 Use Cases Diagramm
 
-![UseCases_1_](uploads/ef737b2c008ba3d3c6e23e8eed8ca399/UseCases_1_.png)
+![image9](uploads/5f3443903504fc0dc8fe20bfb32865d4/image9.png)
 
 ## 2.3 Use-Cases
 
