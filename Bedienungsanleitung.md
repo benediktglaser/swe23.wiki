@@ -90,6 +90,12 @@ Nach erfolgreichem Start des AccessPoint starten fünf verschiedene Threads:
 ## 2.3 AccessPoint verwalten
 Um einen neuen AccessPoint zu registrieren starten Sie das `configure`-Programm einfach mit leerem `identification.yaml`-file. Achtung, die Datei darf nicht gelöscht werden! Meldet sich nun der Nutzer `admin` an, sieht er auf dem AccessPoint-Dashboard einen neuen AccessPoint, bei dem der Enabled-Haken nicht gesetzt ist. Wird dieser Haken ausgewählt, ist der neue AccessPoint verbunden und seine Anmeldedaten werden automatisch in die `identification.yaml`-file geschrieben. Beim neu starten des Programms meldet er sich selbstständig an.
 Mit dem Bearbeiten-Icon kann ein Admin den Namen und das Intervall des AccessPoint bearbeiten. mit dem Löschen-Icon kann er gelöscht werden.
+
+## 2.4 Intervall
+Für jeden AccessPoint kann konfiguriert werden, in welchem Zeitabstand er Daten an den Webserver schicken soll. Die Daten aller Pflanzen eines AccessPoints werden gleichzeitig übertragen.
+Um eine Überlastung des Systems zu verhindern kann ein Admin einen Threshold einstellen. Dieser Wert ist die minimale Zeit die zwischen Datenübertragungen verstreichen muss. Er kann bei der entsprechenden SensorStation im Bearbeiten-Menü eingestellt werden.
+Der Gärtner kann das Intervall für die Datenübertragung frei wählen. Wird ein Wert gewählt der kleiner als der Threshold ist, bleibt der Threshold das Interval, andernfalls wird das Intervall gesetzt. Diese Änderung gilt für alle Pflanzen, die mit dem AccessPoint verbunden sind. Um das Intervall zu ändern melden Sie sich als Gardener an und klicken Sie bei einer Pflanze auf das Bearbeiten-Icon.
+
 # 3 SensorStation
 ## 3.1 Overview
 ![image2](uploads/779eb54b4fe1fd579ee70de71e8e45dd/image2.png)
