@@ -46,7 +46,7 @@ Jona Müller:
 `TODO: Use-Case Diagramm, Beschreibung Klassendiagramm`
 
 [Testdrehbuch G1T2](Testdrehbuch G1T2)
-`TODO: Bilder löschen, Limits ändern, Graphen, Fehlermeldung stornieren, Intervall ändern`
+`TODO: Limits ändern, Graphen, Fehlermeldung stornieren, Intervall ändern`
 
 [Bedienungsanleitung](Bedienungsanleitung)
 `TODO: Quick-Start-Guide`
