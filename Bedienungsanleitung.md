@@ -14,6 +14,21 @@ Um die verschiedene Parameter des AccessPoints zu ändern öffnen Sie das `conf.
 
 Das Python-Programm wird mit `./configure` gestartet werden.
 
+## 0.3 Arduino
+Benötigte Libraries:
+Adafruit BME680 Library v2.0.2
+Adafruit BusIO v1.14.1
+Adafruit GFX Library v1.11.5
+Adafruit SSD1306 v2.5.7
+Adafruit Unified Sensor v1.1.9
+ArduinoBLE v1.3.4
+
+### Visual Studio Code mit PlatformIO-Plugin
+Erstellen Sie ein Projekt für den Arduino Nano 33 BLE mit der Datei src/main/arduino/main.cpp in Ihrem src-Folder. Verwenden Sie bei der Plattform für das Board die Version 9.5.0 von Nordic nRF52. Kompilieren und laden Sie die Datei auf Ihren Arduino.
+
+### Arduino IDE
+Installieren Sie das Board Arduino Nano 33 BLE im Boards Manager. Kopieren Sie den Dateiinhalt von src/main/arduino/main.cpp in einen Sketch. Kompilieren und laden Sie die Datei auf Ihren Arduino.
+
 
 # 1 Webserver
 ## 1.1 Vorhandene Nutzer
@@ -119,7 +134,7 @@ Wenn einer oder mehrere der gemessenen Werte den jeweiligen eingestellten Grenzw
 | Erdfeuchtigkeit | türkis |
 | Lichtintensität | violett |
 
-Um den Alarm zu stornieren drücken Sie auf den "inneren" Button des Steckbrettes, wie auf dem Diagram unter 3.1 zu sehen. Wenn die Werteabweichung nicht aufgehoben ist tritt der Alarm erneut auf!
+Um den Alarm zu stornieren, drücken Sie auf den inneren Button des Steckbrettes, wie auf dem Diagramm unter 3.1 zu sehen. Wenn die Werteabweichung nicht aufgehoben ist, tritt der Alarm nach einer Minute erneut auf!
 
 ## 3.4 SensorStation zuweisen
 Eine SensorStation kann von einem Admin einem Gärtner zugewiesen werden. Wählen Sie dazu aus der Liste von AccessPoints bei jenem, der mit der SensorStation verbunden ist, den Button SensorStations. Von dort aus können Sie bei der entsprechenden SensorStation den Button Assign klicken. Hier öffnet sich ein Dialogfeld in dem Sie den Username des Gärtners eingeben können. 
