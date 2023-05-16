@@ -112,7 +112,7 @@ Die SensorStation sollte nun im Webinterface als verfügbar aufscheinen. Klicken
 Wenn einer oder mehrere der gemessenen Werte den jeweiligen eingestellten Grenzwert Über- bzw. Unterschreitet wird nach einer konfigurierbaren Zeit ein visueller Alarm an der Sensorstation ausgegeben. Die erfolgt in Form der RBG-LED. Die Farbcodes bedeuten die Über-/Unterschreitung von folgendem Wert:
 | Wert | Farbe |
 | ------ | ------ |
-| Temperatur | rot |
+| Temperatur | orange |
 | Luftdruck | grün |
 | Luftqualität | blau |
 | Luftfeuchtigkeit | gelb |
