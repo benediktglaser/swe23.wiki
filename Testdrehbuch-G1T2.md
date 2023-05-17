@@ -126,7 +126,7 @@ Testumgebung:
 |**Beobachtete Abweichungen:**||
 || <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
 
-# Coupling-Modus Access-Point
+# Bluetooth Verbindung
 
 ## 1 Testvorbereitung
 Der Webserver und der Accesspoint wurden gestartet und sind miteinander verbunden. Der Accesspoint ist verifiziert.
@@ -176,6 +176,22 @@ Testumgebung:
 | **Ausgangszustand** | Der Nutzer admin ist angemeldet und befindet sich auf der AccessPoint-Ansicht. |
 | **Aktion:** | 1. Der Nutzer wählt beim entsprechenden Access-Point den Button Sensorstations. <br> 2. Der Nutzer klickt den Button Activate Couplemode. <br> 3. Der (äußere) Coupling-Button an der SensorStation wird gedrückt. <br> 4. Die SensorStation scheint in der Liste verfügbarer Geräte auf. <br> 5.  Der Nutzer klickt auf den Verbinden-Button. <br> 6. Ein Dialog mit der Nachricht "Connecting" erscheint. <br> 7a. Die Sensorstation wurde erfolgreich verbunden. Das Fenster schließt sich mit einer Nachricht über den Erfolg. Der Arduino spielt eine Tonfolge. <br> 7b. Der Verbindungsaufbau timed nach ca. 30s aus. Eine entsprechende Error-Nachricht wird am oberen Rand des Bildschirms angezeigt. Der Arduino ist nicht verbunden. <br> 8. Die Couple-Ansicht wird geschlossen. <br> 9. Die neu verbundene SensorStation wird in der Liste angezeigt und ist nicht enabled. <br> 10. Der Haken im Feld "enabled" wird gesetzt. |  
 | **Erwarteter Ergebniszustand:** | Die SensorStation ist verbunden und wird auf der Webseite angezeigt. |
+|**Beobachtete Abweichungen:**||
+|| <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
+
+|  **Unerwarteter Neustart AccessPoint**  ||
+|--|--|
+| **Ausgangszustand** | AccessPoint und SensorStation sind miteinander verbunden. |
+| **Aktion:** | 1. Der Nutzer führt den Befehl `sudo reboot` am AccessPoint aus. <br> 2. Die SensorStation spielt eine Tonfolge und fängt an, rot zu blinken. <br> 3. Sobald der Raspberry Pi wieder läuft, führt der Nutzer `./configure` aus (weil Autostart derzeit deaktiviert ist). <br> 4. Die SensorStation verbindet sich von selbst. Eine Tonfolge erklingt und die LED hört auf zu blinken. |  
+| **Erwarteter Ergebniszustand:** | Die SensorStation ist verbunden. |
+|**Beobachtete Abweichungen:**||
+|| <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
+
+|  **Stromausfall SensorStation**  ||
+|--|--|
+| **Ausgangszustand** | AccessPoint und SensorStation sind miteinander verbunden. |
+| **Aktion:** | 1. Der Nutzer zieht den Stecker der SensorStation. Die Verbindung ist dadurch unterbrochen. <br> 2. Die SensorStation wird wieder angesteckt. <br> 3. Der Coupling-Button auf der SensorStation wird gedrückt. Die LED fängt an, blau zu blinken. <br> 4. Die SensorStation verbindet sich mit dem AccessPoint. Eine Tonfolge erklingt. |  
+| **Erwarteter Ergebniszustand:** | Die SensorStation ist verbunden. |
 |**Beobachtete Abweichungen:**||
 || <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
 
