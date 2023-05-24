@@ -24,7 +24,6 @@ Das Verbinden mit der SensorStation hat reibungslosfunktioniert. Das Programm am
 # 4. Usability
 Beim Thema Usability sind einige Auffälligkeiten zu bemerken: - Wenn viele neue User von dem Admin registriert werden, erscheint die Ansicht "Übersicht Gärtner" sehr groß und kann nicht leicht navigiert werden.(Generell die Baum-Struktur tendiert unübersichtlich zu werden) - Durch Rechtsklick gelangt man zu wichtige Funktionen, die auf dem ersten Blick nicht sichtbar sind. Da man keinen Hinweis darauf hat, könnte es zu Verwirrungen kommen. - Listen und Datentabellen sollten filterbar und sortierbar sein, um die Usability zu verbessern.(Anforderung) - Die Graphen sind nicht leicht auffindbar. Dennoch ist das Design passend gewählt und die Webseite ist gut navigierbar. Baumstruktur ist bei wenigen Daten in der SensorStationansicht und in der Accespoint-Ansicht übersichtlich.
 
-FIXME: Picture
 ![Ubersicht_Gartner](uploads/fcff9661700dd0ec7b13abd16e75305f/Ubersicht_Gartner.png)
 
 ![WhatsApp_Image_2023-05-24_at_13.35.45](uploads/492d80c3ce92fcc1dd8d87dd7301d8bc/WhatsApp_Image_2023-05-24_at_13.35.45.jpeg)
@@ -43,7 +42,7 @@ Die zur Verfügung gestellten Testdrehbücher beinhalten viele der relevanten F�
   - [3.4 Testfälle Gärtner](#3_4_test_cases_Gaertner)
   - [3.4 Testfälle Accesspoint](#3_5_test_cases_accesspoint)
 - [4. Anhang](#4_attachment)
-  - [4.1 GLossar](#4_1_glossary)
+  - [4.1 Glossar](#4_1_glossary)
   - [4.2 Referenzierte Dokumente](#4_2_referenced_documents)
 
 # 1. Testvorbereitung <a name="1_test_preperation"></a>
