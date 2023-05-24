@@ -1,6 +1,8 @@
 # 1. Ergebnis
 
-Das System erfüllt alle Grundfunktionen und läuft stabil. Auch wenn wichtige Aspekte, wie zum Beispiel die Ausfallsicherheit, noch ausgearbeitet werden müssen sind die Funktionen, die zum jetzigen Zeitpunkt implementiert wurden zum größten Teil intuitiv. Die Verbindung der einzelnen Komponenten (Webserver, AccessPoint und SensorStation) kann in einzelnen Aspekten auch noch überarbeitet werden. 
+Das System erfüllt alle Grundfunktionen und läuft stabil. Auch wenn wichtige Aspekte, wie zum Beispiel die Ausfallsicherheit, noch ausgearbeitet werden müssen sind die Funktionen, die zum jetzigen Zeitpunkt implementiert wurden zum größten Teil intuitiv. Die Verbindung der einzelnen Komponenten (Webserver, AccessPoint und SensorStation) kann in einzelnen Aspekten auch noch überarbeitet werden.
+Gewisse Funktionalitäten des Systems sind schwer zu finden (z.B. : die graphische Darstellung der Messdaten), ansonsten ist die Weboberfläche leicht zu bedienen. Eine Besonderheit ist die Zuweisung der Gärtner zu den Sensorstationen, diese erfolgt per Drag and Drop. Das macht die Bedienung unkompliziert und gleichzeitig hat der Admin auch einen Überblick über das gesamte Kommunikationsnetzwerk und kann so zum Beispiel mit einem Blick erkennen, wie viele Stationen einem bestimmten Gärtner zugeteilt sind.
+Während des gesamten Tests lief die Kommunikation der drei Kommunikations-Einheiten ohne größerer Probleme ab. 
 
 
 Vorgehensweise:
@@ -15,6 +17,10 @@ Ablauf:
 
 
 # 2. Funktionalität
+
+Der größte Teil der Anforderungen aus der Projektbeschreibung wurden implementiert. Besonders hervorzuheben sind die akustischen und optischen Signale des Arduino. Mithilfe der Erklärung aus dem Wiki kann ein Gärtner schnell erkennen, welcher Grenzwert unter- oder überschritten wurde. Auch die graphische Darstellung der Sensordaten mithilfe eines Graphen ist gelungen, die Limits sind klar zuerkennen und das Datum der dargestellten Daten kann ausgewählt werden. 
+
+Nachfolgend eine Aufzählung jener Aspekte die noch nicht oder nicht vollständig implementiert wurden:
 - Logging am Webserver fehlt (Audit Logger und  Log-Files)
 - der conf.yaml fehlt der Name, für den AccessPoint
 - SensorStations haben keine UUID, sondern einen Zahlenwert als Identifier
@@ -28,20 +34,34 @@ Thema Ausfallsicherheit:
 # 3. Performance, Fehlertoleranz und Stabilität
 
 Der Webserver läuft sehr stabil, die Weboberfläche regiert sehr schnell auf Eingaben. 
-Das Verbinden mit der SensorStation hat reibungslosfunktioniert. Das Programm am Python läuft zuverlässig. 
+Das Verbinden mit der SensorStation hat reibungslos funktioniert.
+ 
+In Zuge unseres Tests wurde die das komplette Setup für ca. 30 Minuten am Stück laufen gelassen, in diesem Zeitraum wurden verlässlich Daten an den Server gesendet und die Verbindung blieb erhalten. Das Kopplung funktionierte bei unseren Tests auch ohne Probleme, die Sensorstation wurde gefunden und konnte dann erfolgreich verbunden werden. 
 
+Bei den Eingaben der Min- und Max-Limits wird nicht überprüft, ob Min-Limit kleiner als das Max-Limit ist. Ansonsten wird in den Formularen darauf geachtet, dass die Eingaben sinnvoll sind und wichtige Felder nicht leer sein dürfen.
+
+User die deaktiviert wurden können sich nicht mehr anmelden, jedoch konnten wir diese User danach nicht mehr "reaktivieren" (siehe TC Login.3: Login deaktivierter Nutzer). Ein kleiner Randfall, der zufällig auffiel ist, dass wenn ein User gerade angemeldet ist und ein Admin ihn löscht, der User wieder in der Datenbank gespeichert wird, wenn er sein Password ändert. 
 
 
 # 4. Usability
-Beim Thema Usability sind einige Auffälligkeiten zu bemerken: - Wenn viele neue User von dem Admin registriert werden, erscheint die Ansicht "Übersicht Gärtner" sehr groß und kann nicht leicht navigiert werden.(Generell die Baum-Struktur tendiert unübersichtlich zu werden) - Durch Rechtsklick gelangt man zu wichtige Funktionen, die auf dem ersten Blick nicht sichtbar sind. Da man keinen Hinweis darauf hat, könnte es zu Verwirrungen kommen. - Listen und Datentabellen sollten filterbar und sortierbar sein, um die Usability zu verbessern.(Anforderung) - Die Graphen sind nicht leicht auffindbar. Dennoch ist das Design passend gewählt und die Webseite ist gut navigierbar. Baumstruktur ist bei wenigen Daten in der SensorStationansicht und in der Accespoint-Ansicht übersichtlich.
+
+Beim Thema Usability sind einige Auffälligkeiten zu bemerken: 
+- Wenn viele neue User von dem Admin registriert werden, erscheint die Ansicht "Übersicht Gärtner" sehr groß und kann nicht leicht navigiert werden.(Generell die Baum-Struktur tendiert unübersichtlich zu werden, je mehr Komponenten es hat). 
+- Durch Rechtsklick gelangt man zu wichtige Funktionen, die auf dem ersten Blick nicht sichtbar sind. Da man keinen Hinweis darauf hat, könnte es zu Verwirrungen kommen. 
+-Listen und Datentabellen sollten laut Anforderung filterbar und sortierbar sein.
+-Die Graphen sind nicht leicht auffindbar. Das Design ist aber passend gewählt und gut sortierbar.
+
+Im Allgemeinen ist die Webseite aber gut navigierbar und nach einer kleinen Eingewöhnungszeit findet man schnell die gewünschte Ansicht.
 
 ![Ubersicht_Gartner](uploads/fcff9661700dd0ec7b13abd16e75305f/Ubersicht_Gartner.png)
+Das einzigartige Baumdiagramm welches leider mit zunehmender Größe schwierig zu bedienen wird.
 
 ![WhatsApp_Image_2023-05-24_at_13.35.45](uploads/492d80c3ce92fcc1dd8d87dd7301d8bc/WhatsApp_Image_2023-05-24_at_13.35.45.jpeg)
+Dem User ist es möglich den selben Sensor beliebig oft auf sein Dashboard zu platzieren. 
 
 # 5. Testdrehbuch
 
-Die zur Verfügung gestellten Testdrehbücher beinhalten viele der relevanten Fälle. Teilweise sind sie ein wenig schwammig formuliert. Wenn die Ausfallsicherheit implementiert wurde müssen zu diesem Thema auch noch Tests geschrieben werden.
+Das von Team G1T3 zur Verfügung gestellte Testdrehbuch beinhaltet viele der relevanten Fälle. Teilweise sind sie ein wenig schwammig formuliert, oft wäre eine genauere Anleitung durch die Menüs hilfreich. Wenn die Ausfallsicherheit implementiert wurde, wäre es wünschenswert, wenn zu diesem Thema auch noch mindestens zwei Testcases ergänzen werden würden.
 
  [1. Testvorbereitung](#1_test_preperation)
   - [1.1 Testdaten](#1_1_test_data)
@@ -1381,7 +1401,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
 
 # 6. Weitere Auffälligkeiten
  - Wenn sich ein User anmeldet, ergibt sich die Möglichkeit auf Übersicht zu gelangen. Innnerhalb dieser kommt eine "access denied" Nachricht. Dies ist leicht änderbar indem die rendered variable in header.xhtml hinzufügt und auf Role Gärner, Admin überprüft.
- - Listen nicht sortierbar, gehört zu den Aufforderungen
+ - Listen nicht immer filter- und sortierbar
  - Benennung der auf dem ganzen Webserver nicht konsistent (Wechsel zwischen Deutsch und Englisch)
  - Beim Editieren des Dashboards kann eine SensorStation mehrmals auf das Dashboard hinzugefügt werden. 
  - Um eine Verbindung zu einer SensorStation herzustellen muss der Regler Search connection aktiviert werden. Dieser deaktiviert sich automatisch, wenn die Verbindung erfolgreich hergestellt wurde. Jedoch ertönt der Signalton der SensorStation, der eine erfolgreiche Verbindung signalisiert, deutlich früher als dass die Verbindung hergestellt wurde. Das verleitet dazu, das Fenster zu schließen bevor der Search connection Regler sich deaktiviert hat was zu einer nicht erfolgreichen Verbindung führt.
@@ -1409,11 +1429,11 @@ Randfall:
 | Komponente | Mangel   |
 |----------------|-----|
 | Webserver|QR-Code funktioniert nur mit localhost (nicht mit IP-Adresse des Gerätes  |
-|Webserver/AccessPoint | Intervall, des AccesPoints ist immer 0, auch wenn es in der conf.yaml umgestellt wurde |
 |Webserver |Sensorstation werden nicht mit UUIDs als ID, wie in der Softwarebeschreibung gefordert |
-|Pi | Anmeldedaten des Admin stehen in Klartext in der conf.yaml. |
 |Webserver| Viele Ansichten lassen sich nicht sortieren und filtern (z.B.: "Manage Users"). | 
 |Webserver | Es wird keine neue Sensorstation angelegt, obwohl die DipId verändert wurde. |
+|Webserver/AccessPoint | Intervall, des AccesPoints ist immer 0, auch wenn es in der conf.yaml umgestellt wurde |
+|Pi | Anmeldedaten des Admin stehen in Klartext in der conf.yaml. |
 
 
 
@@ -1424,11 +1444,11 @@ Randfall:
 |----------------|-----|
 | Webserver |Bessere Benennung der beiden Felder bei der Passwortumbenennung (zweimal das neue Passwort oder einmal zum Bestätigen das alte Password eingeben, nicht sofort ersichtlicht).|
 |Webserver | nicht konsistente Benennung (Wechsel zwischen Deutsch und Englisch). |
-|Webserver/Pi| Wird unter dem Reiter "Übersicht" immer als offline angezeigt.|
 |Webserver | Upperlimit kann geringer sein als lower-limit und umgekehrt. |
 |Webserver | Verbindung mit Ardunio funktionerte nicht, wenn man das Kopplungsfenster verfrüht (nach Erklingen des Tons beendete).|
-|Arduino | Ackknowledgement-Button funktionierte nur bei mehrmaligen Drücken oder sehr zeitverzögert. |
 |Webserver | Im Tab steht immer noch "skeleton"|
+|Webserver/Pi| Wird unter dem Reiter "Übersicht" immer als offline angezeigt.|
+|Arduino | Ackknowledgement-Button funktionierte nur bei mehrmaligen Drücken oder sehr zeitverzögert. |
 |Arduino| Nach den 120s wird der Kopplungsmodus beendet danach leuchtet die LED nicht mehr, obwohl der Modus aktiv ist|
 
 
