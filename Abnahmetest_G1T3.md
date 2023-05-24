@@ -1,6 +1,17 @@
 # 1. Ergebnis
 
-Das System erfüllt alle Grundfunktionen und läuft stabil. Auch wenn wichtige Aspekte, wie zum Beispiel die Ausfallsicherheit, noch ausgearbeitet werden müssen sind die Funktionieren die zum jetzigen Zeitpunkt implementiert wurden zum großen Teil intuitiv. Die Verbindung der einzelnen Komponenten (Webserver, AccessPoint und SensorStation) kann in einzelnen Aspekten auch noch überarbeitet werden.
+Das System erfüllt alle Grundfunktionen und läuft stabil. Auch wenn wichtige Aspekte, wie zum Beispiel die Ausfallsicherheit, noch ausgearbeitet werden müssen sind die Funktionen, die zum jetzigen Zeitpunkt implementiert wurden zum größten Teil intuitiv. Die Verbindung der einzelnen Komponenten (Webserver, AccessPoint und SensorStation) kann in einzelnen Aspekten auch noch überarbeitet werden. 
+
+
+Vorgehensweise:
+
+- Setup:Ausführung des Webservers auf lokalen Rechnern, python-Verzeichnis auf dem Pi und Arduino als Sensorstation.
+
+Ablauf:
+- Abarbeitung des Testdrehbuchs (siehe 5. Testdrehbuch)
+- Selbstständiges Navigieren auf der Seite
+- Vergleich der vorhandenen Funktionalität mit den Anforderungen aus der Projektbeschreibung
+
 
 
 # 2. Funktionalität
@@ -27,6 +38,7 @@ Beim Thema Usability sind einige Auffälligkeiten zu bemerken: - Wenn viele neue
 ![Ubersicht_Gartner](uploads/fcff9661700dd0ec7b13abd16e75305f/Ubersicht_Gartner.png)
 
 ![WhatsApp_Image_2023-05-24_at_13.35.45](uploads/492d80c3ce92fcc1dd8d87dd7301d8bc/WhatsApp_Image_2023-05-24_at_13.35.45.jpeg)
+
 # 5. Testdrehbuch
 
 Die zur Verfügung gestellten Testdrehbücher beinhalten viele der relevanten Fälle. Teilweise sind sie ein wenig schwammig formuliert. Wenn die Ausfallsicherheit implementiert wurde müssen zu diesem Thema auch noch Tests geschrieben werden.
