@@ -1379,12 +1379,8 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
 
 Randfall:
  - Wenn ein User gelöscht wird und zur selben Zeit online ist, kann dieser sein Password ändern und somit wieder in der Datenbank vorhanden sein.
- - 
-> Führen Sie hier weiter Auffälligkeiten an bzw. geben Sie konkrete Verbesserungsvorschläge.
 
 # 7. Tabellarische Aufstellung festgestellter Mängel
-
-> Ergänzen Sie hier eine kurze tabellarische Aufstellung aller festgestellten Mängel (inkl. Klassifizierung).
 
 ## 7.1 Grober Mangel
 
