@@ -4,17 +4,26 @@
 
 # 1. Ergebnis
 
+Das System erfüllt alle Grundfunktionen und läuft stabil. Auch wenn wichtige Aspekte, wie zum Beispiel die Ausfallsicherheit, noch ausgearbeitet werden müssen sind die Funktionieren die zum jetzigen Zeitpunkt implementiert wurden zum großen Teil intuitiv. Die Verbindung der einzelnen Komponenten (Webserver, AccessPoint und SensorStation) kann in einzelnen Aspekten auch noch überarbeitet werden.
 > Beschreiben Sie Ihr Vorgehen beim Abnahmetest (z.B. in Bezug auf die Übernahme des Systems und des Testdrehbuchs vom Entwicklerteams, Anzahl der Testfälle, Testdaten). Fassen Sie das Ergebnis Ihres Systemtests zusammen und gehen Sie dabei auf Stärken und Schwächen des Systems ein.
 
 # 2. Funktionalität
+- Logging am Webserver fehlt (Audit Logger und  Log-Files)
+- der conf.yaml fehlt der Name, für den AccessPoint
+- SensorStations haben keine UUID, sondern einen Zahlenwert als Identifier
+- kein Ton beim Einschalten der SensorStation
+- Nach Drücken des dafür bestimmten Knopfes wird der Pairing Modus wieder gestartet, aber die Lampe leuchtet nicht
 
-> Prüfen Sie zumindest folgende Aspekte:
-> 
-> -   Sind alle versprochenen Funktionalität (vlg. Software Konzept) implementiert?
-> -   Funktioniert der Datenaustausch mit anderen Systemen?
+Thema Ausfallsicherheit:
+ - nach Neustart des Pi's verbindet sich die Sensorstation nicht automatisch mit den Sensorstationen
+ - Nach Neustart der Sensorstation ist diese wieder im Kopplungsmodus und muss wieder verbunden werden
 
 # [3. Performanz, Fehlertoleranz und Stabilität
 
+Der Webserver läuft sehr stabil, die Weboberfläche regiert sehr schnell auf Eingaben. 
+Das Verbinden mit der SensorStation hat reibungslosfunktioniert. Das Programm am Python läuft zuverlässig. 
+
+Die Eingaben werden mit Ausnahme der Min- und Maxlimits auf Sinnhaftigkeit überprüft. 
 > Prüfen Sie zumindest folgende Aspekte:
 > 
 > -   Ist das Antwortverhalten des Systems im vereinbarten Rahmen?
@@ -23,6 +32,9 @@
 > -   Ist sichergestellt, dass gelöschte/inaktive Benutzeraccounts, Access Points und Sensorstationen keine Auswirkungen auf vergangene Berichtszeiträume haben?
 
 # 4. Usability
+Beim Thema Usability sind einige Auffälligkeiten zu bemerken: - Wenn viele neue User von dem Admin registriert werden, erscheint die Ansicht "Übersicht Gärtner" sehr groß und kann nicht leicht navigiert werden.(Generell die Baum-Struktur tendiert unübersichtlich zu werden) - Durch Rechtsklick gelangt man zu wichtige Funktionen, die auf dem ersten Blick nicht sichtbar sind. Da man keinen Hinweis darauf hat, könnte es zu Verwirrungen kommen. - Listen und Datentabellen sollten filterbar und sortierbar sein, um die Usability zu verbessern.(Anforderung) - Die Graphen sind nicht leicht auffindbar. Dennoch ist das Design passend gewählt und die Webseite ist gut navigierbar. Baumstruktur ist bei wenigen Daten in der SensorStationansicht und in der Accespoint-Ansicht übersichtlich.
+
+FIXME: Picture
 
 > Prüfen Sie, inwiefern das Gesamtkonzept des Systems den Bedürfnissen der adressierten Zielgruppe gerecht wird.
 
@@ -30,15 +42,7 @@
 
 > Bewerten Sie das vom Entwicklungsteam zur Verfügung gestellte Testdrehbuch (=Liste der Testfälle) in Hinblick auf Testüberdeckung und Wiederverwendbarkeit.
 
-# 6. Weiter Auffälligkeiten
-
-> Führen Sie hier weiter Auffälligkeiten an bzw. geben Sie konkrete Verbesserungsvorschläge.
-
-# 7. Tabellarische Aufstellung festgestellter Mängel
-
-> Ergänzen Sie hier eine kurze tabellarische Aufstellung aller festgestellten Mängel (inkl. KLassifizierung).
-
-- [1. Testvorbereitung](#1_test_preperation)
+ [1. Testvorbereitung](#1_test_preperation)
   - [1.1 Testdaten](#1_1_test_data)
   - [1.2 Testeingangskriterien](#1_2_test_entry_criteria)
 - [2. Testprotokoll](#2_test_protocol)
@@ -760,13 +764,13 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Beobachtete Abweichungen:</b></td>
-    <td></td>
+    <td>user1 musste die Sensorstation zugewiesen werden</td>
   </tr>
   <tr><td></td>
     <td>
 
  - [ ] OK  
- - [ ] kosmetische Abweichungen
+ - [x] kosmetische Abweichungen
  - [ ] mittlere Abweichungen
  - [ ] große Abweichungen
  - [ ] System unbenutzbar
@@ -813,7 +817,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   <tr><td></td>
     <td>
 
- - [ ] OK  
+ - [x] OK  
  - [ ] kosmetische Abweichungen
  - [ ] mittlere Abweichungen
  - [ ] große Abweichungen
@@ -860,7 +864,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   <tr><td></td>
     <td>
 
- - [ ] OK  
+ - [x] OK  
  - [ ] kosmetische Abweichungen
  - [ ] mittlere Abweichungen
  - [ ] große Abweichungen
@@ -908,7 +912,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   <tr><td></td>
     <td>
 
- - [ ] OK  
+ - [x] OK  
  - [ ] kosmetische Abweichungen
  - [ ] mittlere Abweichungen
  - [ ] große Abweichungen
@@ -1161,7 +1165,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
 </table>
 
 ## 3.4 Testfälle Gärtner<a name="3_4_test_cases_Gaertner"></a>
-> Führen Sie in diesem Abschnitt weitere Testfälle zur nachvollziehbaren und reproduzierbaren Überprüfung relevanter nichtfunktionaler ANforderungen an. Diese sind z.B.:
+> Führen Sie in diesem Abschnitt weitere Testfälle zur nachvollziehbaren und reproduzierbaren Überprüfung relevanter nicht-funktionaler Anforderungen an. Diese sind z.B.:
 > - Tests zu Antwortzeiten
 > - Konsistenz der Nutzeroberfläche
 > - Stabilitätstests
@@ -1201,12 +1205,12 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Beobachtete Abweichungen:</b></td>
-    <td></td>
+    <td>-</td>
   </tr>
   <tr><td></td>
     <td>
 
- - [ ] OK  
+ - [x] OK  
  - [ ] kosmetische Abweichungen
  - [ ] mittlere Abweichungen
  - [ ] große Abweichungen
@@ -1245,12 +1249,12 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Beobachtete Abweichungen:</b></td>
-    <td></td>
+    <td>-</td>
   </tr>
   <tr><td></td>
     <td>
 
- - [ ] OK  
+ - [x] OK  
  - [ ] kosmetische Abweichungen
  - [ ] mittlere Abweichungen
  - [ ] große Abweichungen
@@ -1302,13 +1306,13 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Beobachtete Abweichungen:</b></td>
-    <td></td>
+    <td> Search Connection-Fenster wurde erst nach ca. 1 Minute geschlossen.</td>
   </tr>
   <tr><td></td>
     <td>
 
  - [ ] OK  
- - [ ] kosmetische Abweichungen
+ - [x] kosmetische Abweichungen
  - [ ] mittlere Abweichungen
  - [ ] große Abweichungen
  - [ ] System unbenutzbar
@@ -1354,7 +1358,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Beobachtete Abweichungen:</b></td>
-    <td></td>
+    <td> Nach Änderung des Intervalls in der conf.yaml wurde das eingegebene Intervall nicht geändert.</td>
   </tr>
   <tr><td></td>
     <td>
@@ -1363,11 +1367,75 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
  - [ ] kosmetische Abweichungen
  - [ ] mittlere Abweichungen
  - [ ] große Abweichungen
- - [ ] System unbenutzbar
+ - [x] System unbenutzbar
 
 </td>
   </tr>
 </table>
+
+
+##
+
+
+
+# 6. Weitere Auffälligkeiten
+ - Wenn sich ein User anmeldet, ergibt sich die Möglichkeit auf Übersicht zu gelangen. Innnerhalb dieser kommt eine "access denied" Nachricht. Dies ist leicht änderbar indem die rendered variable in header.xhtml hinzufügt und auf Role Gärner, Admin überprüft.
+ - Listen nicht sortierbar, gehört zu den Aufforderungen
+ - Benennung der auf dem ganzen Webserver nicht konsistent (Wechsel zwischen Deutsch und Englisch)
+ - Beim Editieren des Dashboards kann eine SensorStation mehrmals auf das Dashboard hinzugefügt werden. 
+ - Um eine Verbindung zu einer SensorStation herzustellen muss der Regler Search connection aktiviert werden. Dieser deaktiviert sich automatisch, wenn die Verbindung erfolgreich hergestellt wurde. Jedoch ertönt der Signalton der SensorStation, der eine erfolgreiche Verbindung signalisiert, deutlich früher als dass die Verbindung hergestellt wurde. Das verleitet dazu, das Fenster zu schließen bevor der Search connection Regler sich deaktiviert hat was zu einer nicht erfolgreichen Verbindung führt.
+
+Randfall:
+ - Wenn ein User gelöscht wird und zur selben Zeit online ist, kann dieser sein Password ändern und somit wieder in der Datenbank vorhanden sein.
+ - 
+> Führen Sie hier weiter Auffälligkeiten an bzw. geben Sie konkrete Verbesserungsvorschläge.
+
+# 7. Tabellarische Aufstellung festgestellter Mängel
+
+> Ergänzen Sie hier eine kurze tabellarische Aufstellung aller festgestellten Mängel (inkl. Klassifizierung).
+
+## 7.1 Grober Mangel
+
+| Komponente | Mangel   |
+|----------------|-----|
+| Webserver  |Pflanzendaten sind für User nicht einsichtlich  |
+|Webserver |AuditLog fehlt|
+|Webserver | Log-File am Webserver fehlt|
+|Webserver | manche user(z.B: elvis) lassen sich nicht löschen|
+|Webserver | AccessPoint (1) lässt sich nit löschen|
+|AccessPoint | Konzept für Ausfallsicherheit fehlt noch. |
+|Pi | Konzept für Ausfallsicherheit fehlt noch.|
+
+
+## 7.2 Mittelschwerer Mangel
+
+| Komponente | Mangel   |
+|----------------|-----|
+| Webserver|QR-Code funktioniert nur mit localhost (nicht mit IP-Adresse des Gerätes  |
+|Webserver/AccessPoint | Intervall, des AccesPoints ist immer 0, auch wenn es in der conf.yaml umgestellt wurde |
+|Webserver |Sensorstation werden nicht mit UUIDs als ID, wie in der Softwarebeschreibung gefordert |
+|Pi | Anmeldedaten des Admin stehen in Klartext in der conf.yaml. |
+|Webserver| Viele Ansichten lassen sich nicht sortieren und filtern (z.B.: "Manage Users"). | 
+|Webserver | Es wird keine neue Sensorstation angelegt, obwohl die DipId verändert wurde. |
+
+
+
+
+## 7.3 Geringfügige Mangel
+
+| Komponente | Mangel   |
+|----------------|-----|
+| Webserver |Bessere Benennung der beiden Felder bei der Passwortumbenennung (zweimal das neue Passwort oder einmal zum Bestätigen das alte Password eingeben, nicht sofort ersichtlicht).|
+|Webserver | nicht konsistente Benennung (Wechsel zwischen Deutsch und Englisch). |
+|Webserver/Pi| Wird unter dem Reiter "Übersicht" immer als offline angezeigt.|
+|Webserver | Upperlimit kann geringer sein als lower-limit und umgekehrt. |
+|Webserver | Verbindung mit Ardunio funktionerte nicht, wenn man das Kopplungsfenster verfrüht (nach Erklingen des Tons beendete).|
+|Arduino | Ackknowledgement-Button funktionierte nur bei mehrmaligen Drücken oder sehr zeitverzögert. |
+|Webserver | Im Tab steht immer noch "skeleton"|
+|Arduino| Nach den 120s wird der Kopplungsmodus beendet danach leuchtet die LED nicht mehr, obwohl der Modus aktiv ist|
+
+
+
 
 
 ##
