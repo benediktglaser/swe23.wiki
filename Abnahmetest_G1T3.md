@@ -1,9 +1,7 @@
-## Abnahmetest
-
 # 1. Ergebnis
 
 Das System erfüllt alle Grundfunktionen und läuft stabil. Auch wenn wichtige Aspekte, wie zum Beispiel die Ausfallsicherheit, noch ausgearbeitet werden müssen sind die Funktionieren die zum jetzigen Zeitpunkt implementiert wurden zum großen Teil intuitiv. Die Verbindung der einzelnen Komponenten (Webserver, AccessPoint und SensorStation) kann in einzelnen Aspekten auch noch überarbeitet werden.
-> Beschreiben Sie Ihr Vorgehen beim Abnahmetest (z.B. in Bezug auf die Übernahme des Systems und des Testdrehbuchs vom Entwicklerteams, Anzahl der Testfälle, Testdaten). Fassen Sie das Ergebnis Ihres Systemtests zusammen und gehen Sie dabei auf Stärken und Schwächen des Systems ein.
+
 
 # 2. Funktionalität
 - Logging am Webserver fehlt (Audit Logger und  Log-Files)
