@@ -51,7 +51,7 @@ Beim Thema Usability sind einige Auffälligkeiten zu bemerken:
 -Listen und Datentabellen sollten laut Anforderung filterbar und sortierbar sein.
 -Die Graphen sind nicht leicht auffindbar. Das Design ist aber passend gewählt und gut sortierbar.
 
-Im Allgemeinen ist die Webseite aber gut navigierbar und nach einer kleinen Eingewöhnungszeit findet man schnell die gewünschte Ansicht.
+Im Allgemeinen ist die Webseite aber gut navigierbar und nach einer kleinen Eingewöhnungszeit findet man schnell die gewünschte Ansicht. Besonderes gelungen ist das Menü zur Einrichtung des User-Dashboard, es ermöglicht einen effizierten Zugriff auf die verfügbaren Sensorstationen und das Fenster muss explizit vom User selbst geschlossen werden.
 
 ![Ubersicht_Gartner](uploads/fcff9661700dd0ec7b13abd16e75305f/Ubersicht_Gartner.png)
 Das einzigartige Baumdiagramm welches leider mit zunehmender Größe schwierig zu bedienen wird.
