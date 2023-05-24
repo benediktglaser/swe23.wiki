@@ -32,8 +32,7 @@ FIXME: Picture
 ![WhatsApp_Image_2023-05-24_at_13.35.45](uploads/492d80c3ce92fcc1dd8d87dd7301d8bc/WhatsApp_Image_2023-05-24_at_13.35.45.jpeg)
 # 5. Testdrehbuch
 
-
-> Bewerten Sie das vom Entwicklungsteam zur Verfügung gestellte Testdrehbuch (=Liste der Testfälle) in Hinblick auf Testüberdeckung und Wiederverwendbarkeit.
+Die zur Verfügung gestellten Testdrehbücher beinhalten viele der relevanten Fälle. Teilweise sind sie ein wenig schwammig formuliert. Wenn die Ausfallsicherheit implementiert wurde müssen zu diesem Thema auch noch Tests geschrieben werden.
 
  [1. Testvorbereitung](#1_test_preperation)
   - [1.1 Testdaten](#1_1_test_data)
