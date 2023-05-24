@@ -73,19 +73,20 @@ Initialer Testdatenbestand: (Beispiele)
 
 ## 1.2 Testeingangskriterien <a name="1_2_test_entry_criteria"></a>
 
-* Testdatum: ab 19.05.2023
-* Tester: Gruppe 4
+* Testdatum: ab 24.05.2023
+* Tester: Gruppe 2
 * Getestete Version: 1.0.0
-* Testeingangskriterien erfüllt: ja/nein laut <sub>(Verweis auf E-Mail der Entwickler, Maventestprotokoll, ...)</sub>
+* Testeingangskriterien erfüllt: ja
 * Testumgebung: Lokaler Rechner, Accesspoint auf Raspberry pi und Sensor Station auf Arduino
 
 # 2. Testprotokoll <a name="2_test_protocol"></a>
-> Dieser Abschnitt soll bei Testdurchführung ausgefüllt werden
-- Testdatum: <sub>(wann wurde getestet? ggf. Zeitraum)</sub>
-- Tester: <sub>(wer hat getestet)</sub>
-- Getestete Version: <sub>(z.B. GIT Tag)</sub>
-- Testeingangskriterien erfüllt: ja/nein laut <sub>(Verweis auf E-Mail der Entwickler, Maventestprotokoll, ...)</sub>
-- Testumgebung: <sub>(z.B. Anwendung lokal auf eigenem Rechner, Datenbank auf Server)</sub>
+
+- Testdatum: 24.05.2023
+- Tester: Gruppe 2
+- Getestete Version: 1.0.0
+- Testeingangskriterien erfüllt: ja
+- Testumgebung: Lokaler Rechner, Accesspoint auf Raspberry pi und Sensor Station auf Arduino
+
 
 # 3. Testfälle <a name="3_test_cases"></a>
 
@@ -129,13 +130,13 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
     </td>
   </tr>
   <tr>
-    <td><b>Beobachtete Abweichungen:</b></td>
-    <td></td>
+    <td><b>Beobachtete Abweichungen:</b></td> 
+    <td>-</td>
   </tr>
   <tr><td></td>
     <td>
 
- - [ ] OK  
+ - [x] OK  
  - [ ] kosmetische Abweichungen
  - [ ] mittlere Abweichungen
  - [ ] große Abweichungen
@@ -178,12 +179,12 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Beobachtete Abweichungen:</b></td>
-    <td></td>
+    <td>-</td>
   </tr>
   <tr><td></td>
     <td>
 
- - [ ] OK  
+ - [x] OK  
  - [ ] kosmetische Abweichungen
  - [ ] mittlere Abweichungen
  - [ ] große Abweichungen
@@ -226,7 +227,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Beobachtete Abweichungen:</b></td>
-    <td></td>
+    <td>Nachdem der User wieder aktiviert wurde kann er sich trotzdem nicht anmelden. Dies kann nur durch den Neustart des Systems behoben werden.</td>
   </tr>
   <tr><td></td>
     <td>
@@ -234,7 +235,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
  - [ ] OK  
  - [ ] kosmetische Abweichungen
  - [ ] mittlere Abweichungen
- - [ ] große Abweichungen
+ - [x] große Abweichungen
  - [ ] System unbenutzbar
 
 </td>
@@ -273,12 +274,12 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Beobachtete Abweichungen:</b></td>
-    <td></td>
+    <td>-</td>
   </tr>
   <tr><td></td>
     <td>
 
- - [ ] OK  
+ - [x] OK  
  - [ ] kosmetische Abweichungen
  - [ ] mittlere Abweichungen
  - [ ] große Abweichungen
@@ -321,13 +322,13 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Beobachtete Abweichungen:</b></td>
-    <td></td>
+    <td>Das genannte Pop-Up erscheint nicht.</td>
   </tr>
   <tr><td></td>
     <td>
 
  - [ ] OK  
- - [ ] kosmetische Abweichungen
+ - [x] kosmetische Abweichungen
  - [ ] mittlere Abweichungen
  - [ ] große Abweichungen
  - [ ] System unbenutzbar
@@ -369,13 +370,13 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Beobachtete Abweichungen:</b></td>
-    <td></td>
+    <td>Die Fehlermeldung wird doppelt angezeigt.</td>
   </tr>
   <tr><td></td>
     <td>
 
  - [ ] OK  
- - [ ] kosmetische Abweichungen
+ - [x] kosmetische Abweichungen
  - [ ] mittlere Abweichungen
  - [ ] große Abweichungen
  - [ ] System unbenutzbar
@@ -417,14 +418,14 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Beobachtete Abweichungen:</b></td>
-    <td></td>
+    <td>Es erscheint in manchen Fällen ein Pop-Up, mit der Überschrift "Select which login to update" und einer Auflistung aller User. Unabhängig von der Auswahl aus diesem Pop-Up kommt es zu keiner ersichtlichen Änderung. Dieses Pop-Up erschien nicht immer und wir konnten keine Methode finden um es verläslich zu reproduzieren.</td>
   </tr>
   <tr><td></td>
     <td>
 
  - [ ] OK  
  - [ ] kosmetische Abweichungen
- - [ ] mittlere Abweichungen
+ - [x] mittlere Abweichungen
  - [ ] große Abweichungen
  - [ ] System unbenutzbar
 
@@ -466,13 +467,13 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Beobachtete Abweichungen:</b></td>
-    <td></td>
+    <td>Der Button Dashboard speichern existiert nicht. Es muss zuerst der Button add Item geklickt werden, dann muss das Pop-Up mit dem X geschlossen wrden und anschließend muss der Save-Button geklickt werden.</td>
   </tr>
   <tr><td></td>
     <td>
 
  - [ ] OK  
- - [ ] kosmetische Abweichungen
+ - [x] kosmetische Abweichungen
  - [ ] mittlere Abweichungen
  - [ ] große Abweichungen
  - [ ] System unbenutzbar
@@ -512,12 +513,12 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Beobachtete Abweichungen:</b></td>
-    <td></td>
+    <td>-</td>
   </tr>
   <tr><td></td>
     <td>
 
- - [ ] OK  
+ - [x] OK  
  - [ ] kosmetische Abweichungen
  - [ ] mittlere Abweichungen
  - [ ] große Abweichungen
@@ -561,12 +562,12 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Beobachtete Abweichungen:</b></td>
-    <td></td>
+    <td>Testfall ein wenig schwammig formuliert, funktioniert jedoch.</td>
   </tr>
   <tr><td></td>
     <td>
 
- - [ ] OK  
+ - [x] OK  
  - [ ] kosmetische Abweichungen
  - [ ] mittlere Abweichungen
  - [ ] große Abweichungen
@@ -611,12 +612,12 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Beobachtete Abweichungen:</b></td>
-    <td></td>
+    <td>-</td>
   </tr>
   <tr><td></td>
     <td>
 
- - [ ] OK  
+ - [x] OK  
  - [ ] kosmetische Abweichungen
  - [ ] mittlere Abweichungen
  - [ ] große Abweichungen
@@ -661,13 +662,13 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Beobachtete Abweichungen:</b></td>
-    <td></td>
+    <td>Username und Password können nicht geändert werden</td>
   </tr>
   <tr><td></td>
     <td>
 
  - [ ] OK  
- - [ ] kosmetische Abweichungen
+ - [x] kosmetische Abweichungen
  - [ ] mittlere Abweichungen
  - [ ] große Abweichungen
  - [ ] System unbenutzbar
@@ -710,7 +711,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Beobachtete Abweichungen:</b></td>
-    <td></td>
+    <td>admin, user1 & elvis können nicht gelöscht werden. Im CLI wird eine SQLIntegrityConstraintViolationException geworfen wenn verscuht wird, genannte user zu löschen.</td>
   </tr>
   <tr><td></td>
     <td>
@@ -718,7 +719,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
  - [ ] OK  
  - [ ] kosmetische Abweichungen
  - [ ] mittlere Abweichungen
- - [ ] große Abweichungen
+ - [x] große Abweichungen
  - [ ] System unbenutzbar
 
 </td>
@@ -952,7 +953,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Beobachtete Abweichungen:</b></td>
-    <td></td>
+    <td>Der generierte QR-Code verweist auf die Addresse localhost. Dies muss durch die IP-Addresse des Webservers ersetzt werden, da die Seite sonst nicht von einem anderen Gerät aufgerufen werden kann.</td>
   </tr>
   <tr><td></td>
     <td>
@@ -960,7 +961,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
  - [ ] OK  
  - [ ] kosmetische Abweichungen
  - [ ] mittlere Abweichungen
- - [ ] große Abweichungen
+ - [x] große Abweichungen
  - [ ] System unbenutzbar
 
 </td>
@@ -1002,7 +1003,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Beobachtete Abweichungen:</b></td>
-    <td></td>
+    <td>Wir schafften es nicht, dass das erstellen des QR-Codes fehlschlägt. Nicht sicher, was "bttonli>" heißen soll. Unter umständen fehlt ein Schritt in den Aktionen?</td>
   </tr>
   <tr><td></td>
     <td>
@@ -1011,7 +1012,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
  - [ ] kosmetische Abweichungen
  - [ ] mittlere Abweichungen
  - [ ] große Abweichungen
- - [ ] System unbenutzbar
+ - [x] System unbenutzbar
 
 </td>
   </tr>
@@ -1052,12 +1053,12 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Beobachtete Abweichungen:</b></td>
-    <td></td>
+    <td>-</td>
   </tr>
   <tr><td></td>
     <td>
 
- - [ ] OK  
+ - [x] OK  
  - [ ] kosmetische Abweichungen
  - [ ] mittlere Abweichungen
  - [ ] große Abweichungen
@@ -1099,13 +1100,13 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Beobachtete Abweichungen:</b></td>
-    <td></td>
+    <td>Wurden die Einheiten kBit und kByte vertauscht? Ein 700kB Bild kann hochgeladen werden.</td>
   </tr>
   <tr><td></td>
     <td>
 
  - [ ] OK  
- - [ ] kosmetische Abweichungen
+ - [x] kosmetische Abweichungen
  - [ ] mittlere Abweichungen
  - [ ] große Abweichungen
  - [ ] System unbenutzbar
@@ -1144,12 +1145,12 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Beobachtete Abweichungen:</b></td>
-    <td></td>
+    <td>-</td>
   </tr>
   <tr><td></td>
     <td>
 
- - [ ] OK  
+ - [x] OK  
  - [ ] kosmetische Abweichungen
  - [ ] mittlere Abweichungen
  - [ ] große Abweichungen
