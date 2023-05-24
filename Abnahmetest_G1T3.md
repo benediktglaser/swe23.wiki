@@ -1,7 +1,5 @@
 ## Abnahmetest
 
-**Hinweis:** Dieses Dokument versteht sich als Guideline und dient der Strukturierung des Abnahmeberichts. Bitte halten Sie die in diesem Bericht zusammengefassten Beobachtungen, Kritiken, und Verbesserungsvorschläge in einer verständlichen und konstruktiven Art und Weise fest. Das Entwicklungsteam muss zu Ihrem Bericht schriftlich Stellung nehmen und gegebenenfalls Änderungen am System vornehmen. Wenn notwendig, untermauern Sie Ihren Bericht durch Screenshots.
-
 # 1. Ergebnis
 
 Das System erfüllt alle Grundfunktionen und läuft stabil. Auch wenn wichtige Aspekte, wie zum Beispiel die Ausfallsicherheit, noch ausgearbeitet werden müssen sind die Funktionieren die zum jetzigen Zeitpunkt implementiert wurden zum großen Teil intuitiv. Die Verbindung der einzelnen Komponenten (Webserver, AccessPoint und SensorStation) kann in einzelnen Aspekten auch noch überarbeitet werden.
@@ -18,27 +16,22 @@ Thema Ausfallsicherheit:
  - nach Neustart des Pi's verbindet sich die Sensorstation nicht automatisch mit den Sensorstationen
  - Nach Neustart der Sensorstation ist diese wieder im Kopplungsmodus und muss wieder verbunden werden
 
-# [3. Performanz, Fehlertoleranz und Stabilität
+# 3. Performance, Fehlertoleranz und Stabilität
 
 Der Webserver läuft sehr stabil, die Weboberfläche regiert sehr schnell auf Eingaben. 
 Das Verbinden mit der SensorStation hat reibungslosfunktioniert. Das Programm am Python läuft zuverlässig. 
 
-Die Eingaben werden mit Ausnahme der Min- und Maxlimits auf Sinnhaftigkeit überprüft. 
-> Prüfen Sie zumindest folgende Aspekte:
-> 
-> -   Ist das Antwortverhalten des Systems im vereinbarten Rahmen?
-> -   Reagiert das System in angemessener Weise auf Fehlerzustände (z.B. Neustart des Accesspoints, kurzfristiger Ausfall der Kommunikation zwischen Minirechner und zentralem Backend (etc.)?
-> -   Reagiert Ihr System stabil auf fehlerhafte und attackierende Eingaben?
-> -   Ist sichergestellt, dass gelöschte/inaktive Benutzeraccounts, Access Points und Sensorstationen keine Auswirkungen auf vergangene Berichtszeiträume haben?
+
 
 # 4. Usability
 Beim Thema Usability sind einige Auffälligkeiten zu bemerken: - Wenn viele neue User von dem Admin registriert werden, erscheint die Ansicht "Übersicht Gärtner" sehr groß und kann nicht leicht navigiert werden.(Generell die Baum-Struktur tendiert unübersichtlich zu werden) - Durch Rechtsklick gelangt man zu wichtige Funktionen, die auf dem ersten Blick nicht sichtbar sind. Da man keinen Hinweis darauf hat, könnte es zu Verwirrungen kommen. - Listen und Datentabellen sollten filterbar und sortierbar sein, um die Usability zu verbessern.(Anforderung) - Die Graphen sind nicht leicht auffindbar. Dennoch ist das Design passend gewählt und die Webseite ist gut navigierbar. Baumstruktur ist bei wenigen Daten in der SensorStationansicht und in der Accespoint-Ansicht übersichtlich.
 
 FIXME: Picture
+![Ubersicht_Gartner](uploads/fcff9661700dd0ec7b13abd16e75305f/Ubersicht_Gartner.png)
 
-> Prüfen Sie, inwiefern das Gesamtkonzept des Systems den Bedürfnissen der adressierten Zielgruppe gerecht wird.
-
+![WhatsApp_Image_2023-05-24_at_13.35.45](uploads/492d80c3ce92fcc1dd8d87dd7301d8bc/WhatsApp_Image_2023-05-24_at_13.35.45.jpeg)
 # 5. Testdrehbuch
+
 
 > Bewerten Sie das vom Entwicklungsteam zur Verfügung gestellte Testdrehbuch (=Liste der Testfälle) in Hinblick auf Testüberdeckung und Wiederverwendbarkeit.
 
