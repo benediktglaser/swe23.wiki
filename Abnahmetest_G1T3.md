@@ -980,15 +980,15 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Beobachtete Abweichungen:</b></td>
-    <td>Der generierte QR-Code verweist auf die Addresse localhost. Dies muss durch die IP-Addresse des Webservers ersetzt werden, da die Seite sonst nicht von einem anderen Gerät aufgerufen werden kann.</td>
+    <td>-</td>
   </tr>
   <tr><td></td>
     <td>
 
- - [ ] OK  
+ - [x] OK  
  - [ ] kosmetische Abweichungen
  - [ ] mittlere Abweichungen
- - [x] große Abweichungen
+ - [ ] große Abweichungen
  - [ ] System unbenutzbar
 
 </td>
