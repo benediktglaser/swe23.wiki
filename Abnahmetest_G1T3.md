@@ -48,8 +48,8 @@ User die deaktiviert wurden können sich nicht mehr anmelden, jedoch konnten wir
 Beim Thema Usability sind einige Auffälligkeiten zu bemerken: 
 - Wenn viele neue User von dem Admin registriert werden, erscheint die Ansicht "Übersicht Gärtner" sehr groß und kann nicht leicht navigiert werden.(Generell die Baum-Struktur tendiert unübersichtlich zu werden, je mehr Komponenten es hat). 
 - Durch Rechtsklick gelangt man zu wichtige Funktionen, die auf dem ersten Blick nicht sichtbar sind. Da man keinen Hinweis darauf hat, könnte es zu Verwirrungen kommen. 
--Listen und Datentabellen sollten laut Anforderung filterbar und sortierbar sein.
--Die Graphen sind nicht leicht auffindbar. Das Design ist aber passend gewählt und gut sortierbar.
+- Listen und Datentabellen sollten laut Anforderung filterbar und sortierbar sein.
+- Die Graphen sind nicht leicht auffindbar. Das Design ist aber passend gewählt und gut sortierbar.
 
 Im Allgemeinen ist die Webseite aber gut navigierbar und nach einer kleinen Eingewöhnungszeit findet man schnell die gewünschte Ansicht. Besonderes gelungen ist das Menü zur Einrichtung des User-Dashboard, es ermöglicht einen effizierten Zugriff auf die verfügbaren Sensorstationen und das Fenster muss explizit vom User selbst geschlossen werden.
 
