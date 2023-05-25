@@ -1430,7 +1430,6 @@ Randfall:
 
 | Komponente | Mangel   |
 |----------------|-----|
-| Webserver|QR-Code funktioniert nur mit localhost (nicht mit IP-Adresse des Gerätes  |
 |Webserver |Sensorstation werden nicht mit UUIDs als ID, wie in der Softwarebeschreibung gefordert |
 |Webserver| Viele Ansichten lassen sich nicht sortieren und filtern (z.B.: "Manage Users"). | 
 |Webserver | Es wird keine neue Sensorstation angelegt, obwohl die DipId verändert wurde. |
