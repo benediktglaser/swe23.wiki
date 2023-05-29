@@ -2,17 +2,18 @@
 
 Das System erfüllt alle Grundfunktionen und läuft stabil. Auch wenn wichtige Aspekte, wie zum Beispiel die Ausfallsicherheit, noch ausgearbeitet werden müssen sind die Funktionen, die zum jetzigen Zeitpunkt implementiert wurden zum größten Teil intuitiv. Die Verbindung der einzelnen Komponenten (Webserver, AccessPoint und SensorStation) kann in einzelnen Aspekten auch noch überarbeitet werden.
 Gewisse Funktionalitäten des Systems sind schwer zu finden (z.B. : die graphische Darstellung der Messdaten), ansonsten ist die Weboberfläche leicht zu bedienen. Eine Besonderheit ist die Zuweisung der Gärtner zu den Sensorstationen, diese erfolgt per Drag and Drop. Das macht die Bedienung unkompliziert und gleichzeitig hat der Admin auch einen Überblick über das gesamte Kommunikationsnetzwerk und kann so zum Beispiel mit einem Blick erkennen, wie viele Stationen einem bestimmten Gärtner zugeteilt sind.
+
 Während des gesamten Tests lief die Kommunikation der drei Kommunikations-Einheiten ohne größerer Probleme ab. 
 
 
-Vorgehensweise:
+Unsere Vorgehensweise:
 
 - Setup: Ausführung des Webservers auf lokalen Rechnern, Python-Verzeichnis auf dem Pi und Arduino als Sensorstation.
 
 Ablauf:
-- Abarbeitung des Testdrehbuchs (siehe 5. Testdrehbuch)
-- Selbstständiges Navigieren auf der Seite
-- Vergleich der vorhandenen Funktionalität mit den Anforderungen aus der Projektbeschreibung
+1. Abarbeitung des Testdrehbuchs (siehe 5. Testdrehbuch)
+2. Selbstständiges Navigieren auf der Seite
+3. Vergleich der vorhandenen Funktionalität mit den Anforderungen aus der Projektbeschreibung
 
 
 
@@ -1434,7 +1435,7 @@ Randfall:
 |Webserver |Sensorstation werden nicht mit UUIDs als ID, wie in der Softwarebeschreibung gefordert |
 |Webserver| Viele Ansichten lassen sich nicht sortieren und filtern (z.B.: "Manage Users"). | 
 |Webserver | Es wird keine neue Sensorstation angelegt, obwohl die DipId verändert wurde. |
-|Webserver/AccessPoint | Intervall, des AccessPoints ist immer 0, auch wenn es in der conf.yaml umgestellt wurde |
+|Webserver/AccessPoint | Intervall, des AccessPoints wird auf der Seite mit 0s, auch wenn es in der conf.yaml umgestellt wurde |
 |AccessPoint | Anmeldedaten des Admin stehen in Klartext in der conf.yaml. |
 
 
