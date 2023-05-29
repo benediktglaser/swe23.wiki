@@ -5,6 +5,20 @@ Gewisse Funktionalitäten des Systems sind schwer zu finden (z.B. : die graphisc
 
 Während des gesamten Tests lief die Kommunikation der drei Kommunikations-Einheiten ohne größerer Probleme ab. 
 
+Zusammenfassung:
+
+Positiv:
+
+- Kommunikation der Komponente sehr zuverlässig
+- Schöne, klare graphische Gestaltung der Webseite
+- klare verständliche Signale (akkustisch und optisch) am Arduino
+
+Verbesserungsvorschläge:
+
+- Funktionalitäten oft hinter vielen Menüs "versteckt"
+- Anhand der Benennung mancher Reiter oder Funktionalitäten kann man manchmal nicht sofort erkennen welche Funktion diese Seite hat (z.B: "OpenSensor")
+-Gedanken zur Ausfallsicherheit
+einzelne Anforderungen sind noch nicht implementiert (siehe Punkt 2)
 
 Unsere Vorgehensweise:
 
