@@ -7,7 +7,7 @@ Während des gesamten Tests lief die Kommunikation der drei Kommunikations-Einhe
 
 Vorgehensweise:
 
-- Setup: Ausführung des Webservers auf lokalen Rechnern, python-Verzeichnis auf dem Pi und Arduino als Sensorstation.
+- Setup: Ausführung des Webservers auf lokalen Rechnern, Python-Verzeichnis auf dem Pi und Arduino als Sensorstation.
 
 Ablauf:
 - Abarbeitung des Testdrehbuchs (siehe 5. Testdrehbuch)
@@ -231,7 +231,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Ausgangszustand:</b></td>
-    <td>Der Nutzer (user1) ist ausgeloggt. Das Profil des Nutzers wurde von einem Administrator im Benutzerverwaltungs tab deaktiviert.</td>
+    <td>Der Nutzer (user1) ist ausgeloggt. Das Profil des Nutzers wurde von einem Administrator im Benutzerverwaltungs-Tab deaktiviert.</td>
   </tr>
   <tr>
     <td><b>Aktion:</b></td>
@@ -780,7 +780,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
     <td><b>Erwarteter Ergebniszustand:</b></td>
     <td>
       <ul>
-        <li>Im Graph mit den Messerten weren die neuen Grenzwerte angezeigt</li>
+        <li>Im Graph mit den Messerten werden die neuen Grenzwerte angezeigt</li>
         <li>Im Detail Form bleiben die Grenzwerte gleich.</li>
       </ul>
     </td>
@@ -1030,7 +1030,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Beobachtete Abweichungen:</b></td>
-    <td>Wir schafften es nicht, dass das Erstellen des QR-Codes fehlschlägt. Nicht sicher, was "bttonli>" heißen soll. Unter umständen fehlt ein Schritt in den Aktionen?</td>
+    <td>Wir schafften es nicht, dass das Erstellen des QR-Codes fehlschlägt. Nicht sicher, was "bttonli>" heißen soll. Unter Umständen fehlt ein Schritt in den Aktionen? </td>
   </tr>
   <tr><td></td>
     <td>
@@ -1039,7 +1039,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
  - [ ] kosmetische Abweichungen
  - [ ] mittlere Abweichungen
  - [ ] große Abweichungen
- - [x] System unbenutzbar
+ - [ ] System unbenutzbar
 
 </td>
   </tr>
@@ -1121,7 +1121,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
     <td><b>Erwarteter Ergebniszustand:</b></td>
     <td>
       <ul>
-        <li>Der Besucher erhät eine Fehlermeldung beim Versuch des Uploads des Bildes</li>
+        <li>Der Besucher erhält eine Fehlermeldung beim Versuch des Uploads des Bildes</li>
       </ul>
     </td>
   </tr>
@@ -1205,16 +1205,16 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Ausgangszustand:</b></td>
-    <td>Accesspoint hat Stromzufuhr, eine funktionerende Internetverbindung und jemand kann auf das Terminal zugreifen.</td>
+    <td>Accesspoint hat Stromzufuhr, eine funktionierende Internetverbindung und jemand kann auf das Terminal zugreifen.</td>
   </tr>
   <tr>
     <td><b>Aktion:</b></td>
     <td>
       <ol>
         <li>Bleak muss installiert werden.</li>
-        <li>Das Script configure.sh und das conf.yaml müssen auf den Accesspoint kopiert werden.</li>
+        <li>Das Skript configure.sh und das conf.yaml müssen auf den Accesspoint kopiert werden.</li>
         <li>cofigure.sh muss ausführbar gemacht werden.</li>
-        <li>Das Script configure.sh ausführen.</li>
+        <li>Das Skript configure.sh ausführen.</li>
       </ol>
     </td>
   </tr>
@@ -1381,15 +1381,15 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Beobachtete Abweichungen:</b></td>
-    <td> Nach Änderung des Intervalls in der conf.yaml wurde das eingegebene Intervall nicht geändert.</td>
+    <td> Nach Änderung des Intervalls in der conf.yaml wurde das eingegebene Intervall nicht auf der Webseite angezeigt. </td>
   </tr>
   <tr><td></td>
     <td>
 
  - [ ] OK  
  - [ ] kosmetische Abweichungen
- - [ ] mittlere Abweichungen
- - [X] große Abweichungen
+ - [X] mittlere Abweichungen
+ - [ ] große Abweichungen
  - [ ] System unbenutzbar
 
 </td>
@@ -1402,7 +1402,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
 
 
 # 6. Weitere Auffälligkeiten
- - Wenn sich ein User anmeldet, ergibt sich die Möglichkeit auf die Übersicht zu gelangen. Innnerhalb dieser kommt eine "access denied" Nachricht. Dies ist leicht änderbar indem die rendered variable in header.xhtml hinzufügt und auf Rolle Gärtner, Admin überprüft.
+ - Wenn sich ein User anmeldet, ergibt sich die Möglichkeit auf die Übersicht zu gelangen. Innerhalb dieser kommt eine "access denied" Nachricht. Dies ist leicht änderbar indem die rendered variable in header.xhtml hinzufügt und auf Rolle Gärtner, Admin überprüft.
  - Listen nicht immer filter- und sortierbar
  - Benennung auf dem Webserver nicht konsistent (Wechsel zwischen Deutsch und Englisch)
  - Beim Editieren des Dashboards kann eine SensorStation mehrmals dem Dashboard hinzugefügt werden. 
@@ -1417,11 +1417,12 @@ Randfall:
 
 | Komponente | Mangel   |
 |----------------|-----|
-| Webserver  |Pflanzendaten sind für User nicht einsichtlich  |
+| Webserver | Deaktivierter Nutzer konnte sich noch anmelden 
+| Webserver  |Pflanzendaten sind für User nicht zugänglich|
 |Webserver |AuditLog fehlt|
 |Webserver | Log-File am Webserver fehlt|
 |Webserver | manche user(z.B: elvis) lassen sich nicht löschen|
-|Webserver | AccessPoint (1) lässt sich nit löschen|
+|Webserver | AccessPoint (1) lässt sich nicht löschen|
 |AccessPoint | Konzept für Ausfallsicherheit fehlt noch. |
 |Pi | Konzept für Ausfallsicherheit fehlt noch.|
 
@@ -1434,7 +1435,7 @@ Randfall:
 |Webserver| Viele Ansichten lassen sich nicht sortieren und filtern (z.B.: "Manage Users"). | 
 |Webserver | Es wird keine neue Sensorstation angelegt, obwohl die DipId verändert wurde. |
 |Webserver/AccessPoint | Intervall, des AccessPoints ist immer 0, auch wenn es in der conf.yaml umgestellt wurde |
-|Pi | Anmeldedaten des Admin stehen in Klartext in der conf.yaml. |
+|AccessPoint | Anmeldedaten des Admin stehen in Klartext in der conf.yaml. |
 
 
 
@@ -1443,12 +1444,14 @@ Randfall:
 
 | Komponente | Mangel   |
 |----------------|-----|
-| Webserver |Bessere Benennung der beiden Felder bei der Passwortumbenennung (zweimal das neue Passwort oder einmal zum Bestätigen das alte Password eingeben, nicht sofort ersichtlicht).|
+| Webserver |Bessere Benennung der beiden Felder bei der Passwortumbenennung (zweimal das neue Passwort oder einmal zum Bestätigen das alte Password eingeben, nicht sofort ersichtlich).|
 |Webserver | nicht konsistente Benennung (Wechsel zwischen Deutsch und Englisch). |
 |Webserver | Upper-limit kann geringer sein als lower-limit. |
-|Webserver | Verbindung mit Arduino funktionerte nicht, wenn man das Kopplungsfenster zu früh (nach Erklingen des Tons) beendete.|
+|Webserver | Verbindung mit Arduino funktionierte nicht, wenn man das Kopplungsfenster zu früh (nach Erklingen des Tons) beendete.|
+|Webserver | Klarere Benennung der Felder im "Passwort ändern" Tab. Beide heißen Passwort, deswegen ist die Bedeutung unklar |
+| Webserver | Es gibt die Möglichkeit beliebig oft eine gewisse Sensorstation auf das Dashboard zu legen. Ist diese Funktionalität gewollt? |
 |Webserver | Im Tab steht immer noch "skeleton"|
-|Webserver/Pi| Wird unter dem Reiter "Übersicht" immer als offline angezeigt.|
+|Webserver/AccessPoint | Wird unter dem Reiter "Übersicht" immer als offline angezeigt.|
 |Arduino | Acknowledgement-Button funktionierte nur bei mehrmaligen Drücken oder sehr zeitverzögert. |
 |Arduino| Nach den 120s wird der Kopplungsmodus beendet, danach leuchtet die LED nicht mehr, obwohl der Modus aktiv ist.|
 
@@ -1456,11 +1459,3 @@ Randfall:
 
 
 
-##
-
-# 4. Anhang
-## 4.1 Glossar
-## 4.2 Referenzierte Dokumente
-<ul>
-  <li>Software Konzept (Version, Datum)</li>
-</ul>
