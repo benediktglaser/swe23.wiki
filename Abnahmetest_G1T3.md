@@ -48,12 +48,15 @@ Thema Ausfallsicherheit:
 
 # 3. Performance, Fehlertoleranz und Stabilität
 
-Der Webserver läuft sehr stabil, die Weboberfläche reagiert sehr schnell auf Eingaben. 
-Das Verbinden mit der SensorStation hat reibungslos funktioniert.
+Der Webserver läuft sehr stabil, die Weboberfläche reagiert sehr schnell auf Eingaben. Nach dem Editieren von Elementen über den dafür vorgesehnen Dialog werden sofort die neuen Informationen auf der Webseite angezeigt ohne das die Seite manuell neu geladenen werden muss. Auch das Zuteilen des Gärtner mit Hilfe des Organigramms funktioniert ohne große Verzögerungen.
+
+Das Verbinden mit der SensorStation hat reibungslos funktioniert. Auffällig ist nur, dass der Dialog sehr lange geöffnet bleibt, obwohl die Sensorstation schon längst den Ton gegeben hat, dass sie verbunden ist. Wenn wir den Dialog schlossen, bevor er automatisch geschlossen wird, hatten wir Probleme mit der Verbindung. 
  
-In Zuge unseres Tests wurde das komplette Setup für ca. 30 Minuten am Stück laufen gelassen, in diesem Zeitraum wurden verlässlich Daten an den Server gesendet und die Verbindung blieb erhalten. Das Koppeln funktionierte bei unseren Tests auch ohne Probleme, die Sensorstation wurde gefunden und konnte dann erfolgreich verbunden werden. 
+In Zuge unseres Tests wurde das komplette Setup für ca. 30 Minuten am Stück laufen gelassen, in diesem Zeitraum wurden verlässlich Daten an den Server gesendet und die Verbindung blieb erhalten. Das Koppeln funktionierte bei unseren Tests auch ohne größere Probleme, die Sensorstation wurde gefunden und konnte dann erfolgreich verbunden werden. 
 
 Bei den Eingaben der Min- und Max-Limits wird nicht überprüft, ob Min-Limit kleiner als das Max-Limit ist. Ansonsten wird in den Formularen darauf geachtet, dass die Eingaben sinnvoll sind und wichtige Felder nicht leer sein dürfen.
+
+Ansonsten konnten wir keine falsche Eingabe erzwingen. Bei falschen Eingaben erscheint meist eine Fehlernachricht oder das Fenster schließt sich von selbst und bei erneutem Öffnen dieses Fensters wird das Eingabefeld jenes Wertes, welcher ungültig eingegeben wurde, rot markiert.
 
 User, die deaktiviert wurden, können sich nicht mehr anmelden, jedoch konnten wir diese User danach nicht mehr "reaktivieren" (siehe TC Login.3: Login deaktivierter Nutzer). Ein kleiner Randfall, der zufällig auffiel ist, dass wenn ein User gerade angemeldet ist und ein Admin ihn löscht, der User wieder in der Datenbank gespeichert wird, wenn er sein Password ändert. 
 
