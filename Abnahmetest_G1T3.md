@@ -7,7 +7,7 @@ Während des gesamten Tests lief die Kommunikation der drei Kommunikations-Einhe
 
 Vorgehensweise:
 
-- Setup:Ausführung des Webservers auf lokalen Rechnern, python-Verzeichnis auf dem Pi und Arduino als Sensorstation.
+- Setup: Ausführung des Webservers auf lokalen Rechnern, python-Verzeichnis auf dem Pi und Arduino als Sensorstation.
 
 Ablauf:
 - Abarbeitung des Testdrehbuchs (siehe 5. Testdrehbuch)
@@ -18,7 +18,7 @@ Ablauf:
 
 # 2. Funktionalität
 
-Der größte Teil der Anforderungen aus der Projektbeschreibung wurden implementiert. Besonders hervorzuheben sind die akustischen und optischen Signale des Arduino. Mithilfe der Erklärung aus dem Wiki kann ein Gärtner schnell erkennen, welcher Grenzwert unter- oder überschritten wurde. Auch die graphische Darstellung der Sensordaten mithilfe eines Graphen ist gelungen, die Limits sind klar zuerkennen und das Datum der dargestellten Daten kann ausgewählt werden. 
+Der größte Teil der Anforderungen aus der Projektbeschreibung wurden implementiert. Besonders hervorzuheben sind die akustischen und optischen Signale des Arduino. Mithilfe der Erklärung aus dem Wiki kann ein Gärtner schnell erkennen, welcher Grenzwert unter- oder überschritten wurde. Auch die graphische Darstellung der Sensordaten ist gelungen, die Limits sind klar zu erkennen und das Datum der dargestellten Daten kann ausgewählt werden. 
 
 Nachfolgend eine Aufzählung jener Aspekte die noch nicht oder nicht vollständig implementiert wurden:
 - Logging am Webserver fehlt (Audit Logger und  Log-Files)
@@ -33,14 +33,14 @@ Thema Ausfallsicherheit:
 
 # 3. Performance, Fehlertoleranz und Stabilität
 
-Der Webserver läuft sehr stabil, die Weboberfläche regiert sehr schnell auf Eingaben. 
+Der Webserver läuft sehr stabil, die Weboberfläche reagiert sehr schnell auf Eingaben. 
 Das Verbinden mit der SensorStation hat reibungslos funktioniert.
  
-In Zuge unseres Tests wurde die das komplette Setup für ca. 30 Minuten am Stück laufen gelassen, in diesem Zeitraum wurden verlässlich Daten an den Server gesendet und die Verbindung blieb erhalten. Das Kopplung funktionierte bei unseren Tests auch ohne Probleme, die Sensorstation wurde gefunden und konnte dann erfolgreich verbunden werden. 
+In Zuge unseres Tests wurde das komplette Setup für ca. 30 Minuten am Stück laufen gelassen, in diesem Zeitraum wurden verlässlich Daten an den Server gesendet und die Verbindung blieb erhalten. Das Koppeln funktionierte bei unseren Tests auch ohne Probleme, die Sensorstation wurde gefunden und konnte dann erfolgreich verbunden werden. 
 
 Bei den Eingaben der Min- und Max-Limits wird nicht überprüft, ob Min-Limit kleiner als das Max-Limit ist. Ansonsten wird in den Formularen darauf geachtet, dass die Eingaben sinnvoll sind und wichtige Felder nicht leer sein dürfen.
 
-User die deaktiviert wurden können sich nicht mehr anmelden, jedoch konnten wir diese User danach nicht mehr "reaktivieren" (siehe TC Login.3: Login deaktivierter Nutzer). Ein kleiner Randfall, der zufällig auffiel ist, dass wenn ein User gerade angemeldet ist und ein Admin ihn löscht, der User wieder in der Datenbank gespeichert wird, wenn er sein Password ändert. 
+User, die deaktiviert wurden, können sich nicht mehr anmelden, jedoch konnten wir diese User danach nicht mehr "reaktivieren" (siehe TC Login.3: Login deaktivierter Nutzer). Ein kleiner Randfall, der zufällig auffiel ist, dass wenn ein User gerade angemeldet ist und ein Admin ihn löscht, der User wieder in der Datenbank gespeichert wird, wenn er sein Password ändert. 
 
 
 # 4. Usability
@@ -51,19 +51,19 @@ Beim Thema Usability sind einige Auffälligkeiten zu bemerken:
 - Listen und Datentabellen sollten laut Anforderung filterbar und sortierbar sein.
 - Die Graphen sind nicht leicht auffindbar. Das Design ist aber passend gewählt und gut sortierbar.
 
-Im Allgemeinen ist die Webseite aber gut navigierbar und nach einer kleinen Eingewöhnungszeit findet man schnell die gewünschte Ansicht. Besonderes gelungen ist das Menü zur Einrichtung des User-Dashboard, es ermöglicht einen effizierten Zugriff auf die verfügbaren Sensorstationen und das Fenster muss explizit vom User selbst geschlossen werden.
+Im Allgemeinen ist die Webseite aber gut navigierbar und nach einer kleinen Eingewöhnungszeit findet man schnell die gewünschte Ansicht. Besonderes gelungen ist das Menü zur Einrichtung des User-Dashboard, es ermöglicht einen effizienten Zugriff auf die verfügbaren Sensorstationen und das Fenster muss explizit vom User selbst geschlossen werden.
 
 Den QR-Code für die jeweiligen Sensorstationen kann man sich entweder als .png-Datei herunterladen oder alternativ gelangt der User in eine Druckeransicht, um den Code als .pdf-Datei auszudrucken. 
 
 ![Ubersicht_Gartner](uploads/fcff9661700dd0ec7b13abd16e75305f/Ubersicht_Gartner.png)
-Das einzigartige Baumdiagramm welches leider mit zunehmender Größe schwierig zu bedienen wird.
+Das einzigartige Baumdiagramm wird leider mit zunehmender Größe schwierig zu bedienen.
 
 ![WhatsApp_Image_2023-05-24_at_13.35.45](uploads/492d80c3ce92fcc1dd8d87dd7301d8bc/WhatsApp_Image_2023-05-24_at_13.35.45.jpeg)
-Dem User ist es möglich den selben Sensor beliebig oft auf sein Dashboard zu platzieren. 
+Dem User ist es möglich, den selben Sensor beliebig oft auf sein Dashboard zu platzieren. 
 
 # 5. Testdrehbuch
 
-Das von Team G1T3 zur Verfügung gestellte Testdrehbuch beinhaltet viele der relevanten Fälle. Teilweise sind sie ein wenig schwammig formuliert, oft wäre eine genauere Anleitung durch die Menüs hilfreich. Wenn die Ausfallsicherheit implementiert wurde, wäre es wünschenswert, wenn zu diesem Thema auch noch mindestens zwei Testcases ergänzen werden würden.
+Das von Team G1T3 zur Verfügung gestellte Testdrehbuch beinhaltet viele der relevanten Fälle. Teilweise sind sie ein wenig schwammig formuliert, oft wäre eine genauere Anleitung durch die Menüs hilfreich. Wenn die Ausfallsicherheit implementiert wurde, wäre es wünschenswert, wenn zu diesem Thema auch noch mindestens zwei Testcases ergänzt werden würden.
 
  [1. Testvorbereitung](#1_test_preperation)
   - [1.1 Testdaten](#1_1_test_data)
@@ -445,7 +445,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Beobachtete Abweichungen:</b></td>
-    <td>Es erscheint in manchen Fällen ein Pop-Up, mit der Überschrift "Select which login to update" und einer Auflistung aller User. Unabhängig von der Auswahl aus diesem Pop-Up kommt es zu keiner ersichtlichen Änderung. Dieses Pop-Up erschien nicht immer und wir konnten keine Methode finden um es verläslich zu reproduzieren.</td>
+    <td>Es erscheint in manchen Fällen ein Pop-Up, mit der Überschrift "Select which login to update" und einer Auflistung aller User. Unabhängig von der Auswahl aus diesem Pop-Up kommt es zu keiner ersichtlichen Änderung. Dieses Pop-Up erschien nicht immer und wir konnten keine Methode finden, um es verlässlich zu reproduzieren.</td>
   </tr>
   <tr><td></td>
     <td>
@@ -694,8 +694,8 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   <tr><td></td>
     <td>
 
- - [ ] OK  
- - [x] kosmetische Abweichungen
+ - [X] OK  
+ - [ ] kosmetische Abweichungen
  - [ ] mittlere Abweichungen
  - [ ] große Abweichungen
  - [ ] System unbenutzbar
@@ -738,7 +738,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Beobachtete Abweichungen:</b></td>
-    <td>admin, user1 & elvis können nicht gelöscht werden. Im CLI wird eine SQLIntegrityConstraintViolationException geworfen wenn verscuht wird, genannte user zu löschen.</td>
+    <td>admin, user1 & elvis können nicht gelöscht werden. Im CLI wird eine SQLIntegrityConstraintViolationException geworfen wenn versucht wird, genannte user zu löschen.</td>
   </tr>
   <tr><td></td>
     <td>
@@ -1030,7 +1030,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Beobachtete Abweichungen:</b></td>
-    <td>Wir schafften es nicht, dass das erstellen des QR-Codes fehlschlägt. Nicht sicher, was "bttonli>" heißen soll. Unter umständen fehlt ein Schritt in den Aktionen?</td>
+    <td>Wir schafften es nicht, dass das Erstellen des QR-Codes fehlschlägt. Nicht sicher, was "bttonli>" heißen soll. Unter umständen fehlt ein Schritt in den Aktionen?</td>
   </tr>
   <tr><td></td>
     <td>
@@ -1389,8 +1389,8 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
  - [ ] OK  
  - [ ] kosmetische Abweichungen
  - [ ] mittlere Abweichungen
- - [ ] große Abweichungen
- - [x] System unbenutzbar
+ - [X] große Abweichungen
+ - [ ] System unbenutzbar
 
 </td>
   </tr>
@@ -1402,10 +1402,10 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
 
 
 # 6. Weitere Auffälligkeiten
- - Wenn sich ein User anmeldet, ergibt sich die Möglichkeit auf Übersicht zu gelangen. Innnerhalb dieser kommt eine "access denied" Nachricht. Dies ist leicht änderbar indem die rendered variable in header.xhtml hinzufügt und auf Role Gärner, Admin überprüft.
+ - Wenn sich ein User anmeldet, ergibt sich die Möglichkeit auf die Übersicht zu gelangen. Innnerhalb dieser kommt eine "access denied" Nachricht. Dies ist leicht änderbar indem die rendered variable in header.xhtml hinzufügt und auf Rolle Gärtner, Admin überprüft.
  - Listen nicht immer filter- und sortierbar
- - Benennung der auf dem ganzen Webserver nicht konsistent (Wechsel zwischen Deutsch und Englisch)
- - Beim Editieren des Dashboards kann eine SensorStation mehrmals auf das Dashboard hinzugefügt werden. 
+ - Benennung auf dem Webserver nicht konsistent (Wechsel zwischen Deutsch und Englisch)
+ - Beim Editieren des Dashboards kann eine SensorStation mehrmals dem Dashboard hinzugefügt werden. 
  - Um eine Verbindung zu einer SensorStation herzustellen muss der Regler Search connection aktiviert werden. Dieser deaktiviert sich automatisch, wenn die Verbindung erfolgreich hergestellt wurde. Jedoch ertönt der Signalton der SensorStation, der eine erfolgreiche Verbindung signalisiert, deutlich früher als dass die Verbindung hergestellt wurde. Das verleitet dazu, das Fenster zu schließen bevor der Search connection Regler sich deaktiviert hat was zu einer nicht erfolgreichen Verbindung führt.
 
 Randfall:
@@ -1433,7 +1433,7 @@ Randfall:
 |Webserver |Sensorstation werden nicht mit UUIDs als ID, wie in der Softwarebeschreibung gefordert |
 |Webserver| Viele Ansichten lassen sich nicht sortieren und filtern (z.B.: "Manage Users"). | 
 |Webserver | Es wird keine neue Sensorstation angelegt, obwohl die DipId verändert wurde. |
-|Webserver/AccessPoint | Intervall, des AccesPoints ist immer 0, auch wenn es in der conf.yaml umgestellt wurde |
+|Webserver/AccessPoint | Intervall, des AccessPoints ist immer 0, auch wenn es in der conf.yaml umgestellt wurde |
 |Pi | Anmeldedaten des Admin stehen in Klartext in der conf.yaml. |
 
 
@@ -1445,12 +1445,12 @@ Randfall:
 |----------------|-----|
 | Webserver |Bessere Benennung der beiden Felder bei der Passwortumbenennung (zweimal das neue Passwort oder einmal zum Bestätigen das alte Password eingeben, nicht sofort ersichtlicht).|
 |Webserver | nicht konsistente Benennung (Wechsel zwischen Deutsch und Englisch). |
-|Webserver | Upperlimit kann geringer sein als lower-limit und umgekehrt. |
-|Webserver | Verbindung mit Ardunio funktionerte nicht, wenn man das Kopplungsfenster verfrüht (nach Erklingen des Tons beendete).|
+|Webserver | Upper-limit kann geringer sein als lower-limit. |
+|Webserver | Verbindung mit Arduino funktionerte nicht, wenn man das Kopplungsfenster zu früh (nach Erklingen des Tons) beendete.|
 |Webserver | Im Tab steht immer noch "skeleton"|
 |Webserver/Pi| Wird unter dem Reiter "Übersicht" immer als offline angezeigt.|
-|Arduino | Ackknowledgement-Button funktionierte nur bei mehrmaligen Drücken oder sehr zeitverzögert. |
-|Arduino| Nach den 120s wird der Kopplungsmodus beendet danach leuchtet die LED nicht mehr, obwohl der Modus aktiv ist|
+|Arduino | Acknowledgement-Button funktionierte nur bei mehrmaligen Drücken oder sehr zeitverzögert. |
+|Arduino| Nach den 120s wird der Kopplungsmodus beendet, danach leuchtet die LED nicht mehr, obwohl der Modus aktiv ist.|
 
 
 
