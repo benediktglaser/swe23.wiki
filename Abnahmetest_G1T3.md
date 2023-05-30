@@ -1458,7 +1458,7 @@ Randfall:
 
 
 
-## 7.3 Geringfügige Mangel
+## 7.3 Geringfügiger Mangel
 
 | Komponente | Mangel   |
 |----------------|-----|
