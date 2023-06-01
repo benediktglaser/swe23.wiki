@@ -254,7 +254,7 @@ Testumgebung:
 |  **neuen AccessPoint registrieren**  ||
 |--|--|
 | **Ausgangszustand** | Der Webserver ist gestartet. Der AccessPoint ist nicht verbunden. Die Datei `identification.yaml` existiert, ist aber leer. |
-| **Aktion:** | 1. "./configure" wird im CLI eingegeben. <br> 2. Der Raspberry Pi gibt auf dem CLI `Register as new accesspoint` zusammen mit dem generierten Username und Passwort aus. <br> 3. Der Nutzer meldet sich mit `admin` im Webinterface an. <br> 4. Im Dashboard erscheint der neue AccessPoint. Der Enabled-Haken ist nicht gesetzt. <br> 5. Der Nutzer klickt den Enabled-Haken an. <br> 6. Am CLI des Raspberry Pi wird `successfully authenticated` ausgegeben. |
+| **Aktion:** | 1. "./configure" wird im CLI eingegeben (In der Production Version ist dieser Shritt obsolet da das Script automatisch gestartet wird). <br> 2. Der Raspberry Pi gibt auf dem CLI `Register as new accesspoint` zusammen mit dem generierten Username und Passwort aus. <br> 3. Der Nutzer meldet sich mit `admin` im Webinterface an. <br> 4. Im Raster AccessPoints erscheint der neue AccessPoint. Der Enabled-Haken ist nicht gesetzt. <br> 5. Der Nutzer klickt den Enabled-Haken an. <br> 6. Am CLI des Raspberry Pi wird `successfully authenticated` ausgegeben. |
 | **Erwarteter Ergebniszustand:** | Der AccessPoint ist registriert. |
 |**Beobachtete Abweichungen:**||
 || <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
