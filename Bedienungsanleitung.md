@@ -81,7 +81,7 @@ Wird das Limit eines Sensors geändert, tritt diese Änderung Rückwirkend in Kr
 Wichtig: Sollten Sie das gesamte System resetten (Webserver), löschen Sie die database.db am AccessPoint! Ansonsten versucht er sich mit jedem bereits bekannten Gerät wieder zu verbinden, was durch das Neustarten des Webservers Komplikationen verursacht.
 
 ## 2.1 AccessPoint Konfigurieren
-Um die verschiedene Parameter des AccessPoints zu ändern öffnen Sie das `conf.yaml`-file im python-Ordner des Pi's. Hier finden Sie die Parameter `address`, `interval` und `name`. `address` ist die Adresse des Webserver, `interval` das initiale Übertragungsintervall und `name` der Name des AccessPoint. Diese Werte werden bei der Ausführung von `./configure` verwendet.
+Um die verschiedene Parameter des AccessPoints zu ändern öffnen Sie das `conf.yaml`-file im python-Ordner des Pi's. Hier finden Sie die Parameter `address`, `interval` und `name`. `address` ist die Adresse des Webserver, `interval` das initiale Übertragungsintervall und gleichzeitig auch der initiale `threshold` und `name` der Name des AccessPoint. Diese Werte werden bei der Ausführung von `./configure` verwendet.
 
 ## 2.2 Funktionsweise des Pi
 Bei jedem Start des Programms `configure` wird überpüft:
@@ -110,8 +110,9 @@ Mit dem Bearbeiten-Icon kann ein Admin den Namen und das Intervall des AccessPoi
 
 ## 2.4 Intervall
 Für jeden AccessPoint kann konfiguriert werden, in welchem Zeitabstand er Daten an den Webserver schicken soll. Die Daten aller Pflanzen eines AccessPoints werden gleichzeitig übertragen.
-Um eine Überlastung des Systems zu verhindern kann ein Admin einen Threshold einstellen. Dieser Wert ist die minimale Zeit die zwischen Datenübertragungen verstreichen muss. Er kann bei der entsprechenden SensorStation im Bearbeiten-Menü eingestellt werden.
-Der Gärtner kann das Intervall für die Datenübertragung frei wählen. Wird ein Wert gewählt der kleiner als der Threshold ist, bleibt der Threshold das Interval, andernfalls wird das Intervall gesetzt. Diese Änderung gilt für alle Pflanzen, die mit dem AccessPoint verbunden sind. Um das Intervall zu ändern melden Sie sich als Gardener an und klicken Sie bei einer Pflanze auf das Bearbeiten-Icon.
+Um eine Überlastung des Systems zu verhindern hat jeder AccessPoint einen Threshold, dieser kann von einem Admin im AccessPoint-Menü verändert werden. Der Threshold bestimmt die minimale Zeit die zwischen Datenübertragungen verstreichen muss.
+
+Der Gärtner kann das Intervall für die Datenübertragung einstellen. Wird ein Wert gewählt der kleiner als der Threshold ist, bleibt der Threshold das Intervall, andernfalls wird der eingegebene Intervall gesetzt. Diese Änderung gilt für alle Pflanzen, die mit dem AccessPoint verbunden sind. Um das Intervall zu ändern melden Sie sich als Gardener an und klicken Sie bei einer Pflanze auf das Bearbeiten-Icon.
 
 # 3 SensorStation
 ## 3.1 Overview
