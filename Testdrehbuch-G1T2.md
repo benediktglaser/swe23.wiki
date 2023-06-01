@@ -182,7 +182,7 @@ Testumgebung:
 |  **Unerwarteter Neustart AccessPoint**  ||
 |--|--|
 | **Ausgangszustand** | AccessPoint und SensorStation sind miteinander verbunden. |
-| **Aktion:** | 1. Der Nutzer führt den Befehl `sudo reboot` am AccessPoint aus. <br> 2. Die SensorStation spielt eine Tonfolge und fängt an, rot zu blinken. <br> 3. Sobald der Raspberry Pi wieder läuft, führt der Nutzer `./configure` aus (weil Autostart derzeit deaktiviert ist). <br> 4. Die SensorStation verbindet sich von selbst. Eine Tonfolge erklingt und die LED hört auf zu blinken. |  
+| **Aktion:** | 1. Der Nutzer führt den Befehl `sudo reboot` am AccessPoint aus. <br> 2. Die SensorStation spielt eine Tonfolge und fängt an, rot zu blinken. <br> 3. Sobald der Raspberry Pi wieder läuft, führt der Nutzer `./configure` aus (weil das automatische starten dieses Scripts aus Debugginggründen ist). <br> 4. Die SensorStation verbindet sich von selbst. Eine Tonfolge erklingt und die LED hört auf zu blinken. |  
 | **Erwarteter Ergebniszustand:** | Die SensorStation ist verbunden. |
 |**Beobachtete Abweichungen:**||
 || <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
