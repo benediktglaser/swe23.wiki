@@ -105,7 +105,7 @@ Testumgebung:
 |  **Hochladen Bild**  ||
 |--|--|
 | **Ausgangszustand** | Der Gärtner user1 ist angemeldet und befindet sich auf der SensorStation-Ansicht. |
-| **Aktion:** | 1. Der Nutzer wählt bei radish das Gallery-Icon. <br> 2. Der Nutzer wählt den Browse-Button. <br> 3. Der Nutzer wählt eine .png oder .jpg Datei von seinem System. <br> 4. Der Nutzer klickt den Button Upload. |
+| **Aktion:** | 1. Der Nutzer wählt bei radish das Gallery-Icon. <br> 2. Der Nutzer wählt `Datei hochladen`-Button. <br> 3. Der Nutzer wählt eine .png oder .jpg Datei von seinem System. <br> 4. Der Nutzer klickt den Button Upload. |
 | **Erwarteter Ergebniszustand:** | Das Bild erscheint in der Galerie |
 |**Beobachtete Abweichungen:**||
 || <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
@@ -219,7 +219,7 @@ Testumgebung:
 |  **Zuweisung SensorStations**  ||
 |--|--|
 | **Ausgangszustand** | Der Nutzer admin ist angemeldet und befindet sich auf der AccessPoint-Ansicht. |
-| **Aktion:** | 1. Der Nutzer klickt bei einem beliebigen AccessPoint auf den Button SensorStations. <br> 2. Anschließende klickt er bei einer beliebigen SensorStation auf den Button Assign. <br> 3. Der Nutzer beginnt user1 in das Textfeld einzutippen. <br> 4. user1 wird unter dem Textfeld vorgeschlagen. <br> 5a. Der Nutzer gibt den Namen fertig ein. <br> 5b. Der Nutzer klickt den vorgeschlagenen Namen an <br> 6. Der Nutzer klickt den Button Submit <br> 8. Das Dialogfenster schließt sich automatisch. <br> 9. Die gewählte Sensorstation ist jetzt user1 zugewiesen.|
+| **Aktion:** | 1. Der Nutzer klickt bei einem beliebigen AccessPoint(enabled=true) auf den Button SensorStations. <br> 2. Anschließend klickt er bei einer beliebigen SensorStation(enabled=true) auf den Button Assign. <br> 3. Der Nutzer beginnt user1 in das Textfeld einzutippen. <br> 4. user1 wird unter dem Textfeld vorgeschlagen. <br> 5a. Der Nutzer gibt den Namen fertig ein. <br> 5b. Der Nutzer klickt den vorgeschlagenen Namen an <br> 6. Der Nutzer klickt den Button Submit <br> 8. Das Dialogfenster schließt sich automatisch. <br> 9. Die gewählte Sensorstation ist jetzt user1 zugewiesen.|
 | **Erwarteter Ergebniszustand:** | Die gewählte SensorStation ist user1 zugewiesen und scheint auch auf dem Dashboard von user1 auf. |
 |**Beobachtete Abweichungen:**||
 || <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
@@ -262,7 +262,7 @@ Testumgebung:
 |  **AccessPoint editieren**  ||
 |--|--|
 | **Ausgangszustand** | Der Webserver ist gestartet und der AccessPoint ist verbunden. |
-| **Aktion:** | 1. Der Nutzer meldet sich mit `admin` an. <br> 2. Der Nutzer wählt den Raster AccessPoints. <br> 3. Der Nutzer klickt beim entsprechenden (verbundenen) AccessPoint das Bearbeiten-Icon. <br> 4. Der Nutzer wählt einen anderen Wert für das Intervall / den Namen. <br> 5. Der Nutzer klickt den Button Save. <br> 6. Am CLI des Raspberry Pi wird ein neues Intervall, welches durch einen Overhead 20s größer ist, als der eingegebene Wert, ausgegeben. Das kann aber durch sleeps zwischen den Polling-Anfragen etwas dauern.|
+| **Aktion:** | 1. Der Nutzer meldet sich mit `admin` an. <br> 2. Der Nutzer wählt den Raster AccessPoints. <br> 3. Der Nutzer klickt beim entsprechenden (verbundenen) AccessPoint das Bearbeiten-Icon. <br> 4. Der Nutzer wählt einen anderen Wert für das Threshold/ den Namen. <br> 5. Der Nutzer klickt den Button Save. <br> 6. Am CLI des Raspberry Pi wird ein neues Intervall angegeben. Der Threshold-Wert gibt den den Mindestwert des Intervalls an (interval >=threshold).<br> 7. Das kann aber durch sleeps zwischen den Polling-Anfragen etwas dauern.|
 | **Erwarteter Ergebniszustand:** | Der Name / das Intervall des AccessPoint wurde geändert. |
 |**Beobachtete Abweichungen:**||
 || <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
@@ -303,13 +303,6 @@ Testumgebung:
 |**Beobachtete Abweichungen:**||
 || <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
 
-|  **Einsehen Logs via Dateien**  ||
-|--|--|
-| **Ausgangszustand** | Der Webserver ist gestartet. |
-| **Aktion:** | 1. Der Nutzer führt beliebige Änderungen am System durch <br> 2. Der navigiert im File-System in den Ordner `/src/main/resources`. <br> 3. Der Nutzer begutachtet die Dateien `info.log` und `warn_error.log`. |
-| **Erwarteter Ergebniszustand:** | Die Ereignisse sind in den Dateien gelistet. |
-|**Beobachtete Abweichungen:**||
-|| <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
 
 # User-Funktionen
 
@@ -334,8 +327,8 @@ Testumgebung:
 |  **User-Favourite hinzufügen**  ||
 |--|--|
 | **Ausgangszustand** | Der Webserver ist gestartet. |
-| **Aktion:** | 1. Der Nutzer meldet sich mit `user2` an. <br> 2. Der Nutzer wählt den Raster All Plants. <br> 3. Der Nutzer klickt bei einer Pflanze, die sich noch nicht unter den Favoriten des Nutzers befindet, den Favoriten-Button. <br> 4. Der Nutzer wählt den Raster Dahboard. |
-| **Erwarteter Ergebniszustand:** | Die gewählt Pflanze ist gelistet. |
+| **Aktion:** | 1. Der Nutzer meldet sich mit `user2` an. <br> 2. Der Nutzer wählt den Raster All Plants aus. <br> 3. Der Nutzer klickt bei einer Pflanze, die sich noch nicht unter den Favoriten des Nutzers befindet, den Favoriten-Button. <br> 4. Der Nutzer wählt den Raster Dahboard. |
+| **Erwarteter Ergebniszustand:** | Die gewählte Pflanze ist gelistet. |
 |**Beobachtete Abweichungen:**||
 || <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
 
@@ -343,14 +336,14 @@ Testumgebung:
 |--|--|
 | **Ausgangszustand** | Der Webserver ist gestartet. |
 | **Aktion:** | 1. Der Nutzer meldet sich mit `user2` an. <br> 2. Der Nutzer wählt den Raster Dashboard. <br> 3. Der Nutzer klickt bei einer beliebigen Pflanze auf das Löschen-Icon. |
-| **Erwarteter Ergebniszustand:** | Die gewählt Pflanze ist nicht mehr gelistet. |
+| **Erwarteter Ergebniszustand:** | Die gewählte Pflanze ist nicht mehr gelistet. |
 |**Beobachtete Abweichungen:**||
 || <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
 
 |  **Plant-Data ansehen**  ||
 |--|--|
 | **Ausgangszustand** | Der Webserver ist gestartet. |
-| **Aktion:** | 1. Der Nutzer meldet sich mit `user1` an. <br> 2. Der Nutzer wählt bei der Pflanze rose den Button Sensordata. <br> 3. Der Nutzer wählt links oben das Menü Select a dataType for chart. <br> 4. Der Nutzer wählt die Option Temperature und anschließend das sich ausklappende Menü |
+| **Aktion:** | 1. Der Nutzer meldet sich mit `user1` an. <br> 2. Der Nutzer wählt bei der Pflanze rose den Button mit dem Graph-Icon. <br> 3. Der Nutzer wählt links oben das Menü Select a dataType for chart. <br> 4. Der Nutzer wählt die Option Temperature und anschließend, schließt sich das ausklappende Menü. |
 | **Erwarteter Ergebniszustand:** | Die Beispieldaten werden grafisch angezeigt. |
 |**Beobachtete Abweichungen:**||
 || <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
@@ -378,7 +371,7 @@ Testumgebung:
 |  **Min/Max-Werte editieren**  ||
 |--|--|
 | **Ausgangszustand** | Der Webserver ist gestartet. |
-| **Aktion:** | 1. Der Nutzer meldet sich mit `user1` an. <br> 2. Der Nutzer wählt bei einer beliebigen Pflanze den Button Min/Max edit. <br> 3. Der Nutzer wählt einen beliebigen Datentyp im Feld links oben. <br> 4a. Der Nutzer gibt für den ausgewählten Typ neue, numerische Min- und Max-Werte ein. <br> 4b. Die Min- und Max-Werte machen keinen Sinn. (Max <= Min oder nicht numerisch). <br> 5. Der Nutzer klickt den Button Save. <br> 6a. Folge von 4a: Die Änderung wird per Nachricht bestätigt. <br> 6b. Folge von 4b: Eine Error-Nachricht wird angezeigt. Die Werte wurden nicht gespeichert. |
+| **Aktion:** | 1. Der Nutzer meldet sich mit `user1` an. <br> 2. Der Nutzer wählt bei einer beliebigen Pflanze den Button Min/Max edit. <br> 3. Der Nutzer wählt einen beliebigen Sensortyp im Feld links oben. <br> 4a. Der Nutzer gibt für den ausgewählten Typ neue, numerische Min- und Max-Werte ein. <br> 4b. Die Min- und Max-Werte machen keinen Sinn. (Max <= Min oder nicht numerisch). <br> 5. Der Nutzer klickt den Button Save. <br> 6a. Folge von 4a: Die Änderung wird per Nachricht bestätigt. <br> 6b. Folge von 4b: Eine Error-Nachricht wird angezeigt. Die Werte wurden nicht gespeichert. |
 | **Erwarteter Ergebniszustand:** | Die Limits wurden gespeichert. |
 |**Beobachtete Abweichungen:**||
 || <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
@@ -387,14 +380,14 @@ Testumgebung:
 |--|--|
 | **Ausgangszustand** | Der Webserver ist gestartet. |
 | **Aktion:** | 1. Der Nutzer meldet sich mit `user1` an. <br> 2. Der Nutzer wählt bei einer beliebigen Pflanze das Bearbeiten-Icon. <br> 3. Der Nutzer gibt für das Interval einen neuen Wert ein. <br> 4. Der Nutzer klickt den Button Save. |
-| **Erwarteter Ergebniszustand:** | Ein erneutes klicken des Bearbeiten-Buttons zeigt den neuen Intervall-Wert. Alle Pflanzen, die mit demselben AccessPoint verbunden sind, haben das selbe Intervall. |
+| **Erwarteter Ergebniszustand:** | Beim erneuten Klicken des Bearbeiten-Buttons wird das neue Intervall angezeigt, sofern es größer gleich dem Threshold des verbundenen AccessPoints ist. Alle Pflanzen, die mit demselben AccessPoint verbunden sind, haben das selbe Intervall. |
 |**Beobachtete Abweichungen:**||
 || <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
 
-|  **SensorStation editieren**  ||
+|  **Name/Category der SensorStation editieren**  ||
 |--|--|
 | **Ausgangszustand** | Der Webserver ist gestartet. |
-| **Aktion:** | 1. Der Nutzer meldet sich mit `user1` an. <br> 2. Der Nutzer wählt bei einer beliebigen Pflanze das Bearbeiten-Icon. <br> 3. Der Nutzer gibt für das Intervall und den Namen neue Werte ein. <br> 4. Der Nutzer klickt den Button Save. |
+| **Aktion:** | 1. Der Nutzer meldet sich mit `user1` an. <br> 2. Der Nutzer wählt bei einer beliebigen Pflanze das Bearbeiten-Icon. <br> 3. Der Nutzer gibt für die Kategorie und den Namen neue Werte ein. <br> 4. Der Nutzer klickt den Button Save. |
 | **Erwarteter Ergebniszustand:** | Die Pflanze trägt im Dashboard den neuen Namen. |
 |**Beobachtete Abweichungen:**||
 || <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
