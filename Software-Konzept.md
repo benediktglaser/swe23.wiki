@@ -7,7 +7,7 @@
 4. SW-Architektur
 5. Ausfallssicherheit
 6. Ausgewählte Technologien
-7. GUI Prototyp
+7. GUI
 8. Projektplan
 
 ## 1. Systemüberblick
@@ -359,7 +359,7 @@ Primefaces ist ein Framework und erweitert eine JSF-Implementierung.
 **Apache Maven:**
 Apache Maven ist für das Build-Management zuständig. Mit dieser Technologie werden Java-Programme verwaltet. 
 
-## 7. GUI Prototyp
+## 7. GUI
 
 **Login-Page für alle Rollen:**
 
