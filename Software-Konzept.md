@@ -398,30 +398,15 @@ Apache Maven ist für das Build-Management zuständig. Mit dieser Technologie we
 
 ### 8.1	Verantwortlichkeiten
 
-**Marco Cotrotzo:**
-- REST API mit Spring Framework, 
-- Testdrehbücher und Abnahmetests, 
-- Java Webapp
+Das Projekt wurde von Harald Schweiger beaufsichtigt.
 
-**Benedikt Glaser:**
-- Arduino
-- Python, REST und Co @ Raspberry Pi
-- Kontaktperson
-
-**Medin Jasharoski:**
-- REST API mit Spring Framework, 
-- Testdrehbücher und Abnahmetests, 
-- Java Webapp
-
-**Andreas Kirchmair:**
-- GitLab
-- Arduino
-- Bluetooth
-
-**Jona Müller:**
-- Python, REST und Co @ Raspberry Pi
-- Testdrehbücher und Abnahmetests
-- Java Webapp
+| Kontakt         | Rolle         |
+|-----------------|---------------|
+| Benedikt Glaser | **Kontaktperson**, SensorStation, AccessPoint, Dokumentation |
+| Andreas Kirchmair | SensorStation, Bluetooth |
+| Jona Müller | AccessPoint, Rest, Bluetooth, Webserver Backend |
+| Medin Jasharoski: | Webserver Backend & Frontend |
+| Marco Cotrotzo: | Webserver Backend & Frontend |
 
 ### 8.2	Milestones
 
