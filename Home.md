@@ -1,11 +1,7 @@
 # Projektwiki des Teams G1T2
 
 Willkommen im Projektwiki des Teams G1T2! Für den Setup-Guide besuchen Sie in der [Bedienungsanleitung](Bedienungsanleitung) den Abschnitt `0 Quick Start Guide`.
-Für Testzweck wurde das automatische Starten des Programms auf dem Raspberry Pi deaktiviert. Um es zu starten muss das Skript `configure` im Ordner `/src/main/python` ausgeführt werden.
-
-## Plant Care
-
-Projekt für das PS Software-Engineering im Sommersemester 2023. Grundsätzlich geht es in dem Projekt um ein Gewächshaus, welches mit Hilfe von Sensoren überwacht wird, dieses Daten werden an einen AccessPoint weitergeleitet. Die Daten werden auch an einen Webserver übermittelt, dieser Server stellt die Daten dann den verschiedenen Nutzern des Websystem da.
+Nähere Informationen finden Sie im [Software Konzept](Software%20Konzept).
 
 ## Teammitglieder und Verantwortlichkeiten
 
@@ -53,3 +49,5 @@ Jona Müller:
 [Feedback Abnahmetest](Feedback-Abnahmetest)
 
 [Feedback Testdrehbuch](Feedback-Testdrehbuch)
+
+[Abschlussbericht](Abschlussbericht)
