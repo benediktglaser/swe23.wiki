@@ -363,36 +363,35 @@ Apache Maven ist für das Build-Management zuständig. Mit dieser Technologie we
 
 **Login-Page für alle Rollen:**
 
-![Screenshot_2023-03-13_120830](uploads/d1ca494a2010823f6489596b7ac8436f/Screenshot_2023-03-13_120830.png)
+![01](uploads/042daa37c20eae6044278b892f6ccf49/01.png)
 
-**Sicht des Admins auf die Sensorstationen bzw. Sicht des Gärtners auf die ihm zugeteilten Stationen:**
+**Sicht des Gärtners auf die ihm zugeteilten Stationen:**
 
-![Screenshot_2023-03-10_113035](uploads/93a250b16462494f760f0541267e22a5/Screenshot_2023-03-10_113035.png)
+![2](uploads/b912d13a095c43fd609b3e12fdd054e1/2.png)
 
 **Sicht des Admins auf die User-Daten und mögliche Verwaltung:**
 
-![Screenshot_2023-03-10_113103](uploads/3a8a3bea547e6cd6a152fc842842efa1/Screenshot_2023-03-10_113103.png)
+![3](uploads/5920963c2ca202d729bdb78884166879/3.png)
 
 **Sicht des  Admins auf die Access Points und deren Verwaltung:**
 
-![Screenshot_2023-03-10_113250](uploads/c63a79a54f6aae3defe66ffa0fcf1b97/Screenshot_2023-03-10_113250.png)
+![4](uploads/474bfb9f1c85d72c81905c7f227af5a2/4.png)
 
 **Sicht des Gärtners auf die Messwerte und der Daten der Pflanzen:**
 
-![Screenshot_2023-03-10_114445](uploads/6655a326ff337aa3e2dbe127fb21d34d/Screenshot_2023-03-10_114445.png)
+![5](uploads/82f4cb640936c3ad1c3028322772d4ef/5.png)
 
 **Sicht des Gärtners auf die Bildergalerien seiner Pflanzen:**
 
-![dashboard](uploads/f6882acb8ac0610f3b929d183095d70f/dashboard.png)
+![6](uploads/7161bc48081c168ef0da703db10f30bf/6.png)
 
 **Sicht des Nutzers auf sein Dashboard:**
 
-![dashboard_user](uploads/792bcc2c4b9a686e3bf5b472a84829fc/dashboard_user.png)
+![7](uploads/96769fef65ba8117d928b95b9d4cff89/7.png)
 
 **Sicht des Besuchers (über den QR-Code):**
 
-![galerie_for_visitors](uploads/953610f975ae4f3791b1c777f8bc00dc/galerie_for_visitors.png)
-
+![8](uploads/eaf4553bb6db20579a50b536106bc101/8.png)
 
 ## 8. Projektplan
 
@@ -412,7 +411,7 @@ Das Projekt wurde von Harald Schweiger beaufsichtigt.
 
 - 16.3. Einrichtung Git-Repository
 - 16.3. Konzept fertig
-- 23.3. Implementierung fachliche Komponenten (Models) zwischen Raspberry & Webserver
+- 23.3. Implementierung fachliche Komponenten zwischen Raspberry & Webserver
 - 23.3. Steckplan fertig
 - 30.3. REST-Schnittstellen
 - 06.4. Bluetooth Verbindung zw. Arduino & Raspberry
@@ -422,5 +421,5 @@ Das Projekt wurde von Harald Schweiger beaufsichtigt.
 - 19.5. Lauffähiges Projekt + Präsentation
 - 24.5. Bugfixes & Implementation
 - 25.5. Abnahmetests
-- 20.6. Bugfixes & Dokumentierung (ARC 42)
+- 20.6. Bugfixes & Dokumentierung
 - 22.6. finale Abgabe + Präsentation
