@@ -20,7 +20,7 @@ Wir konnten keine fehlerhaften Eingaben finden die das System beschädigen. Auch
 
 # 4. Usability
 
-Auf die Usability des Systems wurde während des gesamten Entwicklungsprozesses geachtet. Dementsprechend sollten alle Zielgruppen keine Probleme bei der Benutzung des Systems haben.
+Auf die Usability des Systems wurde während des gesamten Entwicklungsprozesses geachtet. Dementsprechend sollten alle Zielgruppen keine Probleme bei der Benutzung des Systems haben. Die Usability auf mobilen Geräten war nicht der Hauptfokus unserer Plannung. Alle Funktionalitäten können auch über mobile Geräte in Anspruch genommen werden, manche Ansichten sind aber unübersichtlicher als die Desktop-Ansicht.
 
 
 # 5. Weiter Auffälligkeiten
