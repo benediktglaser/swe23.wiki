@@ -36,18 +36,27 @@ Jona Müller:
 
 ## Inhalt
 
+### G1T2
+
+[Bedienungsanleitung (inkl. Quick-Start-Guide)](Bedienungsanleitung)
+
 [Software Konzept](Software%20Konzept)
 
 [Testdrehbuch G1T2](Testdrehbuch G1T2)
 
-[Bedienungsanleitung](Bedienungsanleitung)
+[Systemtest](Systemtest)
 
 [Zeitaufzeichnung](Zeitaufzeichnung)
 
+[Abschlussbericht](Abschlussbericht)
+
+### Feedback an G1T3
+
 [Abnahmetest G1T3](Abnahmetest_G1T3)
+
+### Feedback von G1T1
 
 [Feedback Abnahmetest](Feedback-Abnahmetest)
 
 [Feedback Testdrehbuch](Feedback-Testdrehbuch)
 
-[Abschlussbericht](Abschlussbericht)
