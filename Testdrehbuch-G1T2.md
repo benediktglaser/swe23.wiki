@@ -28,8 +28,8 @@ Testumgebung:
 | **Ausgangszustand** | Der Nutzer user1 ist ausgeloggt |
 | **Aktion:** | 1. Der Nutzer gibt die URL localhost:8080 ein. <br> 2. Die Login-Maske erscheint. <br> 3. Der Nutzer gibt die Anmeldedaten von user1 ein und klickt den Login-Button. |
 | **Erwarteter Ergebniszustand:** | Der Nutzer ist angemeldet. |
-|**Beobachtete Abweichungen:**| - |
-|| <ul><li>- [X] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
+|**Beobachtete Abweichungen:**| |
+|| <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
 
 |  **Login Nutzer falsches Passwort**  ||
 |--|--|
