@@ -106,7 +106,7 @@ Testumgebung:
 |  **Hochladen Bild**  ||
 |--|--|
 | **Ausgangszustand** | Der Gärtner user1 ist angemeldet und befindet sich auf der SensorStation-Ansicht. |
-| **Aktion:** | 1. Der Nutzer wählt bei radish das Gallery-Icon. <br> 2. Der Nutzer wählt `Datei hochladen`-Button. <br> 3. Der Nutzer wählt eine .png oder .jpg Datei von seinem System. <br> 4. Der Nutzer klickt den Button Upload. |
+| **Aktion:** | 1. Der Nutzer wählt bei radish das Gallery-Icon. <br> 2. Der Nutzer wählt den Datei hochladen Button. <br> 3. Der Nutzer wählt eine .png oder .jpg Datei von seinem System. <br> 4. Der Nutzer klickt den Button Upload. |
 | **Erwarteter Ergebniszustand:** | Das Bild erscheint in der Galerie |
 |**Beobachtete Abweichungen:**||
 || <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
