@@ -245,7 +245,7 @@ Die Entität LogInfo stellt den AuditLogger dar. In dieser werden Auslöser, der
 
 **Datenübertragung zwischen Webserver, AccessPoint und SensorStation:**
 
-![Laufzeitdiagramm_Ablauf_Einrichtung_der_Systeme](uploads/1e328f773e8daccf633363217f60080f/Laufzeitdiagramm_Ablauf_Einrichtung_der_Systeme.png)
+![Laufzeitdiagramm_Ablauf_Datenübertragung_zwischen_den_Systemen_](uploads/466d0cd352ecebe978f6c25c5b5a8860/Laufzeitdiagramm_Ablauf_Datenübertragung_zwischen_den_Systemen_.png)
 
 **Einrichtung der Systeme:**
 
