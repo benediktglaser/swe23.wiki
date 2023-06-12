@@ -1,6 +1,7 @@
 
 
 
+
 # Login User
 
 ## 1 Testvorbereitung
@@ -82,7 +83,7 @@ Testumgebung:
 |**Beobachtete Abweichungen:**||
 || <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
 
-# Hochladen Bild
+# Bildgalerie
 
 ## 1 Testvorbereitung
 Der Webserver wurde gestartet.
@@ -123,6 +124,14 @@ Testumgebung:
 | **Ausgangszustand** | Der Gärtner user1 ist angemeldet und befindet sich auf der SensorStation-Ansicht. |
 | **Aktion:** | 1. Der Nutzer klickt bei einer beliebigen Pflanze den DownloadQRCode-Button. <br> 2. Die Datei wird heruntergeladen. <br> 3. Der Nutzer scannt mit einem anderen Gerät, das sich im selben Netzwerk befindet, den QR-Code. <br> 4. Der QR-Code führt auf eine Website, auf der Bilder für diese Sensorstation hochgeladen werden können. <br> 5. Der Nutzer lädt ein Bild hoch. |
 | **Erwarteter Ergebniszustand:** | Das Bild erscheint in der Galerie. |
+|**Beobachtete Abweichungen:**||
+|| <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
+
+|  **Löschen Bild**  ||
+|--|--|
+| **Ausgangszustand** | Bei min. einer der Pflanzen wurde min. ein Bild hochgeladen. Der dieser Pflanze zugewiesene Gärtner ist angemeldet und befindet sich in der entsprechenden Galerie. |
+| **Aktion:** | 1. Der Nutzer richtet den Curser auf das Bild. <br> 2. Ein Löschen-Icon erscheint. <br> 3. Der Nutzer klickt das Löschen-Icon. |
+| **Erwarteter Ergebniszustand:** | Das Bild verschwindet aus der Galerie. |
 |**Beobachtete Abweichungen:**||
 || <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
 
@@ -271,7 +280,7 @@ Testumgebung:
 |  **AccessPoint löschen**  ||
 |--|--|
 | **Ausgangszustand** | Der Nutzer `admin` ist angemeldet und befindet sich im Reiter AccessPoints. |
-| **Aktion:** | 1. Der Nutzer klickt bei einem beliebigen AccessPoint das Löschen-Icon <br> 2. Der Nutzer bestätigt das PopUp mit Yes. <br> 3. Der AccessPoint befindet isch nicht mehr in der Liste. <br> 4. Im Falle, dass der AccessPoint zuvor verbunden war wird auf dessen CLI nun `<Response [401]>` ausgegeben. |
+| **Aktion:** | 1. Der Nutzer klickt bei einem beliebigen AccessPoint das Löschen-Icon <br> 2. Der Nutzer bestätigt das PopUp mit Yes. <br> 3. Der AccessPoint befindet isch nicht mehr in der Liste. <br> 4. Im Falle, dass der AccessPoint zuvor verbunden war wird das Programm nach max. 1min von selbst beendet und die Datenbank gelöscht. |
 | **Erwarteter Ergebniszustand:** | Der AccessPoint ist gelöscht. |
 |**Beobachtete Abweichungen:**||
 || <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
