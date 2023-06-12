@@ -352,7 +352,7 @@ Testumgebung:
 |  **Plant-Data ansehen**  ||
 |--|--|
 | **Ausgangszustand** | Der Webserver ist gestartet. |
-| **Aktion:** | 1. Der Nutzer meldet sich mit `user1` an. <br> 2. Der Nutzer wählt bei der Pflanze rose den Button mit dem Graph-Icon. <br> 3. Der Nutzer wählt links oben das Menü Select a dataType for chart. <br> 4. Der Nutzer wählt die Option Temperature und anschließend, schließt sich das ausklappende Menü. |
+| **Aktion:** | 1. Der Nutzer meldet sich mit `user1` an. <br> 2. Der Nutzer wählt bei der Pflanze rose den Button mit dem Graph-Icon. <br> 3. Der Nutzer wählt links oben das Menü Select a dataType for chart. <br> 4. Der Nutzer wählt die Option Temperature und anschließend das sich sich das ausklappende Menü. |
 | **Erwarteter Ergebniszustand:** | Die Beispieldaten werden grafisch angezeigt. |
 |**Beobachtete Abweichungen:**||
 || <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
