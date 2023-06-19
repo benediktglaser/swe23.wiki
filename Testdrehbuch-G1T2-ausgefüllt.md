@@ -406,7 +406,7 @@ Testumgebung: AccessPoint - Raspberry Pi, Webserver - Desktop-PC
 | **Aktion:** | 1. Der Nutzer meldet sich mit `user1` an. <br> 2. Der Nutzer wählt bei der SensorStation den Button Min/Max edit. <br> 3. Der Nutzer gibt für einen beliebigen Parameter die Werte so ein, dass der aktuelle Wert über- oder unterschritten wird. Alle anderen Limits sollten passend eingestellt werden. <br> 4. Der Nutzer klickt den Button Save. |
 | **Erwarteter Ergebniszustand:** | Die LED am Steckbrett beginnt nach einiger Zeit in der entsprechenden Farbe (siehe Bedienungsanleitung) zu blinken. |
 |**Beobachtete Abweichungen:**||
-|| <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
+|| <ul><li>- [X] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
 
 |  **Alarm stornieren**  ||
 |--|--|
