@@ -159,14 +159,14 @@ Testumgebung:
 |--|--|
 | **Ausgangszustand** | Der Nutzer admin ist angemeldet und befindet sich auf der AccessPoint-Ansicht. |
 | **Aktion:** | 1. Der Nutzer wählt beim entsprechenden Access-Point den Button Sensorstations. <br> 2. Der Nutzer klickt den Button Activate Couplemode.
-| **Erwarteter Ergebniszustand:** | Der AccessPoint befindet sich im Couplingmode. Nach fünf Minuten erfolgt ein automatischer Timeout. |
+| **Erwarteter Ergebniszustand:** | Der AccessPoint befindet sich im Couplingmode (Das kann bis zu ca. 30 Sekunden dauern). Nach fünf Minuten erfolgt ein automatischer Timeout. |
 |**Beobachtete Abweichungen:**||
 || <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
 
 
 |  **Coupling-Modus Access-Point beenden**  ||
 |--|--|
-| **Ausgangszustand** | Der Nutzer admin ist angemeldet und befindet sich in der Couple-Ansicht. Der Couplemode ist aktiv. |
+| **Ausgangszustand** | Der Nutzer admin ist angemeldet und befindet sich in der Couple-Ansicht. Der Couplemode ist aktiv (AccessPoint hat den Status bereits abgefragt). |
 | **Aktion:** | 1. Der Nutzer klickt den Button deactivate Couplingmode.|
 | **Erwarteter Ergebniszustand:** | Der AccessPoint befindet sich nicht mehr im Couplingmode. |
 |**Beobachtete Abweichungen:**||
@@ -191,7 +191,7 @@ Testumgebung:
 |  **Unerwarteter Neustart AccessPoint**  ||
 |--|--|
 | **Ausgangszustand** | AccessPoint und SensorStation sind miteinander verbunden. |
-| **Aktion:** | 1. Der Nutzer führt den Befehl `sudo reboot` am AccessPoint aus. <br> 2. Die SensorStation spielt eine Tonfolge und fängt an, rot zu blinken. <br> 3. Sobald der Raspberry Pi wieder läuft, führt der Nutzer `./configure` aus (weil das automatische starten dieses Scripts aus Debugginggründen ist). <br> 4. Die SensorStation verbindet sich von selbst. Eine Tonfolge erklingt und die LED hört auf zu blinken. |  
+| **Aktion:** | 1. Der Nutzer führt den Befehl `sudo reboot` am AccessPoint aus, um einen unerwarteten Neustart zu simulieren. <br> 2. Die SensorStation spielt eine Tonfolge und fängt an, rot zu blinken. <br> 3. Die SensorStation verbindet sich nach einer Zeit von selbst. Eine Tonfolge erklingt und die LED hört auf zu blinken. |  
 | **Erwarteter Ergebniszustand:** | Die SensorStation ist verbunden. |
 |**Beobachtete Abweichungen:**||
 || <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
@@ -262,8 +262,8 @@ Testumgebung:
 ## 3 Testfälle
 |  **neuen AccessPoint registrieren**  ||
 |--|--|
-| **Ausgangszustand** | Der Webserver ist gestartet. Der AccessPoint ist nicht verbunden. Die Datei `identification.yaml` existiert, ist aber leer. |
-| **Aktion:** | 1. "./configure" wird im CLI eingegeben (In der Production Version ist dieser Shritt obsolet da das Script automatisch gestartet wird). <br> 2. Der Raspberry Pi gibt auf dem CLI `Register as new accesspoint` zusammen mit dem generierten Username und Passwort aus. <br> 3. Der Nutzer meldet sich mit `admin` im Webinterface an. <br> 4. Im Raster AccessPoints erscheint der neue AccessPoint. Der Enabled-Haken ist nicht gesetzt. <br> 5. Der Nutzer klickt den Enabled-Haken an. <br> 6. Am CLI des Raspberry Pi wird `successfully authenticated` ausgegeben. |
+| **Ausgangszustand** | Der Webserver ist gestartet. Der AccessPoint ist noch nicht aufgesetzt und nicht verbunden. Die Datei `identification.yaml` existiert, ist aber leer. |
+| **Aktion:** | 1. Raspberry Pi, wie im Quick-Start-Guide erklärt wird, aufsetzen. <br> 2. Im Logfile am Raspberry Pi steht die Info: `Register as new access_point` und der Raspberry wartet auf die Authentifizierung. <br> 3. Der Nutzer meldet sich mit `admin` im Webinterface an. <br> 4. Im Raster AccessPoints erscheint der neue AccessPoint. Der Enabled-Haken ist nicht gesetzt. <br> 5. Der Nutzer klickt den Enabled-Haken an. <br> 6. Im Log des Raspberry Pi steht `successfully authenticated`.  |
 | **Erwarteter Ergebniszustand:** | Der AccessPoint ist registriert. |
 |**Beobachtete Abweichungen:**||
 || <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
@@ -280,7 +280,7 @@ Testumgebung:
 |  **AccessPoint löschen**  ||
 |--|--|
 | **Ausgangszustand** | Der Nutzer `admin` ist angemeldet und befindet sich im Reiter AccessPoints. |
-| **Aktion:** | 1. Der Nutzer klickt bei einem beliebigen AccessPoint das Löschen-Icon <br> 2. Der Nutzer bestätigt das PopUp mit Yes. <br> 3. Der AccessPoint befindet isch nicht mehr in der Liste. <br> 4. Im Falle, dass der AccessPoint zuvor verbunden war wird das Programm nach max. 1min von selbst beendet und die Datenbank gelöscht. |
+| **Aktion:** | 1. Der Nutzer klickt bei einem beliebigen AccessPoint das Löschen-Icon <br> 2. Der Nutzer bestätigt das PopUp mit Yes. <br> 3. Der AccessPoint befindet isch nicht mehr in der Liste. <br> 4. Im Falle, dass der AccessPoint zuvor verbunden war wird das Programm nach max. 1min von selbst beendet und die Datenbank gelöscht. Jede verbundene SensorStation wird gelöscht, wodurch eine Tonfolge abgespielt wird und die LED anfängt, rot zu blinken.  |
 | **Erwarteter Ergebniszustand:** | Der AccessPoint ist gelöscht. |
 |**Beobachtete Abweichungen:**||
 || <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
@@ -393,7 +393,7 @@ Testumgebung:
 |**Beobachtete Abweichungen:**||
 || <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
 
-|  **Name/Category der SensorStation editieren**  ||
+|  **Name/Kategorie der SensorStation editieren**  ||
 |--|--|
 | **Ausgangszustand** | Der Webserver ist gestartet. |
 | **Aktion:** | 1. Der Nutzer meldet sich mit `user1` an. <br> 2. Der Nutzer wählt bei einer beliebigen Pflanze das Bearbeiten-Icon. <br> 3. Der Nutzer gibt für die Kategorie und den Namen neue Werte ein. <br> 4. Der Nutzer klickt den Button Save. |
@@ -414,5 +414,13 @@ Testumgebung:
 | **Ausgangszustand** | Der Webserver ist gestartet und ist mit dem AccessPoint verbunden. Der AccessPoint ist mit der SensorStation verbunden. Der Alarm ist ausgelöst. |
 | **Aktion:** | 1. Der Nutzer klickt den (inneren) Stornieren-Button am Steckbrett. |
 | **Erwarteter Ergebniszustand:** | Die LED am Steckbrett hört auf zu blinken. Falls die Werte nach ca. einer Minute immer noch bzw. wieder überschritten werden, blinkt die LED wieder.  |
+|**Beobachtete Abweichungen:**||
+|| <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
+
+|  **SensorStation löschen**  ||
+|--|--|
+| **Ausgangszustand** | Der Webserver ist gestartet und ist mit dem AccessPoint verbunden. Der AccessPoint ist mit der SensorStation verbunden. |
+| **Aktion:** | 1. Der Nutzer meldet sich mit `admin` an. <br> 2. Der Nutzer wählt bei dem AccessPoint den Knopf `SensorStations`. <br> 3. Er klickt rechts vom Zahnrad auf das DropDownMenu und klickt auf das Löschen-Symbol. |
+| **Erwarteter Ergebniszustand:** | Eine Tonfolge ertönt. Die LED am Steckbrett fängt an, rot zu blinken. Die SensorStation wurde aus der Datenbank am AccessPoint und aus der Datenbank des Webservers gelöscht und kann neu verbunden werden.  |
 |**Beobachtete Abweichungen:**||
 || <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
