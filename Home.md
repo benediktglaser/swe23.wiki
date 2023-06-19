@@ -3,6 +3,8 @@
 Willkommen im Projektwiki des Teams G1T2! Für den Setup-Guide besuchen Sie in der [Bedienungsanleitung](Bedienungsanleitung) den Abschnitt `0 Quick Start Guide`.
 Nähere Informationen finden Sie im [Software Konzept](Software%20Konzept).
 
+Die Präsentation im PDF-Format finden Sie hier: [Projekt Software Engineering G1T2.pdf](uploads/07214f452fcdc016c13b72d561465904/Projekt_Software_Engineering.pdf)
+
 ## Teammitglieder und Verantwortlichkeiten
 
 Benedikt Glaser:
