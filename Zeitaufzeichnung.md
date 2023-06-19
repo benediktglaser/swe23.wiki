@@ -1,10 +1,10 @@
-| Datum | Dauer [hh:mm] | Teammitglied | Primäre Tätigkeit  | Anmerkung |  | Datum | Dauer [hh:mm] | Primäre Tätigkeit  | Anmerkung |  | Benni: | 151:00 |
+| Datum | Dauer [hh:mm] | Teammitglied | Primäre Tätigkeit  | Anmerkung |  | Datum | Dauer [hh:mm] | Primäre Tätigkeit  | Anmerkung |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 44994 | 1:00 | BG | Ausarbeitung Akteure |  |  | 44991 | 2:00 | PS |  |  | Marco: | 247:30 |
 | 44994 | 1:00 | JM | Fachliches Klassendiagramm, Use Cases |  |  | 44992 | 2:00 | Workshop | Workshop 1 |  | Medin: | 182:30 |
 | 44994 | 1:00 | MJ | Use-Cases |  |  | 44993 | 2:00 | Workshop | Workshop 2 |  | Andi: | 154:00 |
 | 44995 | 2:00 | JM | Arbeit am Konzept | GUI-Skizze, Use-Cases |  | 44994 | 5:00 | Meeting | Ausarbeitung Konzeptbeschreibung |  | Jona: | 217:00 |
-| 44994 | 2:00 | MC | Ausarbeitung Konzeptbeschreibung | Use-Cases, Klassendiagramm |  | 44995 | 1:00 | Meeting | Bisherige Arbeit und nächste Schritte besprechen |  |  |  |
+| 44994 | 2:00 | MC | Ausarbeitung Konzeptbeschreibung | Use-Cases, Klassendiagramm |  | 44995 | 1:00 | Meeting | Bisherige Arbeit und nächste Schritte besprechen |  | Benni: | 151:00 |
 | 44995 | 4:00 | MJ | Ausarbeitung Konzeptbeschreibung | GUI-Skizze, Klassendiagramm, Ausfallstrategie |  | 44998 | 2:00 | Ausarbeitung Konzeptbeschreibung | Diagramme und Ausfallstrategie |  |  |  |
 | 44995 | 3:00 | AK | Ausarbeitung Konzeptbeschreibung | Use Cases, GIT Repo einrichten |  | 44999 | 2:00 | Fertigstellung Konzeptbeschreibung | GitWiki, Korrektur |  | Summe total: | 952:00 |
 | 44995 | 3:00 | JM | Ausarbeitung Konzeptbeschreibung | Uses-Case, Ausfallstrategie |  | 45005 | 1:00 | PS |  |  | Summe p.P.: | 190:24 |
