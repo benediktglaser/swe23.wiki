@@ -66,7 +66,8 @@ Zu Testbeginn sind folgende Nutzer eingerichtet:
 |------------|--------------|-----------|---------------|
 | admin | passwd | Admin |  |
 
-## 2 TestprotokollTestdatum: 12.06.2023\
+## 2 Testprotokoll
+Testdatum: 12.06.2023\
 Tester: Glaser Benedikt, Jona Müller\
 Getestete Version: dev\
 Testeingangskriterien erfüllt: Ja\
