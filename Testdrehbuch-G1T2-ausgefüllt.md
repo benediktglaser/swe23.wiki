@@ -19,7 +19,7 @@ Testdatum: 12.06.2023\
 Tester: Glaser Benedikt, Jona Müller\
 Getestete Version: dev\
 Testeingangskriterien erfüllt: Ja\
-Testumgebung: Laptop\
+Testumgebung: Laptop
 
 ## 3 Testfälle
 
@@ -70,7 +70,7 @@ Zu Testbeginn sind folgende Nutzer eingerichtet:
 Tester: Glaser Benedikt, Jona Müller\
 Getestete Version: dev\
 Testeingangskriterien erfüllt: Ja\
-Testumgebung: Laptop\
+Testumgebung: Laptop
 
 ## 3 Testfälle
 
@@ -98,7 +98,7 @@ Testdatum: 12.06.2023\
 Tester: Glaser Benedikt, Jona Müller\
 Getestete Version: dev\
 Testeingangskriterien erfüllt: Ja\
-Testumgebung: Laptop\
+Testumgebung: Laptop
 
 ## 3 Testfälle
 
@@ -329,7 +329,7 @@ Testdatum: 12.06.2023\
 Tester: Glaser Benedikt, Jona Müller\
 Getestete Version: dev\
 Testeingangskriterien erfüllt: Ja\
-Testumgebung: Laptop\
+Testumgebung: Laptop
 
 ## 3 Testfälle
 |  **User-Favourite hinzufügen**  ||
