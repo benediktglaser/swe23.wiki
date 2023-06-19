@@ -5,6 +5,8 @@ Nähere Informationen finden Sie im [Software Konzept](Software%20Konzept).
 
 Die Präsentation im PDF-Format finden Sie hier: [Projekt Software Engineering G1T2.pdf](uploads/07214f452fcdc016c13b72d561465904/Projekt_Software_Engineering.pdf)
 
+Die JavaDoc Dokumentation befindet sich im Ordner doc/javadoc.
+
 ## Teammitglieder und Verantwortlichkeiten
 
 Benedikt Glaser:
