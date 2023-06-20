@@ -26,7 +26,7 @@ Adafruit Unified Sensor v1.1.9\
 ArduinoBLE v1.3.4
 
 ### Visual Studio Code mit PlatformIO-Plugin
-Erstellen Sie ein Projekt für den Arduino Nano 33 BLE mit der Datei src/main/arduino/main.cpp in Ihrem src-Folder. Verwenden Sie bei der Plattform für das Board die Version 9.5.0 von Nordic nRF52. Die platformio.ini-Datei können Sie durch die von uns zur Verfügung gestellte Datei ersetzen. Kompilieren und laden Sie das Projekt mit `Strg+U` auf Ihren Arduino.
+Erstellen Sie ein Projekt für den Arduino Nano 33 BLE mit der Datei src/main/arduino/main.cpp in Ihrem src-Folder. Verwenden Sie bei der Plattform für das Board die Version 9.5.0 von Nordic nRF52. Die platformio.ini-Datei können Sie durch die von uns zur Verfügung gestellte Datei ersetzen. Kompilieren und laden Sie das Projekt mit `Strg+Alt+U` auf Ihren Arduino.
 
 ### Arduino IDE
 Installieren Sie das Board Arduino Nano 33 BLE im Boards Manager. Kopieren Sie den Dateiinhalt von src/main/arduino/main.cpp in einen Sketch. Kompilieren und laden Sie die Datei auf Ihren Arduino mithilfe des Knopfs links oben.
