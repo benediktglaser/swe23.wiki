@@ -13,6 +13,7 @@ Zu Testbeginn sind folgende Nutzer eingerichtet:
 | **Nutzer** | **Passwort** | **Rolle** | **Anmerkung** |
 |------------|--------------|-----------|---------------|
 | user2 | passwd | User |  |
+| michael | passwd | User | |
 | admin | passwd | Admin |  |
 
 ## 2 Testprotokoll
@@ -26,32 +27,32 @@ Testumgebung:
 
 |  **Login User**  ||
 |--|--|
-| **Ausgangszustand** | Der Nutzer user1 ist ausgeloggt |
-| **Aktion:** | 1. Der Nutzer gibt die URL localhost:8080 ein. <br> 2. Die Login-Maske erscheint. <br> 3. Der Nutzer gibt die Anmeldedaten von user1 ein und klickt den Login-Button. |
+| **Ausgangszustand** | Der Nutzer user2 ist ausgeloggt |
+| **Aktion:** | 1. Der Nutzer gibt die URL localhost:8080 ein. <br> 2. Die Login-Maske erscheint. <br> 3. Der Nutzer gibt die Anmeldedaten von user2 ein und klickt den Login-Button. |
 | **Erwarteter Ergebniszustand:** | Der Nutzer ist angemeldet. |
 |**Beobachtete Abweichungen:**| |
 || <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
 
 |  **Login Nutzer falsches Passwort**  ||
 |--|--|
-| **Ausgangszustand** | Der Nutzer user1 ist ausgeloggt |
-| **Aktion:** | 1. Der Nutzer gibt die URL localhost:8080 ein. <br> 2. Die Login-Maske erscheint. <br> 3. Der Nutzer gibt den username user1 ein. <br> 4. Der Nutzer gibt ein falsches Passwort an. |
+| **Ausgangszustand** | Der Nutzer user2 ist ausgeloggt |
+| **Aktion:** | 1. Der Nutzer gibt die URL localhost:8080 ein. <br> 2. Die Login-Maske erscheint. <br> 3. Der Nutzer gibt den username user2 ein. <br> 4. Der Nutzer gibt ein falsches Passwort an. |
 | **Erwarteter Ergebniszustand:** | Ein Textfeld Invalid password or username erscheint. |
 |**Beobachtete Abweichungen:**||
 || <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
 
 |  **Login deaktivierter Nutzer**  ||
 |--|--|
-| **Ausgangszustand** | Der Nutzer user1 ist ausgeloggt |
-| **Aktion:** | 1. Der Nutzer gibt die URL localhost:8080 ein. <br> 2. Die Login-Maske erscheint. <br> 3. Der Nutzer gibt die Anmeldedaten von admin ein. <br> 4. Der Nutzer wählt den Raster Manage Users. <br> 5. Der Nutzer wählt bei user1 das Bearbeiten-Icon. <br> 6. Der Nutzer wählt den enabled-Haken ab. <br> 7. Der Nutzer klickt auf Save. <br> 8. Der Nutzer wählt den Raster Logout. <br> 9. Der Nutzer gibt die Anmeldedaten von user1 ein. |
+| **Ausgangszustand** | Der Nutzer user2 ist ausgeloggt |
+| **Aktion:** | 1. Der Nutzer gibt die URL localhost:8080 ein. <br> 2. Die Login-Maske erscheint. <br> 3. Der Nutzer gibt die Anmeldedaten von admin ein. <br> 4. Der Nutzer wählt den Raster Manage Users. <br> 5. Der Nutzer wählt bei user2 das Bearbeiten-Icon. <br> 6. Der Nutzer wählt den enabled-Haken ab. <br> 7. Der Nutzer klickt auf Save. <br> 8. Der Nutzer wählt den Raster Logout. <br> 9. Der Nutzer gibt die Anmeldedaten von user2 ein. |
 | **Erwarteter Ergebniszustand:** | Ein Textfeld Invalid password or username erscheint. |
 |**Beobachtete Abweichungen:**||
 || <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
 
 |  **Login gelöschter Nutzer**  ||
 |--|--|
-| **Ausgangszustand** | Der Nutzer user1 ist ausgeloggt |
-| **Aktion:** | 1. Der Nutzer gibt die URL localhost:8080 ein. <br> 2. Die Login-Maske erscheint. <br> 3. Der Nutzer gibt die Anmeldedaten von admin ein. <br> 4. Der Nutzer wählt den Raster Manage Users. <br> 5. Der Nutzer klickt bei user1 auf das Löschen-Icon. <br> 6. Der Nutzer bestätigt im aufscheinenden Pop-Up das Löschen. <br> 7. Der Nutzer wählt den Raster Logout. <br> 8. Der Nutzer gibt die Anmeldedaten von user1 ein. |
+| **Ausgangszustand** | Der Nutzer michael ist ausgeloggt |
+| **Aktion:** | 1. Der Nutzer gibt die URL localhost:8080 ein. <br> 2. Die Login-Maske erscheint. <br> 3. Der Nutzer gibt die Anmeldedaten von admin ein. <br> 4. Der Nutzer wählt den Raster Manage Users. <br> 5. Der Nutzer klickt bei michael auf das Löschen-Icon. <br> 6. Der Nutzer bestätigt im aufscheinenden Pop-Up das Löschen. <br> 7. Der Nutzer wählt den Raster Logout. <br> 8. Der Nutzer gibt die Anmeldedaten von michael ein. |
 | **Erwarteter Ergebniszustand:** | Ein Textfeld Invalid password or username erscheint. |
 |**Beobachtete Abweichungen:**||
 || <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
