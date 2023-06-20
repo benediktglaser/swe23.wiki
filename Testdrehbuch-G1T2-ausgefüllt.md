@@ -13,6 +13,7 @@ Zu Testbeginn sind folgende Nutzer eingerichtet:
 | **Nutzer** | **Passwort** | **Rolle** | **Anmerkung** |
 |------------|--------------|-----------|---------------|
 | user2 | passwd | User |  |
+| magret | passwd | User | |
 | michael | passwd | User | |
 | admin | passwd | Admin |  |
 
@@ -43,8 +44,8 @@ Testumgebung: Laptop
 
 |  **Login deaktivierter Nutzer**  ||
 |--|--|
-| **Ausgangszustand** | Der Nutzer user2 ist ausgeloggt |
-| **Aktion:** | 1. Der Nutzer gibt die URL localhost:8080 ein. <br> 2. Die Login-Maske erscheint. <br> 3. Der Nutzer gibt die Anmeldedaten von admin ein. <br> 4. Der Nutzer wählt den Raster Manage Users. <br> 5. Der Nutzer wählt bei user2 das Bearbeiten-Icon. <br> 6. Der Nutzer wählt den enabled-Haken ab. <br> 7. Der Nutzer klickt auf Save. <br> 8. Der Nutzer wählt den Raster Logout. <br> 9. Der Nutzer gibt die Anmeldedaten von user2 ein. |
+| **Ausgangszustand** | Der Nutzer magret ist ausgeloggt |
+| **Aktion:** | 1. Der Nutzer gibt die URL localhost:8080 ein. <br> 2. Die Login-Maske erscheint. <br> 3. Der Nutzer gibt die Anmeldedaten von admin ein. <br> 4. Der Nutzer wählt den Raster Manage Users. <br> 5. Der Nutzer wählt bei magret das Bearbeiten-Icon. <br> 6. Der Nutzer wählt den enabled-Haken ab. <br> 7. Der Nutzer klickt auf Save. <br> 8. Der Nutzer wählt den Raster Logout. <br> 9. Der Nutzer gibt die Anmeldedaten von magret ein. |
 | **Erwarteter Ergebniszustand:** | Ein Textfeld Invalid password or username erscheint. |
 |**Beobachtete Abweichungen:**| - |
 || <ul><li>- [X] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
