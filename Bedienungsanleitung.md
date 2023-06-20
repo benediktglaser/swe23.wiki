@@ -36,7 +36,7 @@ Installieren Sie das Board Arduino Nano 33 BLE im Boards Manager. Kopieren Sie d
 ## 1.1 Vorhandene Nutzer
 | **username** | **password** | **role(s)**
 | ------ | ------ | ------ |
-| amdin | passwd | ADMIN |
+| admin | passwd | ADMIN |
 | dave | passwd | USER, ADMIN |
 | elvis | passwd | GARDENER, ADMIN |
 | magret | passwd | USER |
