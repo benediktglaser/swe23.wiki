@@ -2,6 +2,7 @@
 
 
 
+
 # Login User
 
 ## 1 Testvorbereitung
@@ -135,75 +136,6 @@ Testumgebung: Laptop
 |**Beobachtete Abweichungen:**| - |
 || <ul><li>- [X] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
 
-# Bluetooth Verbindung
-
-## 1 Testvorbereitung
-Der Webserver und der Accesspoint wurden gestartet und sind miteinander verbunden. Der Accesspoint ist verifiziert.
-### 1.1 Testdaten
-Zu Testbeginn sind folgende Nutzer eingerichtet:
-
-| **Nutzer** | **Passwort** | **Rolle** | **Anmerkung** |
-|------------|--------------|-----------|---------------|
-| admin | passwd | Admin |  |
-
-## 2 Testprotokoll
-Testdatum: 19.06.2023\
-Tester: Kirchmair Andreas\
-Getestete Version: dev mit Quickfix von Issue #148\
-Testeingangskriterien erfüllt: Ja\
-Testumgebung: AccessPoint - Raspberry Pi, Webserver - Desktop-PC, SensorStation - Arduino
-
-## 3 Testfälle
-
-|  **Coupling-Modus AccessPoint starten**  ||
-|--|--|
-| **Ausgangszustand** | Der Nutzer admin ist angemeldet und befindet sich auf der AccessPoint-Ansicht. |
-| **Aktion:** | 1. Der Nutzer wählt beim entsprechenden Access-Point den Button Sensorstations. <br> 2. Der Nutzer klickt den Button Activate Couplemode.
-| **Erwarteter Ergebniszustand:** | Der AccessPoint befindet sich im Couplingmode (Das kann bis zu ca. 30 Sekunden dauern). Nach fünf Minuten erfolgt ein automatischer Timeout. |
-|**Beobachtete Abweichungen:**||
-|| <ul><li>- [X] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
-
-
-|  **Coupling-Modus Access-Point beenden**  ||
-|--|--|
-| **Ausgangszustand** | Der Nutzer admin ist angemeldet und befindet sich in der Couple-Ansicht. Der Couplemode ist aktiv (AccessPoint ist informiert). |
-| **Aktion:** | 1. Der Nutzer klickt den Button deactivate Couplingmode.|
-| **Erwarteter Ergebniszustand:** | Der AccessPoint befindet sich nicht mehr im Couplingmode. |
-|**Beobachtete Abweichungen:**||
-|| <ul><li>- [X] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
-
-|  **Coupling-Modus an der SensorStation starten**  ||
-|--|--|
-| **Ausgangszustand** | Der Arduino ist eingeschaltet. |
-| **Aktion:** | 1. Der Nutzer drückt den "äußeren" Button am Steckbrett.<br> 2. Die LED am Steckbrett beginnt blau zu blinken |
-| **Erwarteter Ergebniszustand:** | Der Arduino befindet sich im Couple-Mode. |
-|**Beobachtete Abweichungen:**||
-|| <ul><li>- [X] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
-
-|  **Verbinden SensorStation**  ||
-|--|--|
-| **Ausgangszustand** | Der Nutzer admin ist angemeldet und befindet sich auf der AccessPoint-Ansicht. Der Arduino ist eingeschaltet und noch nicht verbunden. |
-| **Aktion:** | 1. Der Nutzer wählt beim entsprechenden AccessPoint den Button SensorStations. <br> 2. Der Nutzer klickt den Button Activate Couplemode. <br> 3. Der (äußere) Coupling-Button an der SensorStation wird gedrückt. <br> 4. Die SensorStation scheint in der Liste verfügbarer Geräte auf. <br> 5.  Der Nutzer klickt auf den Verbinden-Button. <br> 6. Ein Dialog mit der Nachricht "Connecting" erscheint. <br> 7a. Die Sensorstation wurde erfolgreich verbunden. Das Fenster schließt sich mit einer Nachricht über den Erfolg. Der Arduino spielt eine Tonfolge. <br> 7b. Der Verbindungsaufbau timed nach ca. 30s aus. Eine entsprechende Error-Nachricht wird am oberen Rand des Bildschirms angezeigt. Der Arduino ist nicht verbunden. <br> 8. Die Couple-Ansicht wird geschlossen. <br> 9. Die neu verbundene SensorStation wird in der Liste angezeigt und ist nicht enabled. <br> 10. Der Haken im Feld "enabled" wird gesetzt. |  
-| **Erwarteter Ergebniszustand:** | Die SensorStation ist verbunden und wird auf der Webseite angezeigt. |
-|**Beobachtete Abweichungen:**||
-|| <ul><li>- [X] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
-
-|  **Unerwarteter Neustart AccessPoint**  ||
-|--|--|
-| **Ausgangszustand** | AccessPoint und SensorStation sind miteinander verbunden. |
-| **Aktion:** | 1. Der Nutzer führt den Befehl `sudo reboot` am AccessPoint aus, um einen unerwarteten Neustart zu simulieren. <br> 2. Die SensorStation spielt eine Tonfolge und fängt an, rot zu blinken. <br> 3. Die SensorStation verbindet sich nach einer Zeit von selbst. Eine Tonfolge erklingt und die LED hört auf zu blinken. |  
-| **Erwarteter Ergebniszustand:** | Die SensorStation ist verbunden. |
-|**Beobachtete Abweichungen:**||
-|| <ul><li>- [X] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
-
-|  **Stromausfall SensorStation**  ||
-|--|--|
-| **Ausgangszustand** | AccessPoint und SensorStation sind miteinander verbunden. |
-| **Aktion:** | 1. Der Nutzer zieht den Stecker der SensorStation. Die Verbindung ist dadurch unterbrochen. <br> 2. Die SensorStation wird wieder angesteckt. <br> 3. Der Coupling-Button auf der SensorStation wird gedrückt. Die LED fängt an, blau zu blinken. <br> 4. Die SensorStation verbindet sich mit dem AccessPoint. Eine Tonfolge erklingt. |  
-| **Erwarteter Ergebniszustand:** | Die SensorStation ist verbunden. |
-|**Beobachtete Abweichungen:**||
-|| <ul><li>- [X] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
-
 # Zuweisung SensorStations
 
 ## 1 Testvorbereitung
@@ -273,8 +205,8 @@ Testumgebung: AccessPoint - Raspberry Pi, Webserver - Desktop-PC
 | **Ausgangszustand** | Der Webserver ist gestartet und der AccessPoint ist verbunden. |
 | **Aktion:** | 1. Der Nutzer meldet sich mit `admin` an. <br> 2. Der Nutzer wählt den Raster AccessPoints. <br> 3. Der Nutzer klickt beim entsprechenden (verbundenen) AccessPoint das Bearbeiten-Icon. <br> 4. Der Nutzer wählt einen anderen Wert für das Threshold/ den Namen. <br> 5. Der Nutzer klickt den Button Save. <br> 6. Im Log des Raspberry Pi wird ein neues Intervall angegeben. Der Threshold-Wert gibt den den Mindestwert des Intervalls an (interval >=threshold). Das kann aber durch sleeps zwischen den Polling-Anfragen etwas dauern.|
 | **Erwarteter Ergebniszustand:** | Der Name / das Intervall des AccessPoint wurde geändert. |
-|**Beobachtete Abweichungen:**| Mindestwert für Intervall ist nirgendwo ersichtlich. |
-|| <ul><li>- [ ] OK </li> <li>- [X] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
+|**Beobachtete Abweichungen:**| - |
+|| <ul><li>- [X] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
 
 
 |  **AccessPoint löschen**  ||
@@ -282,6 +214,75 @@ Testumgebung: AccessPoint - Raspberry Pi, Webserver - Desktop-PC
 | **Ausgangszustand** | Der Nutzer `admin` ist angemeldet und befindet sich im Reiter AccessPoints. |
 | **Aktion:** | 1. Der Nutzer klickt bei einem beliebigen AccessPoint das Löschen-Icon <br> 2. Der Nutzer bestätigt das PopUp mit Yes. <br> 3. Der AccessPoint befindet sich nicht mehr in der Liste. <br> 4. Im Falle, dass der AccessPoint zuvor verbunden war, wird das Programm nach max. 1min von selbst beendet und die Datenbank gelöscht. Jede verbundene SensorStation wird gelöscht, wodurch eine Tonfolge abgespielt wird und die LED anfängt, rot zu blinken. |
 | **Erwarteter Ergebniszustand:** | Der AccessPoint ist gelöscht. |
+|**Beobachtete Abweichungen:**||
+|| <ul><li>- [X] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
+
+# Bluetooth Verbindung
+
+## 1 Testvorbereitung
+Der Webserver und der Accesspoint wurden gestartet und sind miteinander verbunden. Der Accesspoint ist verifiziert.
+### 1.1 Testdaten
+Zu Testbeginn sind folgende Nutzer eingerichtet:
+
+| **Nutzer** | **Passwort** | **Rolle** | **Anmerkung** |
+|------------|--------------|-----------|---------------|
+| admin | passwd | Admin |  |
+
+## 2 Testprotokoll
+Testdatum: 19.06.2023\
+Tester: Kirchmair Andreas\
+Getestete Version: dev mit Quickfix von Issue #148\
+Testeingangskriterien erfüllt: Ja\
+Testumgebung: AccessPoint - Raspberry Pi, Webserver - Desktop-PC, SensorStation - Arduino
+
+## 3 Testfälle
+
+|  **Coupling-Modus AccessPoint starten**  ||
+|--|--|
+| **Ausgangszustand** | Der Nutzer admin ist angemeldet und befindet sich auf der AccessPoint-Ansicht. |
+| **Aktion:** | 1. Der Nutzer wählt beim entsprechenden Access-Point den Button Sensorstations. <br> 2. Der Nutzer klickt den Button Activate Couplemode.
+| **Erwarteter Ergebniszustand:** | Der AccessPoint befindet sich im Couplingmode (Das kann bis zu ca. 30 Sekunden dauern). Nach fünf Minuten erfolgt ein automatischer Timeout. |
+|**Beobachtete Abweichungen:**||
+|| <ul><li>- [X] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
+
+
+|  **Coupling-Modus Access-Point beenden**  ||
+|--|--|
+| **Ausgangszustand** | Der Nutzer admin ist angemeldet und befindet sich in der Couple-Ansicht. Der Couplemode ist aktiv (AccessPoint ist informiert). |
+| **Aktion:** | 1. Der Nutzer klickt den Button deactivate Couplingmode.|
+| **Erwarteter Ergebniszustand:** | Der AccessPoint befindet sich nicht mehr im Couplingmode. |
+|**Beobachtete Abweichungen:**||
+|| <ul><li>- [X] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
+
+|  **Coupling-Modus an der SensorStation starten**  ||
+|--|--|
+| **Ausgangszustand** | Der Arduino ist eingeschaltet. |
+| **Aktion:** | 1. Der Nutzer drückt den "äußeren" Button am Steckbrett.<br> 2. Die LED am Steckbrett beginnt blau zu blinken |
+| **Erwarteter Ergebniszustand:** | Der Arduino befindet sich im Couple-Mode. |
+|**Beobachtete Abweichungen:**||
+|| <ul><li>- [X] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
+
+|  **Verbinden SensorStation**  ||
+|--|--|
+| **Ausgangszustand** | Der Nutzer admin ist angemeldet und befindet sich auf der AccessPoint-Ansicht. Der Arduino ist eingeschaltet und noch nicht verbunden. |
+| **Aktion:** | 1. Der Nutzer wählt beim entsprechenden AccessPoint den Button SensorStations. <br> 2. Der Nutzer klickt den Button Activate Couplemode. <br> 3. Der (äußere) Coupling-Button an der SensorStation wird gedrückt. <br> 4. Die SensorStation scheint in der Liste verfügbarer Geräte auf. <br> 5.  Der Nutzer klickt auf den Verbinden-Button. <br> 6. Ein Dialog mit der Nachricht "Connecting" erscheint. <br> 7a. Die Sensorstation wurde erfolgreich verbunden. Das Fenster schließt sich mit einer Nachricht über den Erfolg. Der Arduino spielt eine Tonfolge. <br> 7b. Der Verbindungsaufbau timed nach ca. 30s aus. Eine entsprechende Error-Nachricht wird am oberen Rand des Bildschirms angezeigt. Der Arduino ist nicht verbunden. <br> 8. Die Couple-Ansicht wird geschlossen. <br> 9. Die neu verbundene SensorStation wird in der Liste angezeigt und ist nicht enabled. <br> 10. Der Haken im Feld "enabled" wird gesetzt. |  
+| **Erwarteter Ergebniszustand:** | Die SensorStation ist verbunden und wird auf der Webseite angezeigt. |
+|**Beobachtete Abweichungen:**||
+|| <ul><li>- [X] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
+
+|  **Unerwarteter Neustart AccessPoint**  ||
+|--|--|
+| **Ausgangszustand** | AccessPoint und SensorStation sind miteinander verbunden. |
+| **Aktion:** | 1. Der Nutzer führt den Befehl `sudo reboot` am AccessPoint aus, um einen unerwarteten Neustart zu simulieren. <br> 2. Die SensorStation spielt eine Tonfolge und fängt an, rot zu blinken. <br> 3. Die SensorStation verbindet sich nach einer Zeit von selbst. Eine Tonfolge erklingt und die LED hört auf zu blinken. |  
+| **Erwarteter Ergebniszustand:** | Die SensorStation ist verbunden. |
+|**Beobachtete Abweichungen:**||
+|| <ul><li>- [X] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
+
+|  **Stromausfall SensorStation**  ||
+|--|--|
+| **Ausgangszustand** | AccessPoint und SensorStation sind miteinander verbunden. |
+| **Aktion:** | 1. Der Nutzer zieht den Stecker der SensorStation. Die Verbindung ist dadurch unterbrochen. <br> 2. Die SensorStation wird wieder angesteckt. <br> 3. Der Coupling-Button auf der SensorStation wird gedrückt. Die LED fängt an, blau zu blinken. <br> 4. Die SensorStation verbindet sich mit dem AccessPoint. Eine Tonfolge erklingt. |  
+| **Erwarteter Ergebniszustand:** | Die SensorStation ist verbunden. |
 |**Beobachtete Abweichungen:**||
 || <ul><li>- [X] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
 
@@ -354,8 +355,8 @@ Testumgebung: Laptop
 | **Ausgangszustand** | Der Webserver ist gestartet. |
 | **Aktion:** | 1. Der Nutzer meldet sich mit `user1` an. <br> 2. Der Nutzer wählt bei der Pflanze rose den Button mit dem Graph-Icon. <br> 3. Der Nutzer wählt links oben das Menü Select a dataType for chart. <br> 4. Der Nutzer wählt die Option Temperature und anschließend das sich sich das ausklappende Menü.|
 | **Erwarteter Ergebniszustand:** | Die Beispieldaten werden grafisch angezeigt. |
-|**Beobachtete Abweichungen:**||
-|| <ul><li>- [ ] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
+|**Beobachtete Abweichungen:**| - |
+|| <ul><li>- [X] OK </li> <li>- [ ] kosmetische Abweichungen </li> <li>-  [ ] mittlere Abweichungen </li> <li>- [ ] große Abweichungen </li> <li>- [ ] System unbenutzbar </li></ul> |
 
 # SensorStation
 
