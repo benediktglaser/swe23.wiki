@@ -52,17 +52,4 @@ Jona Müller:
 
 [Systemtest](Systemtest)
 
-[Zeitaufzeichnung](Zeitaufzeichnung)
-
 [Abschlussbericht](Abschlussbericht)
-
-### Feedback an G1T3
-
-[Abnahmetest G1T3](Abnahmetest_G1T3)
-
-### Feedback von G1T1
-
-[Feedback Abnahmetest](Feedback-Abnahmetest)
-
-[Feedback Testdrehbuch](Feedback-Testdrehbuch)
-
