@@ -46,9 +46,9 @@ Jona Müller:
 
 [Software Konzept](Software%20Konzept)
 
-[Testdrehbuch G1T2](Testdrehbuch G1T2)
+[Testdrehbuch G1T2](Testdrehbuch-G1T2)
 
-[Testdrehbuch G1T2 ausgefüllt](Testdrehbuch G1T2 ausgefüllt)
+[Testdrehbuch G1T2 ausgefüllt](Testdrehbuch-G1T2-ausgefüllt)
 
 [Systemtest](Systemtest)
 
